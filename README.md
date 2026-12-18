@@ -1,5 +1,7 @@
 # Protocol2Study
 
+**Live demo:** https://protocol2study.aniketkambli.site (a read-only snapshot; run it locally for the full app)
+
 Turns a clinical trial protocol PDF into a CTMS study setup that a person reviews before it is used:
 the visit schedule, the procedures at each visit, the eligibility criteria and the study overview, each
 item linked to the page it came from.
