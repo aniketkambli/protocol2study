@@ -9,6 +9,8 @@ is the hardest part: a grid of visits and procedures that runs across several la
 footnotes, windows and merged cells. Protocol2Study reads that grid from the page images, not just the
 text layer, and puts everything it extracts in front of a reviewer with the evidence next to it.
 
+![The Schedule of Activities review grid next to the source PDF](docs/schedule.jpg)
+
 ## What it does
 
 1. **Finds the sections.** Heuristics over the PDF text locate the synopsis, the eligibility section
