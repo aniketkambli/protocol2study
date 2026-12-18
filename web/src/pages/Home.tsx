@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router'
-import { api } from '../lib/api'
+import { api, STATIC } from '../lib/api'
 import { useFetch } from '../lib/useFetch'
 
 const STEPS = [
@@ -41,6 +41,12 @@ export default function Home() {
           <p className="mt-4 max-w-[58ch] text-[16px] text-ink-2">
             Protocol2Study reads a clinical trial protocol PDF and drafts the CTMS study setup: visit schedule with windows, procedures per visit, eligibility criteria as checkable rules, arms and endpoints. Every value links to the page it came from, so review is a check, not a re-read.
           </p>
+          {STATIC && (
+            <p className="mt-6 max-w-[58ch] rounded-lg border border-grid bg-card px-5 py-4 text-[14px] text-ink-2">
+              This online demo shows six protocols extracted by the live app with Claude Haiku 5.5 (about $0.01 each). Uploading your own PDF works when you{' '}
+              <a href="https://github.com/aniketkambli/protocol2study" className="font-medium text-teal underline">run it from GitHub</a>.
+            </p>
+          )}
           {config?.uploads_enabled && (
             <div
               onDragOver={(e) => e.preventDefault()}

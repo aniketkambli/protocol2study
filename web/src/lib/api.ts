@@ -61,8 +61,23 @@ export interface EvalSummary {
   rows?: { id: string; title: string; scores: Record<string, number | null>; detail: Record<string, unknown>; cost_usd: number; seconds: number }[]
 }
 
+/**
+ * The online demo is a static snapshot: the same pages, reading JSON files exported
+ * from the API (scripts/export_static.py). Reviews are kept in the browser.
+ */
+export const STATIC = import.meta.env.VITE_STATIC === '1'
+
+/** FNV-1a over UTF-8, as hex; names the pre-rendered highlight images (same as the export script). */
+export function quoteKey(quote: string): string {
+  let h = 0x811c9dc5
+  for (const b of new TextEncoder().encode(quote)) h = Math.imul(h ^ b, 0x01000193) >>> 0
+  return h.toString(16).padStart(8, '0')
+}
+
+const reviewKey = (id: string) => `p2s-review-${id}`
+
 async function req<T>(path: string, init?: RequestInit): Promise<T> {
-  const res = await fetch(`/api${path}`, init)
+  const res = await fetch(STATIC ? `/data${path}.json` : `/api${path}`, init)
   if (!res.ok) {
     const body = await res.json().catch(() => ({}))
     throw new Error(body.detail ?? `Request failed (${res.status})`)
@@ -72,16 +87,31 @@ async function req<T>(path: string, init?: RequestInit): Promise<T> {
 
 export const api = {
   studies: () => req<StudyRow[]>('/studies'),
-  study: (id: string) => req<Study>(`/studies/${id}`),
+  study: async (id: string) => {
+    const study = await req<Study>(`/studies/${id}`)
+    const saved = STATIC ? localStorage.getItem(reviewKey(id)) : null
+    return saved ? { ...study, review: JSON.parse(saved) as Review } : study
+  },
   config: () => req<{ uploads_enabled: boolean; upload_max_mb: number; upload_max_pages: number }>('/config'),
   evals: () => req<EvalSummary>('/eval'),
   job: (id: string) => req<{ status: 'running' | 'done' | 'failed'; steps: string[]; error: string | null }>(`/jobs/${id}`),
-  saveReview: (id: string, review: Review) =>
-    req<{ saved: boolean }>(`/studies/${id}/review`, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(review) }),
-  upload: (file: File) => {
+  saveReview: async (id: string, review: Review) => {
+    if (!STATIC) return put(id, review)
+    localStorage.setItem(reviewKey(id), JSON.stringify(review))
+    return { saved: true }
+  },
+  exportUrl: (id: string, kind: 'json' | 'csv') =>
+    STATIC ? `/data/studies/${id}/${kind === 'json' ? 'export.json' : 'soa.csv'}` : `/api/studies/${id}/${kind === 'json' ? 'export.json' : 'soa.csv'}`,  upload: (file: File) => {
     const fd = new FormData()
     fd.append('file', file)
     return req<{ id: string }>('/upload', { method: 'POST', body: fd })
   },
-  pageUrl: (id: string, page: number, quote?: string) => `/api/studies/${id}/pages/${page}.png${quote ? `?q=${encodeURIComponent(quote)}` : ''}`,
+  pageUrl: (id: string, page: number, quote?: string) =>
+    STATIC
+      ? `/data/pages/${id}/${page}${quote ? `-${quoteKey(quote)}` : ''}.jpg`
+      : `/api/studies/${id}/pages/${page}.png${quote ? `?q=${encodeURIComponent(quote)}` : ''}`,
+}
+
+function put(id: string, review: Review) {
+  return req<{ saved: boolean }>(`/studies/${id}/review`, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(review) })
 }

@@ -1,6 +1,6 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { useParams } from 'react-router'
-import { api, type Criterion, type Review, type ReviewState, type Study } from '../lib/api'
+import { api, STATIC, type Criterion, type Review, type ReviewState, type Study } from '../lib/api'
 import { useFetch } from '../lib/useFetch'
 
 type Tab = 'overview' | 'eligibility' | 'schedule' | 'checks'
@@ -53,7 +53,7 @@ export default function StudyPage() {
           <button
             onClick={async () => {
               await api.saveReview(study.id, review)
-              setSaved('Review saved')
+              setSaved(STATIC ? 'Review saved in this browser' : 'Review saved')
             }}
             className="rounded-md bg-teal px-3 py-1.5 text-[13.5px] font-semibold text-white"
           >
@@ -61,8 +61,8 @@ export default function StudyPage() {
           </button>
           {saved && <span className="text-[13px] text-ok" role="status">{saved}</span>}
           <span className="ml-auto flex gap-2">
-            <a href={`/api/studies/${study.id}/export.json`} className="rounded-md border border-grid bg-card px-3 py-1.5 text-[13.5px] hover:border-teal">Export JSON</a>
-            <a href={`/api/studies/${study.id}/soa.csv`} className="rounded-md border border-grid bg-card px-3 py-1.5 text-[13.5px] hover:border-teal">Schedule CSV</a>
+            <a href={api.exportUrl(study.id, 'json')} className="rounded-md border border-grid bg-card px-3 py-1.5 text-[13.5px] hover:border-teal">Export JSON</a>
+            <a href={api.exportUrl(study.id, 'csv')} className="rounded-md border border-grid bg-card px-3 py-1.5 text-[13.5px] hover:border-teal">Schedule CSV</a>
           </span>
         </div>
       </section>

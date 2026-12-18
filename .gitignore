@@ -9,3 +9,6 @@ web/dist/
 data/**/*.pdf
 data/extractions/u-*
 data/reviews/u-*
+site/
+web/dist-static/
+.wrangler/
