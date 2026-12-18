@@ -63,6 +63,10 @@ def soa_pages(proto: Protocol, limit: int = 10) -> list[int]:
     runs.append(run)
     headed = {p for p, _, h in scored if h}
     best = max(runs, key=lambda r: (any(p in headed for p in r), sum(x for p, x, _ in scored if p in r)))
+    # the table's last rows and its footnotes often spill onto the next page, which has too few
+    # marks to be detected on its own; include it (an unrelated page is cheap and ignored)
+    if best[-1] < proto.page_count and len(best) < limit:
+        best = best + [best[-1] + 1]
     return best[:limit]
 
 
@@ -86,13 +90,18 @@ def eligibility_pages(proto: Protocol, span: int = 7) -> list[int]:
     return list(range(best + 1, min(proto.page_count, best + span) + 1))
 
 
+SYNOPSIS = re.compile(r"(?im)^\s*(\d+(\.\d+)*\.?\s*)?(protocol synopsis|synopsis|protocol summary|study summary|clinical study synopsis)\s*$")
+
+
 def overview_pages(proto: Protocol, max_pages: int = 14) -> list[int]:
     """Title page plus the synopsis, which nearly every protocol puts in its first pages."""
     pages = [1, 2, 3]
     for i, text in enumerate(proto.pages[:40]):
         if _is_toc(text):
             continue
-        if re.search(r"\b(synopsis|protocol summary|study summary)\b", text[:500], re.I):
+        if "description of change" in text.lower():  # amendment history names sections, it isn't one
+            continue
+        if SYNOPSIS.search(text[:800]):
             pages += list(range(i + 1, min(proto.page_count, i + 8) + 1))
             break
     else:

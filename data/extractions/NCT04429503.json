@@ -1,0 +1,1369 @@
+{
+  "id": "NCT04429503",
+  "file": "NCT04429503.pdf",
+  "pages": 92,
+  "overview": {
+    "title": "A RANDOMIZED, DOUBLE-MASKED, ACTIVE-CONTROLLED PHASE 2/3 STUDY OF THE EFFICACY AND SAFETY OF HIGH-DOSE AFLIBERCEPT IN PATIENTS WITH DIABETIC MACULAR EDEMA",
+    "protocol_number": "VGFTe-HD-DME-1934",
+    "sponsor": "Regeneron Pharmaceuticals, Inc.",
+    "phase": "Phase 2/3",
+    "indication": "Diabetic macular edema",
+    "design": {
+      "randomized": true,
+      "blinding": "double-blind",
+      "control": "2 mg aflibercept every 8 weeks (2q8)",
+      "summary": "Randomized, double-masked, active-controlled phase 2/3 study comparing high-dose aflibercept dosing regimens (8 mg every 12 weeks and 8 mg every 16 weeks) with 2 mg aflibercept every 8 weeks."
+    },
+    "arms": [
+      {
+        "name": "8 mg aflibercept every 12 weeks (HDq12)",
+        "role": "experimental",
+        "intervention": "8 mg aflibercept every 12 weeks"
+      },
+      {
+        "name": "8 mg aflibercept every 16 weeks (HDq16)",
+        "role": "experimental",
+        "intervention": "8 mg aflibercept every 16 weeks"
+      },
+      {
+        "name": "2 mg aflibercept every 8 weeks (2q8)",
+        "role": "active comparator",
+        "intervention": "2 mg aflibercept every 8 weeks"
+      }
+    ],
+    "planned_enrollment": null,
+    "primary_endpoints": [
+      "Change from baseline in best corrected visual acuity (BCVA) at week 48"
+    ],
+    "secondary_endpoints": [
+      "Proportion of patients without retinal fluid at the foveal center at week 48"
+    ],
+    "treatment_duration": null,
+    "evidence": [
+      {
+        "field": "title",
+        "page": 1,
+        "quote": "A RANDOMIZED, DOUBLE-MASKED, ACTIVE-CONTROLLED PHASE 2/3 STUDY OF THE EFFICACY AND SAFETY OF HIGH-DOSE AFLIBERCEPT IN PATIENTS WITH DIABETIC MACULAR EDEMA"
+      },
+      {
+        "field": "protocol_number",
+        "page": 1,
+        "quote": "Protocol Number: VGFTe-HD-DME-1934"
+      },
+      {
+        "field": "sponsor",
+        "page": 1,
+        "quote": "Regeneron Pharmaceuticals, Inc. Clinical Study Protocol"
+      },
+      {
+        "field": "phase",
+        "page": 1,
+        "quote": "Clinical Phase: 2/3"
+      },
+      {
+        "field": "indication",
+        "page": 1,
+        "quote": "PATIENTS WITH DIABETIC MACULAR EDEMA"
+      },
+      {
+        "field": "design.randomized",
+        "page": 1,
+        "quote": "A RANDOMIZED, DOUBLE-MASKED, ACTIVE-CONTROLLED PHASE 2/3 STUDY"
+      },
+      {
+        "field": "design.blinding",
+        "page": 1,
+        "quote": "A RANDOMIZED, DOUBLE-MASKED, ACTIVE-CONTROLLED PHASE 2/3 STUDY"
+      },
+      {
+        "field": "design.control",
+        "page": 6,
+        "quote": "8 mg aflibercept every 12 weeks [HDq12] vs 2 mg aflibercept every 8 weeks [2q8] and 8 mg aflibercept every 16 weeks [HDq16] vs 2q8"
+      },
+      {
+        "field": "arms",
+        "page": 6,
+        "quote": "8 mg aflibercept every 12 weeks [HDq12] vs 2 mg aflibercept every 8 weeks [2q8] and 8 mg aflibercept every 16 weeks [HDq16] vs 2q8"
+      },
+      {
+        "field": "primary_endpoints",
+        "page": 6,
+        "quote": "formal statistical testing for superiority of the change from baseline in best corrected visual acuity (BCVA) at week 48"
+      },
+      {
+        "field": "secondary_endpoints",
+        "page": 6,
+        "quote": "it remains as a secondary endpoint assessed at week 48"
+      }
+    ]
+  },
+  "eligibility": {
+    "inclusion": [
+      {
+        "number": "1",
+        "text": "Men or women \u226518 years of age (or country's legal age of adulthood if the legal age is >18 years) with type 1 or type 2 diabetes mellitus",
+        "category": "demographic",
+        "rule": {
+          "parameter": "age",
+          "operator": ">=",
+          "value": 18,
+          "value_max": null,
+          "unit": "years"
+        },
+        "page": 40
+      },
+      {
+        "number": "2",
+        "text": "DME with central involvement in the study eye with CRT \u2265300 \u00b5m (or \u2265320 \u00b5m on Spectralis) as determined by the reading center at the screening visit",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 40
+      },
+      {
+        "number": "3",
+        "text": "BCVA early treatment diabetic retinopathy study (ETDRS) letter score of 78 to 24 (approximate Snellen equivalent of 20/32 to 20/320) in the study eye with decreased vision determined to be primarily the result of DME",
+        "category": "other",
+        "rule": null,
+        "page": 40
+      },
+      {
+        "number": "4",
+        "text": "Willing and able to comply with clinic visits and study-related procedures",
+        "category": "consent",
+        "rule": null,
+        "page": 40
+      },
+      {
+        "number": "5",
+        "text": "Provide informed consent signed by study patient or legally acceptable representative",
+        "category": "consent",
+        "rule": null,
+        "page": 40
+      }
+    ],
+    "exclusion": [
+      {
+        "number": "1",
+        "text": "Evidence of macular edema due to any cause other than diabetes mellitus in either eye",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 40
+      },
+      {
+        "number": "2",
+        "text": "Active proliferative diabetic retinopathy in the study eye",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 40
+      },
+      {
+        "number": "3",
+        "text": "Panretinal laser photocoagulation (PRP) or macular laser photocoagulation in the study eye within 12 weeks (84 days) of the screening visit",
+        "category": "medical history",
+        "rule": null,
+        "page": 40
+      },
+      {
+        "number": "4",
+        "text": "IVT anti-VEGF treatment (aflibercept, ranibizumab, bevacizumab, brolucizumab, pegaptanib sodium) in the study eye within 12 weeks (84 days) of the screening visit",
+        "category": "medication",
+        "rule": null,
+        "page": 40
+      },
+      {
+        "number": "5",
+        "text": "Prior IVT investigational agents in either eye (eg, anti-ang-2/anti-VEGF bispecific monoclonal antibodies, gene therapy, etc.) at any time",
+        "category": "medication",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "6",
+        "text": "Treatment with ocriplasmin (JETREA\u00ae) in the study eye at any time",
+        "category": "medication",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "7",
+        "text": "Previous use of intraocular or periocular corticosteroids in the study eye within 16 weeks (112 days) of the screening visit, or ILUVIEN\u00ae or OZURDEX\u00ae IVT implants at any time",
+        "category": "medication",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "8",
+        "text": "History of vitreoretinal surgery (including scleral buckle) in the study eye",
+        "category": "medical history",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "9",
+        "text": "Any other intraocular surgery within 12 weeks (84 days) before the screening visit",
+        "category": "medical history",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "10",
+        "text": "Yttrium-aluminum-garnet (YAG) laser capsulotomy in the study eye within 4 weeks (28 days) of the screening visit",
+        "category": "medical history",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "11",
+        "text": "IOP \u226525 mmHg in the study eye",
+        "category": "laboratory",
+        "rule": {
+          "parameter": "IOP",
+          "operator": ">=",
+          "value": 25,
+          "value_max": null,
+          "unit": "mmHg"
+        },
+        "page": 41
+      },
+      {
+        "number": "12",
+        "text": "History of glaucoma filtration surgery in the past, or likely to need filtration surgery in the future in the study eye",
+        "category": "medical history",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "13",
+        "text": "Evidence of infectious blepharitis, keratitis, scleritis, or conjunctivitis in either eye within 4 weeks (28 days) of the screening visit",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "14",
+        "text": "Any intraocular inflammation/infection in either eye within 12 weeks (84 days) of the screening visit",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "15",
+        "text": "History of idiopathic or autoimmune uveitis in the study eye",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "16",
+        "text": "Vitreomacular traction or epiretinal membrane in the study eye evident on biomicroscopy or OCT that is thought to affect central vision",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "17",
+        "text": "Preretinal fibrosis involving the macula in the study eye",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "18",
+        "text": "Any history of macular hole of stage 2 and above in the study eye",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "19",
+        "text": "Current iris neovascularization, vitreous hemorrhage, or tractional retinal detachment visible at the screening assessments in the study eye",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "20",
+        "text": "History of corneal transplant or corneal dystrophy in study eye",
+        "category": "medical history",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "21",
+        "text": "Any concurrent ocular condition in the study eye which, in the opinion of the investigator, could either increase the risk to the patient beyond what is to be expected from standard procedures of IVT injections, or which otherwise may interfere with the injection procedure or with evaluation of efficacy or safety",
+        "category": "other",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "22",
+        "text": "Only 1 functional eye, even if that eye was otherwise eligible for the study (eg, BCVA of counting fingers or less in the eye with worse vision)",
+        "category": "other",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "23",
+        "text": "Structural damage to the center of the macula in the study eye that is likely to preclude improvement in BCVA following the resolution of macular edema including atrophy of the retinal pigment epithelium, subretinal fibrosis or scar, significant macular ischemia, or organized hard exudates",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "24",
+        "text": "Ocular conditions with poorer prognosis in the fellow eye",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "25",
+        "text": "Inability to obtain photographs, FA, or SD-OCT in the study eye, eg, due to media opacity, allergy to fluorescein dye, or lack of venous access",
+        "category": "other",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "26",
+        "text": "History of other disease, metabolic dysfunction, physical examination finding, or clinical laboratory finding giving reasonable suspicion of a disease or condition that contraindicates the use of an investigational drug or that might affect interpretation of the results of the study or render the patient at high risk for treatment complications",
+        "category": "medical history",
+        "rule": null,
+        "page": 42
+      },
+      {
+        "number": "27",
+        "text": "Any prior systemic (IV) anti-VEGF administration",
+        "category": "medication",
+        "rule": null,
+        "page": 42
+      },
+      {
+        "number": "28",
+        "text": "Uncontrolled diabetes mellitus as defined by hemoglobin A1c (HbA1c) > 12%",
+        "category": "laboratory",
+        "rule": {
+          "parameter": "HbA1c",
+          "operator": ">",
+          "value": 12,
+          "value_max": null,
+          "unit": "%"
+        },
+        "page": 42
+      },
+      {
+        "number": "29",
+        "text": "Uncontrolled blood pressure (defined as systolic >160 mmHg or diastolic >95 mmHg). Patients may be treated with up to 3 agents known to have anti-hypertensive effects for arterial hypertension to achieve adequate blood pressure control. This limit applies to drugs that could be used to treat hypertension even if their primary indication in the patient was not for blood pressure control. Any recent changes in medications known to affect blood must be stable for 12 weeks (84 days) prior to screening.",
+        "category": "laboratory",
+        "rule": null,
+        "page": 42
+      },
+      {
+        "number": "30",
+        "text": "History of cerebrovascular accident or myocardial infarction within 24 weeks (168 days) of screening visit",
+        "category": "medical history",
+        "rule": null,
+        "page": 42
+      },
+      {
+        "number": "31",
+        "text": "Renal failure, dialysis, or history of renal transplant",
+        "category": "medical history",
+        "rule": null,
+        "page": 42
+      },
+      {
+        "number": "32",
+        "text": "Known sensitivity to any of the compounds of the study formulation",
+        "category": "medical history",
+        "rule": null,
+        "page": 42
+      },
+      {
+        "number": "33",
+        "text": "Participation in an investigational study within 30 days prior to screening visit that involved treatment with any drug (excluding vitamins and minerals) or device",
+        "category": "medication",
+        "rule": null,
+        "page": 42
+      },
+      {
+        "number": "34",
+        "text": "Members of the clinical site study team and/or his/her immediate family, unless prior approval granted by the sponsor",
+        "category": "other",
+        "rule": null,
+        "page": 42
+      },
+      {
+        "number": "35",
+        "text": "Pregnant or breastfeeding women",
+        "category": "reproductive",
+        "rule": null,
+        "page": 42
+      },
+      {
+        "number": "36",
+        "text": "Men or women of childbearing potential (WOCBP)* who are unwilling to practice highly effective contraception prior to the initial dose/start of the first treatment, during the study, and for at least 4 months after the last dose. Highly effective contraceptive measures include: a. stable use of combined (estrogen and progestogen-containing) hormonal contraception (oral, intravaginal, transdermal) or progestogen-only hormonal contraception (oral, injectable, implantable) associated with inhibition of ovulation initiated 2 or more menstrual cycles prior to screening; b. intrauterine device (IUD); intrauterine hormone-releasing system (IUS); c. bilateral tubal ligation; d. vasectomy**; e. condom plus contraceptive sponge, foam, or jelly, or diaphragm plus contraceptive sponge, foam, or jelly; f. and/or sexual abstinence\u2020, \u2021. *Postmenopausal women must be amenorrhoeic for at least 12 months without an alternative medical cause in order not to be considered of childbearing potential. Pregnancy testing and contraception are not required for women with documented hysterectomy or tubal ligation. **Vasectomized partner or vasectomized study participant must have received medical assessment of the surgical success. \u2020Sexual abstinence is considered a highly effective method only if defined as refraining from heterosexual intercourse during the entire period of risk associated with the study treatments. The reliability of sexual abstinence needs to be evaluated in relation to the duration of the clinical trial and the preferred and usual lifestyle of the subject. \u2021Periodic abstinence (calendar, symptothermal, post-ovulation methods), withdrawal (coitus interruptus), spermicides only, and lactational amenorrhea method (LAM) are not acceptable methods of contraception. Female condom and male condom should not be used together.",
+        "category": "reproductive",
+        "rule": null,
+        "page": 42
+      },
+      {
+        "number": "PK-1",
+        "text": "Additional Exclusion Criteria for the PK Substudy: Prior treatment with IVT aflibercept in the fellow eye within 12 weeks (84 days) of the screening visit",
+        "category": "medication",
+        "rule": null,
+        "page": 43
+      },
+      {
+        "number": "PK-2",
+        "text": "Additional Exclusion Criteria for the PK Substudy: Other IVT anti-VEGF treatment (ranibizumab, bevacizumab, brolucizumab, pegaptanib sodium) in the fellow eye within 4 weeks (28 days) of the screening visit",
+        "category": "medication",
+        "rule": null,
+        "page": 43
+      },
+      {
+        "number": "PK-3",
+        "text": "Additional Exclusion Criteria for the PK Substudy: Patients with SBP >140 mmHg or diastolic blood pressure (DBP) >90 mmHg",
+        "category": "laboratory",
+        "rule": null,
+        "page": 43
+      },
+      {
+        "number": "PK-4",
+        "text": "Additional Exclusion Criteria for the PK Substudy: Patients with known cardiac arrhythmia",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 43
+      },
+      {
+        "number": "PK-5",
+        "text": "Additional Exclusion Criteria for the PK Substudy: Patients who, in the opinion of the investigator, are unlikely to have stable BP over the course of the study (eg, due to known or suspected non-compliance with medication)",
+        "category": "other",
+        "rule": null,
+        "page": 43
+      },
+      {
+        "number": "PK-6",
+        "text": "Additional Exclusion Criteria for the PK Substudy: Variation by more than 10% in the 3 pre-randomization BP measures recorded at the screening visits and at randomization",
+        "category": "laboratory",
+        "rule": null,
+        "page": 43
+      }
+    ],
+    "min_age_years": 18,
+    "max_age_years": null,
+    "sex": "all"
+  },
+  "soa": {
+    "visits": [
+      {
+        "id": "V1",
+        "label": "Screening Visit 1",
+        "period": "Screening",
+        "day": null,
+        "week": null,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 50
+      },
+      {
+        "id": "V2",
+        "label": "Baseline Visit 2",
+        "period": "Baseline",
+        "day": 1,
+        "week": 0,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 50
+      },
+      {
+        "id": "V3",
+        "label": "Visit 3",
+        "period": "Treatment",
+        "day": 29,
+        "week": 4,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 50
+      },
+      {
+        "id": "V4",
+        "label": "Visit 4",
+        "period": "Treatment",
+        "day": 57,
+        "week": 8,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 50
+      },
+      {
+        "id": "OV",
+        "label": "Optional Visit 4.1",
+        "period": "Treatment",
+        "day": null,
+        "week": null,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 50
+      },
+      {
+        "id": "V5",
+        "label": "Visit 5",
+        "period": "Treatment",
+        "day": 85,
+        "week": 12,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 50
+      },
+      {
+        "id": "V6",
+        "label": "Visit 6",
+        "period": "Treatment",
+        "day": 113,
+        "week": 16,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 50
+      },
+      {
+        "id": "V7",
+        "label": "Visit 7",
+        "period": "Treatment",
+        "day": 141,
+        "week": 20,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 50
+      },
+      {
+        "id": "V8",
+        "label": "Visit 8",
+        "period": "Treatment",
+        "day": 169,
+        "week": 24,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 50
+      },
+      {
+        "id": "V9",
+        "label": "Visit 9",
+        "period": "Treatment",
+        "day": 197,
+        "week": 28,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 50
+      },
+      {
+        "id": "V10",
+        "label": "Visit 10",
+        "period": "Treatment",
+        "day": 225,
+        "week": 32,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 50
+      },
+      {
+        "id": "V11",
+        "label": "Visit 11",
+        "period": "Treatment",
+        "day": 253,
+        "week": 36,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 50
+      },
+      {
+        "id": "V12",
+        "label": "Visit 12",
+        "period": "Treatment",
+        "day": 281,
+        "week": 40,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 50
+      },
+      {
+        "id": "V13",
+        "label": "Visit 13",
+        "period": "Treatment",
+        "day": 309,
+        "week": 44,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 50
+      },
+      {
+        "id": "V14",
+        "label": "Visit 14",
+        "period": "Treatment",
+        "day": 337,
+        "week": 48,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 50
+      },
+      {
+        "id": "V15",
+        "label": "Visit 15",
+        "period": "Treatment",
+        "day": 365,
+        "week": 52,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 52
+      },
+      {
+        "id": "V16",
+        "label": "Visit 16",
+        "period": "Treatment",
+        "day": 393,
+        "week": 56,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 52
+      },
+      {
+        "id": "V17",
+        "label": "Visit 17",
+        "period": "Treatment",
+        "day": 421,
+        "week": 60,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 52
+      },
+      {
+        "id": "V18",
+        "label": "Visit 18",
+        "period": "Treatment",
+        "day": 449,
+        "week": 64,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 52
+      },
+      {
+        "id": "V19",
+        "label": "Visit 19",
+        "period": "Treatment",
+        "day": 477,
+        "week": 68,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 52
+      },
+      {
+        "id": "V20",
+        "label": "Visit 20",
+        "period": "Treatment",
+        "day": 505,
+        "week": 72,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 52
+      },
+      {
+        "id": "V21",
+        "label": "Visit 21",
+        "period": "Treatment",
+        "day": 533,
+        "week": 76,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 52
+      },
+      {
+        "id": "V22",
+        "label": "Visit 22",
+        "period": "Treatment",
+        "day": 561,
+        "week": 80,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 52
+      },
+      {
+        "id": "V23",
+        "label": "Visit 23",
+        "period": "Treatment",
+        "day": 589,
+        "week": 84,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 52
+      },
+      {
+        "id": "V24",
+        "label": "Visit 24",
+        "period": "Treatment",
+        "day": 617,
+        "week": 88,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 52
+      },
+      {
+        "id": "V25",
+        "label": "Visit 25",
+        "period": "Treatment",
+        "day": 645,
+        "week": 92,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 52
+      },
+      {
+        "id": "V26",
+        "label": "EOS Visit 26",
+        "period": "End of study",
+        "day": 673,
+        "week": 96,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 52
+      }
+    ],
+    "procedures": [
+      {
+        "name": "Informed consent form (ICF)",
+        "category": "other",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Dense PK substudy ICF",
+        "category": "other",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Genomic substudy ICF",
+        "category": "other",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Future Biomedical Research ICF",
+        "category": "other",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Inclusion/Exclusion",
+        "category": "eligibility",
+        "visit_ids": [
+          "V1",
+          "V2"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Medical history",
+        "category": "eligibility",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Demographics",
+        "category": "eligibility",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Concomitant Medications",
+        "category": "other",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "OV",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "V16",
+          "V17",
+          "V18",
+          "V19",
+          "V20",
+          "V21",
+          "V22",
+          "V23",
+          "V24",
+          "V25",
+          "V26"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Randomization",
+        "category": "eligibility",
+        "visit_ids": [
+          "V2"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Study drug (active or sham)",
+        "category": "dosing",
+        "visit_ids": [
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "V16",
+          "V17",
+          "V18",
+          "V19",
+          "V20",
+          "V21",
+          "V22",
+          "V23",
+          "V24",
+          "V25"
+        ],
+        "footnote": "5"
+      },
+      {
+        "name": "DRM assessment",
+        "category": "dosing",
+        "visit_ids": [
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "V16",
+          "V17",
+          "V18",
+          "V19",
+          "V20",
+          "V21",
+          "V22",
+          "V23",
+          "V24",
+          "V25"
+        ],
+        "footnote": "6"
+      },
+      {
+        "name": "BCVA (ETDRS) and Refraction",
+        "category": "efficacy",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "V16",
+          "V17",
+          "V18",
+          "V19",
+          "V20",
+          "V21",
+          "V22",
+          "V23",
+          "V24",
+          "V25",
+          "V26"
+        ],
+        "footnote": "7"
+      },
+      {
+        "name": "IOP",
+        "category": "safety",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "V16",
+          "V17",
+          "V18",
+          "V19",
+          "V20",
+          "V21",
+          "V22",
+          "V23",
+          "V24",
+          "V25",
+          "V26"
+        ],
+        "footnote": "8"
+      },
+      {
+        "name": "Slit lamp examination",
+        "category": "safety",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "V16",
+          "V17",
+          "V18",
+          "V19",
+          "V20",
+          "V21",
+          "V22",
+          "V23",
+          "V24",
+          "V25",
+          "V26"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Indirect ophthalmoscopy",
+        "category": "safety",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "V16",
+          "V17",
+          "V18",
+          "V19",
+          "V20",
+          "V21",
+          "V22",
+          "V23",
+          "V24",
+          "V25",
+          "V26"
+        ],
+        "footnote": "9"
+      },
+      {
+        "name": "FA, FP",
+        "category": "efficacy",
+        "visit_ids": [
+          "V1",
+          "V5",
+          "V8",
+          "V11",
+          "V14",
+          "V17",
+          "V20",
+          "V23",
+          "V26"
+        ],
+        "footnote": "10"
+      },
+      {
+        "name": "SD-OCT",
+        "category": "efficacy",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "V16",
+          "V17",
+          "V18",
+          "V19",
+          "V20",
+          "V21",
+          "V22",
+          "V23",
+          "V24",
+          "V25",
+          "V26"
+        ],
+        "footnote": "10"
+      },
+      {
+        "name": "OCTA substudies",
+        "category": "efficacy",
+        "visit_ids": [
+          "V1",
+          "V5",
+          "V8",
+          "V11",
+          "V14",
+          "V17",
+          "V20",
+          "V23",
+          "V26"
+        ],
+        "footnote": "11"
+      },
+      {
+        "name": "NEI-VFQ-25",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V1",
+          "V8",
+          "V14",
+          "V17",
+          "V26"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Physical examination",
+        "category": "safety",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Vital signs",
+        "category": "safety",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "OV",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "V16",
+          "V17",
+          "V18",
+          "V19",
+          "V20",
+          "V21",
+          "V22",
+          "V23",
+          "V24",
+          "V25",
+          "V26"
+        ],
+        "footnote": "12"
+      },
+      {
+        "name": "ECG",
+        "category": "safety",
+        "visit_ids": [
+          "V1",
+          "V14",
+          "V26"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Adverse events",
+        "category": "safety",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "OV",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "V16",
+          "V17",
+          "V18",
+          "V19",
+          "V20",
+          "V21",
+          "V22",
+          "V23",
+          "V24",
+          "V25",
+          "V26"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Hematology",
+        "category": "laboratory",
+        "visit_ids": [
+          "V1",
+          "V14",
+          "V26"
+        ],
+        "footnote": "13"
+      },
+      {
+        "name": "Blood chemistry",
+        "category": "laboratory",
+        "visit_ids": [
+          "V1",
+          "V14",
+          "V26"
+        ],
+        "footnote": "13"
+      },
+      {
+        "name": "HbA1c",
+        "category": "laboratory",
+        "visit_ids": [
+          "V1",
+          "V14",
+          "V26"
+        ],
+        "footnote": "13"
+      },
+      {
+        "name": "Pregnancy test (women of childbearing potential)",
+        "category": "laboratory",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "V16",
+          "V17",
+          "V18",
+          "V19",
+          "V20",
+          "V21",
+          "V22",
+          "V23",
+          "V24",
+          "V25"
+        ],
+        "footnote": "14"
+      },
+      {
+        "name": "Urinalysis/UPCR",
+        "category": "laboratory",
+        "visit_ids": [
+          "V1",
+          "V14",
+          "V26"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "PK samples (Dense)",
+        "category": "pharmacokinetics",
+        "visit_ids": [
+          "V3",
+          "OV",
+          "V5",
+          "V9",
+          "V14"
+        ],
+        "footnote": "15, 17"
+      },
+      {
+        "name": "PK samples (Sparse)",
+        "category": "pharmacokinetics",
+        "visit_ids": [
+          "V2",
+          "V3",
+          "OV",
+          "V5",
+          "V9",
+          "V14"
+        ],
+        "footnote": "16, 17"
+      },
+      {
+        "name": "Genomic DNA sample",
+        "category": "pharmacokinetics",
+        "visit_ids": [
+          "V2"
+        ],
+        "footnote": "3"
+      },
+      {
+        "name": "Immunogenicity sample",
+        "category": "pharmacokinetics",
+        "visit_ids": [
+          "V2",
+          "V14"
+        ],
+        "footnote": "16, 17"
+      }
+    ],
+    "notes": [
+      "Screening Visit 1 day is given as '-21 to -1' and Optional Visit 4.1 as '60-64'; both stored as null because they are ranges, not single study days.",
+      "Optional Visit 4.1 has no week or visit window printed.",
+      "Visit windows of \u00b15 days are read from the header rows for Visits 3-26 and EOS; none printed for Screening, Baseline, or Optional Visit 4.1.",
+      "Dense PK at Baseline shows 'See schedule below' with no mark; the referenced schedule is not in the provided pages, so no baseline Dense PK visit is recorded.",
+      "Footnote texts 1-18 are not reproduced on the pages provided; footnote numbers are kept as references only.",
+      "Vital signs and PK samples at Optional Visit 4.1 carry a superscript 1 footnote; the mark is kept as a visit mark.",
+      "Pregnancy test at Screening is serum; all other pregnancy tests are urine.",
+      "The EOS Visit 26 column has no study drug or DRM marks, and the pregnancy test is blank there.",
+      "Concomitant medications on page 52 are marked for Visits 15-26 and EOS; the Screening/Baseline header on that page has no marks of its own."
+    ],
+    "pages": [
+      50,
+      51,
+      52,
+      53
+    ]
+  },
+  "issues": [
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Screening Visit 1 day is given as '-21 to -1' and Optional Visit 4.1 as '60-64'; both stored as null because they are ranges, not single study days."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Optional Visit 4.1 has no week or visit window printed."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Visit windows of \u00b15 days are read from the header rows for Visits 3-26 and EOS; none printed for Screening, Baseline, or Optional Visit 4.1."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Dense PK at Baseline shows 'See schedule below' with no mark; the referenced schedule is not in the provided pages, so no baseline Dense PK visit is recorded."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Footnote texts 1-18 are not reproduced on the pages provided; footnote numbers are kept as references only."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Vital signs and PK samples at Optional Visit 4.1 carry a superscript 1 footnote; the mark is kept as a visit mark."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Pregnancy test at Screening is serum; all other pregnancy tests are urine."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "The EOS Visit 26 column has no study drug or DRM marks, and the pregnancy test is blank there."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Concomitant medications on page 52 are marked for Visits 15-26 and EOS; the Screening/Baseline header on that page has no marks of its own."
+    }
+  ],
+  "meta": {
+    "seconds": 25.8,
+    "cost_usd": 0.0099,
+    "model": "claude-haiku-5-5",
+    "trace_id": "f669d43dda38419ab034b09ea9a0ec6e"
+  },
+  "registry_url": "https://clinicaltrials.gov/study/NCT04429503"
+}

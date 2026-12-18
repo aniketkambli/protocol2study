@@ -1,0 +1,390 @@
+{
+  "generated_at": "2026-12-18",
+  "studies": 6,
+  "metrics": {
+    "arms": 0.667,
+    "exclusion_recall": 0.808,
+    "inclusion_recall": 0.653,
+    "max_age": 1.0,
+    "min_age": 0.833,
+    "phase": 1.0,
+    "primary_endpoint": 0.667,
+    "sex": 1.0
+  },
+  "avg_cost_usd": 0.01,
+  "avg_seconds": 30.6,
+  "rows": [
+    {
+      "id": "NCT04133909",
+      "title": "A multi-center, randomized, double-blind, parallel-group, placebo-controlled study of mepolizumab 100 mg SC as add-on treatment in participants with COPD experiencing frequent exacerbations and characterized by eosinophil levels (Study 208657)",
+      "scores": {
+        "phase": 1.0,
+        "arms": 1.0,
+        "min_age": 1.0,
+        "max_age": 1.0,
+        "sex": 1.0,
+        "primary_endpoint": 1.0,
+        "inclusion_recall": 0.9166666666666666,
+        "exclusion_recall": 0.96
+      },
+      "detail": {
+        "phase": [
+          "Phase 3",
+          "Phase 3"
+        ],
+        "arms": [
+          2,
+          2
+        ],
+        "age": [
+          [
+            40,
+            null
+          ],
+          [
+            "40 Years",
+            null
+          ]
+        ],
+        "enrollment": [
+          800,
+          806
+        ],
+        "criteria_counts": {
+          "extracted": [
+            10,
+            24
+          ],
+          "registry": [
+            12,
+            25
+          ]
+        },
+        "primary_endpoint": [
+          [
+            "Annualized rate of moderate/severe exacerbations"
+          ],
+          [
+            "Annualized Rate of Moderate or Severe Exacerbations"
+          ]
+        ],
+        "missed_registry_criteria": [
+          "Participants must meet following randomization at Visit 2 to be randomized and commence the study intervention period: a) Participants that do not have documented historical blood eosinophil count of \u2265150 cells/\u03bcL prior to Screening Visit must meet this threshold based on the Screening Visit 1 assessment, b) Participants must have eosinophil count of \u2265300 cells/\u03bcL from the hematology sample collected at Screening Visit 0, c) Compliance with completion of the e-diary defined as completion of all questions on 5 or more days out of the 7 days immediately preceding Visit 2.",
+          "Participant will not be randomized if they meet any of the following randomization exclusion criteria at Visit 2: a) Participants who have pneumonia, exacerbation, lower respiratory infection during the Run-in period. b) Evidence of clinically significant abnormality in the hematological or biochemical screen at Visit 1, as judged by the Investigator. c) Participants who meet the following based on results from sample taken at Screening Visit 1: Alanine aminotransferase (ALT) \\>2x upper limit of normal (ULN), bilirubin \\>1.5 x ULN (isolated bilirubin \\>1.5 x ULN is acceptable if bilirubin is fractionated and direct bilirubin \\<35%), cirrhosis or current unstable liver or biliary disease per Investigator assessment defined by the presence of ascites, encephalopathy, coagulopathy, hypoalbuminaemia, oesophageal or gastric varices, or persistent jaundice. d) Participants who are pregnant or breastfeeding. Participants should not be randomized if they plan to become pregnant during the time of study participation. e) Participants that had an active COVID-19 infection during the Run-in period, either laboratory confirmed or according to the investigator's medical judgment or known to be in contact with active COVID-19 positive individuals within the past 14 days. f) Participants with a QT interval, from the ECG conducted at Visit 2, corrected with Fridericia's formula (QTcF) \\>450 msec (or QTcF \\>480 msec in participants with bundle branch block)."
+        ]
+      },
+      "cost_usd": 0.0105,
+      "seconds": 29.0
+    },
+    {
+      "id": "NCT04429503",
+      "title": "A RANDOMIZED, DOUBLE-MASKED, ACTIVE-CONTROLLED PHASE 2/3 STUDY OF THE EFFICACY AND SAFETY OF HIGH-DOSE AFLIBERCEPT IN PATIENTS WITH DIABETIC MACULAR EDEMA",
+      "scores": {
+        "phase": 1.0,
+        "arms": 1.0,
+        "min_age": 1.0,
+        "max_age": 1.0,
+        "sex": 1.0,
+        "primary_endpoint": 1.0,
+        "inclusion_recall": 0.75,
+        "exclusion_recall": 0.8
+      },
+      "detail": {
+        "phase": [
+          "Phase 2/3",
+          "Phase 2/3"
+        ],
+        "arms": [
+          3,
+          3
+        ],
+        "age": [
+          [
+            18,
+            null
+          ],
+          [
+            "18 Years",
+            null
+          ]
+        ],
+        "enrollment": [
+          null,
+          660
+        ],
+        "criteria_counts": {
+          "extracted": [
+            5,
+            42
+          ],
+          "registry": [
+            4,
+            5
+          ]
+        },
+        "primary_endpoint": [
+          [
+            "Change from baseline in best corrected visual acuity (BCVA) at week 48"
+          ],
+          [
+            "Change From Baseline in Best Corrected Visual Acuity (BCVA) (Early Treatment Diabetic Retinopathy Study [ETDRS] Letter Score) in the Study Eye at Week 48"
+          ]
+        ],
+        "missed_registry_criteria": [
+          "Provide informed consent signed by study participant or legally acceptable representative Extension Phase: All randomized patients that complete visit 26, week 96, as long as the patient 1) provides informed consent and 2) no treatment for DME has been given in the study eye other than the randomized study treatment. Key",
+          "Treatment with ocriplasmin (JETREA\u00ae) in the study eye at any time NOTE: Other Protocol Defined Inclusion/Exclusion Criteria Apply"
+        ]
+      },
+      "cost_usd": 0.0099,
+      "seconds": 25.8
+    },
+    {
+      "id": "NCT04464707",
+      "title": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Study Comparing the Efficacy, Safety, and Tolerability of Subcutaneous Administration of Fremanezumab Versus Placebo for the Preventive Treatment of Chronic Migraine in Pediatric Patients 6 to 17 Years of Age",
+      "scores": {
+        "phase": 1.0,
+        "arms": 0.0,
+        "min_age": 1.0,
+        "max_age": 1.0,
+        "sex": 1.0,
+        "primary_endpoint": 1.0,
+        "inclusion_recall": 0.5,
+        "exclusion_recall": 0.8888888888888888
+      },
+      "detail": {
+        "phase": [
+          "Phase 3",
+          "Phase 3"
+        ],
+        "arms": [
+          2,
+          3
+        ],
+        "age": [
+          [
+            6,
+            17
+          ],
+          [
+            "6 Years",
+            "17 Years"
+          ]
+        ],
+        "enrollment": [
+          278,
+          292
+        ],
+        "criteria_counts": {
+          "extracted": [
+            13,
+            21
+          ],
+          "registry": [
+            2,
+            9
+          ]
+        },
+        "primary_endpoint": [
+          [
+            "Mean change from baseline (28-day baseline period) in monthly average number of migraine days during the 12-week period after the first dose of IMP"
+          ],
+          [
+            "Mean Change From Baseline in Monthly Average Number of Migraine Days During 12-Week Period After the First Dose of Study Drug"
+          ]
+        ],
+        "missed_registry_criteria": [
+          "The participant or parent/caregiver maintain a prospectively collected headache diary NOTE: Additional criteria apply; please contact the investigator for more information.",
+          "The participant has a current or past medical history of hemiplegic migraine. NOTE: Additional criteria apply; please contact the investigator for more information."
+        ]
+      },
+      "cost_usd": 0.0069,
+      "seconds": 13.5
+    },
+    {
+      "id": "NCT05620823",
+      "title": "A Phase 3, Double-Blind, Randomized, Placebo-Controlled, Efficacy and Safety Study of Povorcitinib (INCB054707) in Participants With Moderate to Severe Hidradenitis Suppurativa",
+      "scores": {
+        "phase": 1.0,
+        "arms": 0.0,
+        "min_age": 1.0,
+        "max_age": 1.0,
+        "sex": 1.0,
+        "primary_endpoint": 0.0,
+        "inclusion_recall": 0.75,
+        "exclusion_recall": 0.2
+      },
+      "detail": {
+        "phase": [
+          "Phase 3",
+          "Phase 3"
+        ],
+        "arms": [
+          2,
+          3
+        ],
+        "age": [
+          [
+            18,
+            null
+          ],
+          [
+            "18 Years",
+            null
+          ]
+        ],
+        "enrollment": [
+          600,
+          608
+        ],
+        "criteria_counts": {
+          "extracted": [
+            8,
+            11
+          ],
+          "registry": [
+            8,
+            5
+          ]
+        },
+        "primary_endpoint": [
+          [
+            "Proportion of participants who achieve HiSCR at Week 12"
+          ],
+          [
+            "Percentage of Participants Who Achieved Hidradenitis Suppurativa Clinical Response 50 (HiSCR50) at Week 12"
+          ]
+        ],
+        "missed_registry_criteria": [
+          "Agreement to NOT use topical and systemic antibiotics for treatment of HS during the placebo-controlled period.",
+          "Agreement to NOT use a diluted bleach bath or topical antiseptic washes containing chlorhexidine gluconate or benzoyl peroxide on the areas affected by HS lesions during the placebo-controlled period. Note: Over-the-counter soap and water is allowed.",
+          "Women who are pregnant (or who are considering pregnancy) or breastfeeding.",
+          "Medical history including thrombocytopenia, coagulopathy or platelet dysfunction, Q-wave interval abnormalities, current or history of certain infections, cancer, lymphoproliferative disorders and other medical conditions at the discretion of the investigator.",
+          "Laboratory values outside of the protocol-defined ranges.",
+          "Further exclusion criteria apply."
+        ]
+      },
+      "cost_usd": 0.0092,
+      "seconds": 34.6
+    },
+    {
+      "id": "NCT05767034",
+      "title": "A randomized, parallel-group, double-blind, placebo-controlled, multicenter Phase III trial to evaluate efficacy and safety of secukinumab administered subcutaneously versus placebo, in combination with a glucocorticoid taper regimen, in patients with polymyalgia rheumatica (PMR)",
+      "scores": {
+        "phase": 1.0,
+        "arms": 1.0,
+        "min_age": 1.0,
+        "max_age": 1.0,
+        "sex": 1.0,
+        "primary_endpoint": 1.0,
+        "inclusion_recall": 1.0,
+        "exclusion_recall": 1.0
+      },
+      "detail": {
+        "phase": [
+          "Phase 3",
+          "Phase 3"
+        ],
+        "arms": [
+          3,
+          3
+        ],
+        "age": [
+          [
+            50,
+            null
+          ],
+          [
+            "50 Years",
+            null
+          ]
+        ],
+        "enrollment": [
+          360,
+          381
+        ],
+        "criteria_counts": {
+          "extracted": [
+            8,
+            27
+          ],
+          "registry": [
+            12,
+            6
+          ]
+        },
+        "primary_endpoint": [
+          [
+            "Proportion of participants achieving sustained remission at Week 52"
+          ],
+          [
+            "Proportion of Participants Achieving Sustained Remission (Secukinumab 300 mg Versus Placebo)"
+          ]
+        ],
+        "missed_registry_criteria": []
+      },
+      "cost_usd": 0.0124,
+      "seconds": 44.1
+    },
+    {
+      "id": "NCT06584916",
+      "title": "A Phase 3b, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Orforglipron Once Daily Versus Placebo for Maintenance of Body Weight Reduction in Participants Who Have Obesity or Overweight with Weight-Related Comorbidities (ATTAIN-MAINTAIN)",
+      "scores": {
+        "phase": 1.0,
+        "arms": 1.0,
+        "min_age": 0.0,
+        "max_age": 1.0,
+        "sex": 1.0,
+        "primary_endpoint": 0.0,
+        "inclusion_recall": 0.0,
+        "exclusion_recall": 1.0
+      },
+      "detail": {
+        "phase": [
+          "Phase 3",
+          "Phase 3"
+        ],
+        "arms": [
+          2,
+          2
+        ],
+        "age": [
+          [
+            null,
+            null
+          ],
+          [
+            "18 Years",
+            null
+          ]
+        ],
+        "enrollment": [
+          null,
+          376
+        ],
+        "criteria_counts": {
+          "extracted": [
+            5,
+            37
+          ],
+          "registry": [
+            1,
+            4
+          ]
+        },
+        "primary_endpoint": [
+          [
+            "Percent maintenance of body weight reduction (modified treatment-regimen estimand, primary) in participants who have reached a body weight plateau"
+          ],
+          [
+            "Percent Maintenance of Body Weight Reduction Achieved in SURMOUNT-5 in Participants Who Reached a Body Weight Plateau [TZP: Orforglipron 36 mg or MTD vs Placebo; SEMA: Orforglipron 36 mg or MTD vs Placebo]"
+          ]
+        ],
+        "missed_registry_criteria": [
+          "Have completed the SURMOUNT-5 study (NCT05822830; a trial of injectable tirzepatide \\[Zepbound\\] versus injectable semaglutide \\[Wegovy\\]) on study treatment"
+        ]
+      },
+      "cost_usd": 0.0118,
+      "seconds": 36.6
+    }
+  ]
+}

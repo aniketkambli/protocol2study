@@ -1,0 +1,1208 @@
+{
+  "id": "NCT04133909",
+  "file": "NCT04133909.pdf",
+  "pages": 147,
+  "overview": {
+    "title": "A multi-center, randomized, double-blind, parallel-group, placebo-controlled study of mepolizumab 100 mg SC as add-on treatment in participants with COPD experiencing frequent exacerbations and characterized by eosinophil levels (Study 208657)",
+    "protocol_number": "208657/ Amendment 6-STD",
+    "sponsor": "GlaxoSmithKline Research & Development Limited",
+    "phase": "Phase 3",
+    "indication": "Chronic Obstructive Pulmonary Disease (COPD) with frequent exacerbations and eosinophil levels",
+    "design": {
+      "randomized": true,
+      "blinding": "double-blind",
+      "control": "Placebo",
+      "summary": "Multi-center, randomized, placebo-controlled, parallel group, double-blind study of mepolizumab 100 mg SC versus placebo given every 4 weeks as add-on to optimized maintenance COPD therapy."
+    },
+    "arms": [
+      {
+        "name": "Mepolizumab",
+        "role": "experimental",
+        "intervention": "Mepolizumab 100 mg SC single injection every 4 weeks as liquid formulation in pre-filled safety syringe"
+      },
+      {
+        "name": "Placebo",
+        "role": "placebo comparator",
+        "intervention": "Placebo matching mepolizumab, SC every 4 weeks, as add-on to optimized maintenance COPD therapy"
+      }
+    ],
+    "planned_enrollment": 800,
+    "primary_endpoints": [
+      "Annualized rate of moderate/severe exacerbations"
+    ],
+    "secondary_endpoints": [
+      "Time to first moderate/severe exacerbation",
+      "Proportion of COPD assessment test (CAT) responders (\u22652 unit reduction in CAT score from Baseline) at Week 52",
+      "Proportion of St. George's Respiratory Questionnaire (SGRQ) total score responders (\u22654 point reduction from Baseline) at Week 52",
+      "Proportion of Evaluating Respiratory Symptoms in COPD (E-RS: COPD) responders (\u22652 unit reduction in total score from Baseline) at Week 52",
+      "Annualized rate of exacerbations requiring ED visit and/or hospitalization"
+    ],
+    "treatment_duration": "At least 52 weeks and up to 104 weeks",
+    "evidence": [
+      {
+        "field": "title",
+        "page": 1,
+        "quote": "A multi-center, randomized, double-blind, parallel-group, placebo-controlled study of mepolizumab 100 mg SC as add-on treatment"
+      },
+      {
+        "field": "protocol_number",
+        "page": 1,
+        "quote": "Protocol Number: 208657/ Amendment 6-STD"
+      },
+      {
+        "field": "sponsor",
+        "page": 1,
+        "quote": "GlaxoSmithKline Research & Development Limited"
+      },
+      {
+        "field": "phase",
+        "page": 1,
+        "quote": "Study Phase: IIIA"
+      },
+      {
+        "field": "indication",
+        "page": 16,
+        "quote": "Chronic Obstructive Pulmonary Disease (COPD) is characterized by persistent airflow limitation"
+      },
+      {
+        "field": "design",
+        "page": 18,
+        "quote": "This is a multi-center, randomized, placebo-controlled, parallel group, double-blind, trial"
+      },
+      {
+        "field": "arms",
+        "page": 18,
+        "quote": "This is a parallel group double-blind intervention study with 2 arms, one active mepolizumab and one placebo matching arm"
+      },
+      {
+        "field": "planned_enrollment",
+        "page": 19,
+        "quote": "approximately 800 randomized participants and an estimated total of 400 randomized participants per intervention group"
+      },
+      {
+        "field": "primary_endpoints",
+        "page": 17,
+        "quote": "Annualized rate of moderate/severe exacerbations"
+      },
+      {
+        "field": "secondary_endpoints",
+        "page": 17,
+        "quote": "Time to first moderate/severe exacerbation"
+      },
+      {
+        "field": "treatment_duration",
+        "page": 18,
+        "quote": "The study treatment period will be a minimum of 52 weeks up to a maximum of 104 weeks."
+      }
+    ]
+  },
+  "eligibility": {
+    "inclusion": [
+      {
+        "number": "1",
+        "text": "Participant must be at least 40 years of age at Screening Visit 1",
+        "category": "demographic",
+        "rule": {
+          "parameter": "age",
+          "operator": ">=",
+          "value": 40,
+          "value_max": null,
+          "unit": "years"
+        },
+        "page": 51
+      },
+      {
+        "number": "2",
+        "text": "A peripheral blood eosinophil count of \u2265300 cells/\u03bcL from the hematology sample collected at Screening Visit 0 AND A documented historical blood eosinophil count of \u2265150/\u03bcL in the 12 months prior to Screening Visit 0 that meets the following: It must have been measured between 12 months and 1 month prior to Visit 0, and it must not have been measured within 14 days of a COPD exacerbation. Participants with no documented historical blood eosinophil count of \u2265150 cells/\u00b5L must meet this threshold based on the Screening Visit 1 assessment in order to return for Randomization Visit 2.",
+        "category": "laboratory",
+        "rule": null,
+        "page": 51
+      },
+      {
+        "number": "3",
+        "text": "COPD Diagnosis: Participants with a clinically documented history of COPD for at least 1 year in accordance with the definition by the American Thoracic Society/European Respiratory Society [Celli, 2004]",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 51
+      },
+      {
+        "number": "4",
+        "text": "Severity of COPD: Participants must present with the following: \u2022 A measured pre- and post-salbutamol FEV1/FVC ratio of <0.70 at Screening Visit 1 to confirm the diagnosis of COPD \u2022 A measured post-salbutamol FEV1>20% and \u226480% of predicted normal values calculated using NHANES III reference equations [Hankinson, 1999; Hankinson, 2010] at Screening Visit 1.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 51
+      },
+      {
+        "number": "5",
+        "text": "History of Exacerbations: Participants must have a well-documented history (e.g., medical record verification) in the 12 months prior to Screening Visit 1 of: \u2022 Two or more moderate COPD exacerbations that were treated with systemic corticosteroids (intramuscular (IM), intravenous, or oral) with or without antibiotics OR \u2022 At least one severe COPD exacerbation requiring hospitalization Note: At least one exacerbation must have occurred while the participant was taking inhaled triple therapy, ICS plus LABA plus LAMA unless documented intolerance or safety risk with either of the two long-acting bronchodilators. If intolerance is documented, ICS plus LABA or ICS plus LAMA would be allowable after discussion with the Medical Monitor. Note: COPD exacerbation(s) related to laboratory confirmed COVID-19 infection must not be counted as COPD exacerbation(s) for inclusion in the study.",
+        "category": "medical history",
+        "rule": null,
+        "page": 52
+      },
+      {
+        "number": "6",
+        "text": "Concomitant COPD therapy: Participants must have a well-documented requirement for optimized standard of care background therapy that includes ICS plus 2 additional COPD medications (i.e., ICS-based triple therapy) for the 12 months prior to Screening Visit 1 and meets the following criteria: \u2022 Immediately prior to Screening Visit 1, minimum of 3 months of use of an a) inhaled corticosteroid at a dose \u2265500 mcg/day fluticasone propionate dose equivalent plus b) LABA and c) LAMA unless documentation of safety or intolerance issues related to LABA or LAMA. \u2022 For participants who are not continually maintained on ICS plus LABA plus LAMA for the entire 12 months prior to Visit 1 use of the following is allowed (but not in the 3 months immediately prior to Visit 1): a. inhaled corticosteroid at a dose \u2265500 mcg/day fluticasone propionate dose equivalent plus b. inhaled LABA or inhaled LAMA and c. Phosphodiesterase-4-inhibitors, methylxanthines, or scheduled daily use of short acting beta2-agonist (SABA) and/or short acting muscarinic antagonist (SAMA). Note: Where intolerance or safety risk is documented for either LAMA or LABA, ICS-based inhaled dual maintenance therapy, either ICS plus LABA or ICS plus LAMA, is allowed in the 12 months prior to Visit 1 and during the clinical trial but must be discussed with the Medical Monitor. Note: Participants must be willing to receive optimized maintenance COPD therapy for the duration of the study.",
+        "category": "medication",
+        "rule": null,
+        "page": 52
+      },
+      {
+        "number": "7",
+        "text": "Smoking Status: Current or former cigarette smokers with a history of cigarette smoking of \u226510 pack-years at Screening (Visit 1) [number of pack years = (number of cigarettes per day / 20) x number of years smoked (e.g., 20 cigarettes per day for 10 years, or 10 cigarettes per day for 20 years)]. Former smokers are defined as those who have stopped smoking for at least 6 months prior to Screening Visit 1. Note: Pipe and/or cigar use cannot be used to calculate pack-year history.",
+        "category": "other",
+        "rule": {
+          "parameter": "smoking history",
+          "operator": ">=",
+          "value": 10,
+          "value_max": null,
+          "unit": "pack-years"
+        },
+        "page": 53
+      },
+      {
+        "number": "8",
+        "text": "Male or female: Contraceptive use for women should be consistent with local regulations regarding the methods of contraception for those participating in clinical studies. Female Participants: A female participant is eligible to participate if she is not pregnant or breastfeeding, and at least one of the following conditions applies: o Is not a woman of childbearing potential (WOCBP) OR o Is a WOCBP and using a contraceptive method that is highly effective, with a failure rate of <1%, as described in Appendix 5, during the intervention period and for at least 16 weeks after the last dose of study intervention. The principal investigator (PI) should evaluate the effectiveness of the contraceptive method in relation to the first dose of study intervention. \u2022 A WOCBP must have a negative highly sensitive pregnancy urine test within 24 hours before the first dose of study intervention. If a urine test cannot be confirmed as negative (e.g., an ambiguous result), a serum pregnancy test is required. In such cases, the participant must be excluded from participation if the serum pregnancy result is positive. Additional requirements for pregnancy testing during and after study intervention are located in Appendix 5 \u2022 The Investigator is responsible for review of medical history, menstrual history, and recent sexual activity to decrease the risk of inclusion of a woman with an early undetected pregnancy",
+        "category": "reproductive",
+        "rule": null,
+        "page": 53
+      },
+      {
+        "number": "9",
+        "text": "Capable of giving signed informed consent which includes compliance with the requirements and restrictions listed in the informed consent form (ICF) and in this protocol.",
+        "category": "consent",
+        "rule": null,
+        "page": 53
+      },
+      {
+        "number": "10",
+        "text": "French participants: In France, a participant will be eligible for inclusion in this study only if either affiliated to or a beneficiary of a social security category.",
+        "category": "other",
+        "rule": null,
+        "page": 53
+      }
+    ],
+    "exclusion": [
+      {
+        "number": "1",
+        "text": "Asthma: Participants with a past history or concurrent diagnosis of asthma are excluded regardless of whether they have active or inactive disease.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 54
+      },
+      {
+        "number": "2",
+        "text": "Other respiratory disorders: The Investigator must judge that COPD is the primary diagnosis accounting for the clinical manifestations of the lung disease. Participants with \u03b11-antitrypsin deficiency as the underlying cause of COPD are excluded. Also, excluded are participants with active tuberculosis, lung cancer, bronchiectasis, sarcoidosis, lung fibrosis, primary pulmonary hypertension, interstitial lung diseases or other active pulmonary diseases.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 54
+      },
+      {
+        "number": "3",
+        "text": "COPD stability: Participants with pneumonia, COPD exacerbation, or lower respiratory tract infection within the 4 weeks prior to Screening Visit 1.",
+        "category": "medical history",
+        "rule": null,
+        "page": 54
+      },
+      {
+        "number": "4",
+        "text": "Lung resection: Participants with lung volume reduction surgery within the 12 months prior to Screening Visit 1.",
+        "category": "medical history",
+        "rule": null,
+        "page": 54
+      },
+      {
+        "number": "5",
+        "text": "Pulmonary rehabilitation program: Participation in the acute phase of a pulmonary rehabilitation program within 4 weeks prior to Screening Visit 1. Participants who are in the maintenance phase of a pulmonary rehabilitation program are not excluded.",
+        "category": "medical history",
+        "rule": null,
+        "page": 54
+      },
+      {
+        "number": "6",
+        "text": "Oxygen: Participants receiving treatment with oxygen more than 2 L/min at rest over 24 hrs. For Participants receiving oxygen treatment, participants should demonstrate an oxyhemoglobin saturation greater than or equal to 89% while breathing supplemental oxygen.",
+        "category": "medical history",
+        "rule": null,
+        "page": 54
+      },
+      {
+        "number": "7",
+        "text": "12-lead ECG at Screening Visit 1: Participants with a QT interval, from the ECG conducted at Screening Visit 1, corrected with Fridericia's formula (QTcF) >450 msec (or QTcF >480 msec in participants with bundle branch block). \u2022 QTcF is the QT interval corrected for heart rate according to Fridericia's formula that is selected for this study. It is either machine-read or manually over-read when not automatically machine read. This specific formula must be used to determine eligibility and discontinuation for an individual participant. \u2022 Participants are excluded if an abnormal ECG finding from the 12-lead ECG conducted at Screening Visit 1 is considered to be clinically significant and would impact the participant's participation during the study, based on the evaluation of the Investigator. Note: Where a single ECG demonstrates a prolonged QTcF interval, obtain two more ECGs readings at a minimum of 2 minutes apart over a brief recording period (e.g., 5-10 minutes), The average of the triplicate QTcF measurements should be used to determine eligibility",
+        "category": "laboratory",
+        "rule": {
+          "parameter": "QTcF",
+          "operator": ">",
+          "value": 450,
+          "value_max": null,
+          "unit": "msec"
+        },
+        "page": 54
+      },
+      {
+        "number": "8",
+        "text": "Unstable or life threatening cardiac disease: Participants with any of the following would be excluded: \u2022 Myocardial infarction or unstable angina in the 6 months prior to Screening Visit 1 \u2022 Unstable or life threatening cardiac arrhythmia requiring intervention in the 3 months prior to Screening Visit 1 \u2022 New York Heart Association (NYHA) Class IV Heart failure",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 55
+      },
+      {
+        "number": "9",
+        "text": "Other diseases/abnormalities: Participants with (historical or) current evidence of clinically significant, neurological, psychiatric, renal, hepatic, immunological, endocrine (including uncontrolled diabetes or thyroid disease) or hematological abnormalities that are uncontrolled. Significant is defined as any disease that, in the opinion of the Investigator, would put the safety of the participant at risk through participation, or which could affect the efficacy or safety analysis if the disease/condition exacerbated during the study.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 55
+      },
+      {
+        "number": "10",
+        "text": "Eosinophilic disease: Participants with other conditions that could lead to elevated eosinophils such as Hypereosinophilic syndromes including Eosinophilic Granulomatosis with Polyangiitis (EGPA, also known as Churg-Strauss Syndrome), or Eosinophilic Esophagitis.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 55
+      },
+      {
+        "number": "11",
+        "text": "Parasitic infection: Participants with a known, pre-existing parasitic infestation within 6 months prior to Screening Visit 1.",
+        "category": "medical history",
+        "rule": null,
+        "page": 55
+      },
+      {
+        "number": "12",
+        "text": "Malignancy: A current malignancy or previous history of cancer in remission for less than 12 months prior to Screening Visit 1 (Participants that had localized carcinoma of the skin or cervix which was resected for cure will not be excluded). Note: for South Korea: Korean participants with a diagnosis of malignancy within 5 years of Visit 1 are excluded.",
+        "category": "medical history",
+        "rule": null,
+        "page": 55
+      },
+      {
+        "number": "13",
+        "text": "Immunodeficiency: A known immunodeficiency (e.g. human immunodeficiency virus \u2013 HIV), other than that explained by the use of corticosteroids taken for COPD.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 55
+      },
+      {
+        "number": "14",
+        "text": "Liver disease: Cirrhosis or current unstable liver disease per investigator assessment defined by the presence of ascites, encephalopathy, coagulopathy, hypoalbuminaemia, esophageal or gastric varices, or persistent jaundice. Stable non-cirrhotic chronic liver disease (including Gilbert's syndrome, asymptomatic gallstones, and chronic stable hepatitis B or C) is acceptable if the participant otherwise meets entry criteria.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 55
+      },
+      {
+        "number": "15",
+        "text": "Previous mepolizumab studies: Participants who have received interventional product in previous mepolizumab studies are excluded.",
+        "category": "medication",
+        "rule": null,
+        "page": 55
+      },
+      {
+        "number": "16",
+        "text": "Monoclonal antibodies: Participants who have received any monoclonal antibody within 5 half-lives of Screening Visit 1",
+        "category": "medication",
+        "rule": null,
+        "page": 55
+      },
+      {
+        "number": "17",
+        "text": "Investigational medications: Participants who have received an investigational drug within 30 days of Visit 1, or within 5 drug half-lives of the investigational drug, whichever is longer (this also includes investigational formulations of a marketed product).",
+        "category": "medication",
+        "rule": null,
+        "page": 55
+      },
+      {
+        "number": "18",
+        "text": "Oral corticosteroids: Participants who have received short term use of oral corticosteroids within 30 days of Visit 1",
+        "category": "medication",
+        "rule": null,
+        "page": 56
+      },
+      {
+        "number": "19",
+        "text": "Hypersensitivity: Participants with a known allergy or sensitivity to any of the study interventions, or components thereof, or drug or other allergy that, in the opinion of the Investigator or Medical Monitor, contraindicates participation in the study or intolerance to another monoclonal antibody or biologic including history of anaphylaxis to another biologic",
+        "category": "other",
+        "rule": null,
+        "page": 56
+      },
+      {
+        "number": "20",
+        "text": "Non-compliance: Participants at risk of non-compliance, or unable to comply with the study procedures. Any infirmity, disability, or geographic location that would limit compliance for scheduled visits.",
+        "category": "other",
+        "rule": null,
+        "page": 56
+      },
+      {
+        "number": "21",
+        "text": "Questionable validity of consent: Participants with, conditions that will limit the validity of informed consent to participate in the study, e.g uncontrolled psychiatric disease or intellectual deficiency.",
+        "category": "consent",
+        "rule": null,
+        "page": 56
+      },
+      {
+        "number": "22",
+        "text": "Drug or alcohol abuse: A known or suspected history of alcohol or drug abuse within 2 years prior to Screening Visit 1.",
+        "category": "medical history",
+        "rule": null,
+        "page": 56
+      },
+      {
+        "number": "23",
+        "text": "Affiliation with Investigator Site: Is an Investigator, sub-Investigator, study coordinator, employee of a participating Investigator or study site, or immediate family member of the aforementioned that is involved in this study.",
+        "category": "other",
+        "rule": null,
+        "page": 56
+      },
+      {
+        "number": "24",
+        "text": "COVID-19: a- Participants that have a current active COVID-19 infection, either laboratory confirmed or according to the investigator's medical judgement. Note: Participants who have confirmed or suspected COVID-19 infection may be re-screened 4 weeks or more after the resolution of the COVID-19 infection and only after written approval from the study Medical Monitor. b- Participants known to be in contact with active COVID-19 positive individuals within the past 14 days. Note: Participants may be re-screened 14 days or more following the contact, during which the participant should remain symptom free, and only after written approval from the study Medical Monitor.",
+        "category": "medical history",
+        "rule": null,
+        "page": 56
+      }
+    ],
+    "min_age_years": 40,
+    "max_age_years": null,
+    "sex": "all"
+  },
+  "soa": {
+    "visits": [
+      {
+        "id": "V0",
+        "label": "Screening Visit 0 (3-21 days before Screening Visit 1)",
+        "period": "Screening",
+        "day": null,
+        "week": null,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 23
+      },
+      {
+        "id": "SV1",
+        "label": "Screening Visit 1 and start of 2-wk Run-in",
+        "period": "Screening",
+        "day": null,
+        "week": null,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 23
+      },
+      {
+        "id": "V2",
+        "label": "V2 (Wk 0, randomization)",
+        "period": "Intervention",
+        "day": 1,
+        "week": 0,
+        "window_minus_days": 7,
+        "window_plus_days": 7,
+        "page": 23
+      },
+      {
+        "id": "V3",
+        "label": "V3 (Wk 4)",
+        "period": "Intervention",
+        "day": 28,
+        "week": 4,
+        "window_minus_days": 7,
+        "window_plus_days": 7,
+        "page": 23
+      },
+      {
+        "id": "V4",
+        "label": "V4 (Wk 8)",
+        "period": "Intervention",
+        "day": 56,
+        "week": 8,
+        "window_minus_days": 7,
+        "window_plus_days": 7,
+        "page": 23
+      },
+      {
+        "id": "V5",
+        "label": "V5 (Wk 12)",
+        "period": "Intervention",
+        "day": 84,
+        "week": 12,
+        "window_minus_days": 7,
+        "window_plus_days": 7,
+        "page": 23
+      },
+      {
+        "id": "V6",
+        "label": "V6 (Wk 16)",
+        "period": "Intervention",
+        "day": 112,
+        "week": 16,
+        "window_minus_days": 7,
+        "window_plus_days": 7,
+        "page": 23
+      },
+      {
+        "id": "V7",
+        "label": "V7 (Wk 20)",
+        "period": "Intervention",
+        "day": 140,
+        "week": 20,
+        "window_minus_days": 7,
+        "window_plus_days": 7,
+        "page": 23
+      },
+      {
+        "id": "V8",
+        "label": "V8 (Wk 24)",
+        "period": "Intervention",
+        "day": 168,
+        "week": 24,
+        "window_minus_days": 7,
+        "window_plus_days": 7,
+        "page": 23
+      },
+      {
+        "id": "V9",
+        "label": "V9 (Wk 28)",
+        "period": "Intervention",
+        "day": 196,
+        "week": 28,
+        "window_minus_days": 7,
+        "window_plus_days": 7,
+        "page": 23
+      },
+      {
+        "id": "V10",
+        "label": "V10 (Wk 32)",
+        "period": "Intervention",
+        "day": 224,
+        "week": 32,
+        "window_minus_days": 7,
+        "window_plus_days": 7,
+        "page": 23
+      },
+      {
+        "id": "V11",
+        "label": "V11 (Wk 36)",
+        "period": "Intervention",
+        "day": 252,
+        "week": 36,
+        "window_minus_days": 7,
+        "window_plus_days": 7,
+        "page": 23
+      },
+      {
+        "id": "V12",
+        "label": "V12 (Wk 40)",
+        "period": "Intervention",
+        "day": 280,
+        "week": 40,
+        "window_minus_days": 7,
+        "window_plus_days": 7,
+        "page": 23
+      },
+      {
+        "id": "V13",
+        "label": "V13 (Wk 44)",
+        "period": "Intervention",
+        "day": 308,
+        "week": 44,
+        "window_minus_days": 7,
+        "window_plus_days": 7,
+        "page": 23
+      },
+      {
+        "id": "V14",
+        "label": "V14 (Wk 48)",
+        "period": "Intervention",
+        "day": 336,
+        "week": 48,
+        "window_minus_days": 7,
+        "window_plus_days": 7,
+        "page": 23
+      },
+      {
+        "id": "V15",
+        "label": "Exit Visit V15 (Wk 52)",
+        "period": "Intervention",
+        "day": 364,
+        "week": 52,
+        "window_minus_days": 7,
+        "window_plus_days": 7,
+        "page": 23
+      },
+      {
+        "id": "DIP",
+        "label": "Discontinue from IP Visit",
+        "period": "Early discontinuation/Withdrawal",
+        "day": null,
+        "week": null,
+        "window_minus_days": 7,
+        "window_plus_days": 7,
+        "page": 23
+      },
+      {
+        "id": "WD",
+        "label": "Withdraw from study Visit",
+        "period": "Early discontinuation/Withdrawal",
+        "day": null,
+        "week": null,
+        "window_minus_days": 7,
+        "window_plus_days": 7,
+        "page": 23
+      }
+    ],
+    "procedures": [
+      {
+        "name": "Medical history including cardiovascular (CV), CV risk factors, Hepatitis B and C, COVID-19, COPD and exacerbations",
+        "category": "eligibility",
+        "visit_ids": [
+          "SV1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Screening spirometry (including bronchodilator responsiveness testing)",
+        "category": "eligibility",
+        "visit_ids": [
+          "SV1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Parasite Screening",
+        "category": "eligibility",
+        "visit_ids": [
+          "SV1"
+        ],
+        "footnote": "footnote h (text not in extract)"
+      },
+      {
+        "name": "Total IgE",
+        "category": "eligibility",
+        "visit_ids": [
+          "SV1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "eDiary registration and training",
+        "category": "other",
+        "visit_ids": [
+          "SV1"
+        ],
+        "footnote": "footnote i (text not in extract)"
+      },
+      {
+        "name": "Concomitant Medication Assessment",
+        "category": "other",
+        "visit_ids": [
+          "V0",
+          "SV1",
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": "footnote j (text not in extract)"
+      },
+      {
+        "name": "Physical Examination",
+        "category": "safety",
+        "visit_ids": [
+          "SV1",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": "footnotes k and i (text not in extract)"
+      },
+      {
+        "name": "Vital Signs and pulse oximetry",
+        "category": "safety",
+        "visit_ids": [
+          "SV1",
+          "V2",
+          "V4",
+          "V6",
+          "V8",
+          "V10",
+          "V12",
+          "V14",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": "footnote l (text not in extract)"
+      },
+      {
+        "name": "ECG",
+        "category": "safety",
+        "visit_ids": [
+          "SV1",
+          "V2",
+          "V8",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "mMRC",
+        "category": "efficacy",
+        "visit_ids": [
+          "SV1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Urine Pregnancy Test",
+        "category": "laboratory",
+        "visit_ids": [
+          "SV1",
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": "footnote m (text not in extract)"
+      },
+      {
+        "name": "Hematology with differential",
+        "category": "laboratory",
+        "visit_ids": [
+          "SV1",
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V8",
+          "V11",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": "footnote n (text not in extract)"
+      },
+      {
+        "name": "Clinical Chemistry including liver chemistry",
+        "category": "laboratory",
+        "visit_ids": [
+          "SV1",
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V8",
+          "V11",
+          "V14",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": "footnote o (text not in extract)"
+      },
+      {
+        "name": "Immunogenicity sample",
+        "category": "laboratory",
+        "visit_ids": [
+          "V2",
+          "V8",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Blood Biomarker",
+        "category": "laboratory",
+        "visit_ids": [
+          "V2",
+          "V8",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": "footnote p (text not in extract)"
+      },
+      {
+        "name": "Genetics sample",
+        "category": "laboratory",
+        "visit_ids": [
+          "V9"
+        ],
+        "footnote": "footnote q (text not in extract); arrow spans V2 to V15"
+      },
+      {
+        "name": "Smoking Status",
+        "category": "other",
+        "visit_ids": [
+          "SV1",
+          "V8",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Smoking Cessation Counselling",
+        "category": "other",
+        "visit_ids": [
+          "SV1",
+          "V15"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Dispense Rescue medication",
+        "category": "dosing",
+        "visit_ids": [
+          "SV1",
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Register Visit in the interactive web response system (IWRS)",
+        "category": "other",
+        "visit_ids": [
+          "V0",
+          "SV1",
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Pre-bronchodilator Spirometry",
+        "category": "efficacy",
+        "visit_ids": [
+          "V2",
+          "V8",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Review of eDiary",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Provide medical problems and healthcare utilization worksheet",
+        "category": "other",
+        "visit_ids": [
+          "SV1",
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "DIP"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Review medical problems and healthcare utilization worksheet",
+        "category": "other",
+        "visit_ids": [
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "AE/SAE Assessment",
+        "category": "safety",
+        "visit_ids": [
+          "V0",
+          "SV1",
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": "footnote r (text not in extract)"
+      },
+      {
+        "name": "Review COPD symptoms summary report (based on eDiary)",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Administer Interventional Product",
+        "category": "dosing",
+        "visit_ids": [
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14"
+        ],
+        "footnote": "footnote z (text not in extract)"
+      },
+      {
+        "name": "eDiary close out",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": "footnote s on DIP (text not in extract)"
+      },
+      {
+        "name": "Complete eCRF",
+        "category": "other",
+        "visit_ids": [
+          "V0",
+          "SV1",
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Daily Symptom Diary",
+        "category": "patient-reported",
+        "visit_ids": [],
+        "footnote": "footnote t (text not in extract); arrow spans V2 to V14 with no individual marks"
+      },
+      {
+        "name": "CAT",
+        "category": "efficacy",
+        "visit_ids": [
+          "V2",
+          "V5",
+          "V8",
+          "V11",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "SGRQ-C",
+        "category": "efficacy",
+        "visit_ids": [
+          "V2",
+          "V5",
+          "V8",
+          "V11",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "EQ-5D-3L",
+        "category": "efficacy",
+        "visit_ids": [
+          "V2",
+          "V8",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Clinician rated response to therapy",
+        "category": "efficacy",
+        "visit_ids": [
+          "V4",
+          "V7",
+          "V10",
+          "V13",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Patient rated response to therapy",
+        "category": "efficacy",
+        "visit_ids": [
+          "V4",
+          "V7",
+          "V10",
+          "V13",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Patient global rating of COPD severity",
+        "category": "efficacy",
+        "visit_ids": [
+          "V2",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Patient global rating of change in COPD",
+        "category": "efficacy",
+        "visit_ids": [
+          "V4",
+          "V7",
+          "V10",
+          "V13",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "PK sub-study Informed Consent",
+        "category": "pharmacokinetics",
+        "visit_ids": [
+          "V0"
+        ],
+        "footnote": "footnote u (text not in extract); US and China only"
+      },
+      {
+        "name": "PK sample (PK sub-study only)",
+        "category": "pharmacokinetics",
+        "visit_ids": [
+          "V2",
+          "V3",
+          "V8",
+          "V15",
+          "DIP",
+          "WD"
+        ],
+        "footnote": "footnote v (text not in extract); US and China only"
+      },
+      {
+        "name": "Home healthcare for study procedures",
+        "category": "other",
+        "visit_ids": [
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14"
+        ],
+        "footnote": "footnote y (text not in extract); US and China only"
+      }
+    ],
+    "notes": [
+      "Visit windows: the header states the intervention period and exit visit window is \u00b17 days and the early discontinuation/withdrawal window is \u00b17 days; these were applied to V2-V15, DIP and WD. Day and week values for DIP and WD are not given.",
+      "V0 and Screening Visit 1 have no study day or week; the V0 window is given as 3-21 days before Screening Visit 1, which was not encoded as a day window.",
+      "Genetics sample: an arrow spans from V2 to V15 with a single X at V9; the mark was recorded at V9 only, and the arrow extent was not encoded.",
+      "Daily Symptom Diary: arrow spans V2 to V14 with no individual marks; visit_ids left empty.",
+      "Review of eDiary: marks read as V2 through V15 plus DIP and WD; the extracted text count of marks was slightly ambiguous, so the image reading was used.",
+      "Footnote texts for letters h through z (except a, b, c) are not provided in the extract, so footnotes are recorded by letter only.",
+      "Footnote a (screening sequencing and eosinophil rules) and footnote c (discontinuation and withdrawal timing) are shown in the extract but were not attached to rows beyond the letter references."
+    ],
+    "pages": [
+      23,
+      24,
+      25,
+      26,
+      27
+    ]
+  },
+  "issues": [
+    {
+      "level": "warning",
+      "area": "soa",
+      "message": "'Daily Symptom Diary' has no visits marked."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Visit windows: the header states the intervention period and exit visit window is \u00b17 days and the early discontinuation/withdrawal window is \u00b17 days; these were applied to V2-V15, DIP and WD. Day and week values for DIP and WD are not given."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "V0 and Screening Visit 1 have no study day or week; the V0 window is given as 3-21 days before Screening Visit 1, which was not encoded as a day window."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Genetics sample: an arrow spans from V2 to V15 with a single X at V9; the mark was recorded at V9 only, and the arrow extent was not encoded."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Daily Symptom Diary: arrow spans V2 to V14 with no individual marks; visit_ids left empty."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Review of eDiary: marks read as V2 through V15 plus DIP and WD; the extracted text count of marks was slightly ambiguous, so the image reading was used."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Footnote texts for letters h through z (except a, b, c) are not provided in the extract, so footnotes are recorded by letter only."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Footnote a (screening sequencing and eosinophil rules) and footnote c (discontinuation and withdrawal timing) are shown in the extract but were not attached to rows beyond the letter references."
+    }
+  ],
+  "meta": {
+    "seconds": 29.0,
+    "cost_usd": 0.0105,
+    "model": "claude-haiku-5-5",
+    "trace_id": "1789dd385aa748e7a473ef9e768c0f40"
+  },
+  "registry_url": "https://clinicaltrials.gov/study/NCT04133909"
+}

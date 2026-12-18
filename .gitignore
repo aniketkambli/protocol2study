@@ -7,3 +7,5 @@ web/dist/
 .DS_Store
 .pytest_cache/
 data/**/*.pdf
+data/extractions/u-*
+data/reviews/u-*

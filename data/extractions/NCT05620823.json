@@ -1,0 +1,1081 @@
+{
+  "id": "NCT05620823",
+  "file": "NCT05620823.pdf",
+  "pages": 132,
+  "overview": {
+    "title": "A Phase 3, Double-Blind, Randomized, Placebo-Controlled, Efficacy and Safety Study of Povorcitinib (INCB054707) in Participants With Moderate to Severe Hidradenitis Suppurativa",
+    "protocol_number": "INCB 54707-301",
+    "sponsor": "Incyte Corporation",
+    "phase": "Phase 3",
+    "indication": "Moderate to severe hidradenitis suppurativa (Hurley Stage II or III)",
+    "design": {
+      "randomized": true,
+      "blinding": "double-blind",
+      "control": "placebo",
+      "summary": "Phase 3, multicenter, randomized, parallel-group, placebo-controlled, double-blind study of povorcitinib QD versus placebo over a 12-week period, followed by a 42-week double-blind extension period."
+    },
+    "arms": [
+      {
+        "name": "Povorcitinib",
+        "role": "experimental",
+        "intervention": "Povorcitinib (dose not specified in extracted text) orally QD"
+      },
+      {
+        "name": "Placebo",
+        "role": "placebo comparator",
+        "intervention": "Placebo orally QD"
+      }
+    ],
+    "planned_enrollment": 600,
+    "primary_endpoints": [
+      "Proportion of participants who achieve HiSCR at Week 12"
+    ],
+    "secondary_endpoints": [
+      "Proportion of participants who achieve HiSCR75 at Week 12",
+      "Proportion of participants with flare by Week 12",
+      "Proportion of participants with a >=3-point decrease in Skin Pain NRS at Week 12 among participants with baseline Skin Pain NRS >=3 (US/FDA)",
+      "Proportion of participants who achieve Skin Pain NRS30 at Week 12 among participants with baseline Skin Pain NRS >=3 (EU/EMA)"
+    ],
+    "treatment_duration": "12-week double-blind PC period followed by 42-week double-blind EXT period (up to approximately 54 weeks of treatment)",
+    "evidence": [
+      {
+        "field": "title",
+        "page": 1,
+        "quote": "A Phase 3, Double-Blind, Randomized, Placebo-Controlled, Efficacy and Safety Study of Povorcitinib (INCB054707) in Participants With Moderate to Severe Hidradenitis Suppurativa"
+      },
+      {
+        "field": "protocol_number",
+        "page": 14,
+        "quote": "Protocol Number: INCB 54707-301"
+      },
+      {
+        "field": "sponsor",
+        "page": 2,
+        "quote": "Sponsor: Incyte Corporation"
+      },
+      {
+        "field": "phase",
+        "page": 15,
+        "quote": "Study Phase Phase 3"
+      },
+      {
+        "field": "indication",
+        "page": 15,
+        "quote": "Treatment of patients 18 years and older with moderate to severe HS who have a history of inadequate response, intolerance, or contraindication to an adequate course of conventional systemic therapy for HS."
+      },
+      {
+        "field": "design",
+        "page": 15,
+        "quote": "This is a Phase 3, multicenter, randomized, parallel-group, PC, double-blind study"
+      },
+      {
+        "field": "arms",
+        "page": 16,
+        "quote": "will be randomized 1:1:1 to povorcitinib (mg or mg) or placebo (see Figure 1)."
+      },
+      {
+        "field": "planned_enrollment",
+        "page": 15,
+        "quote": "Approximately 600 participants will be randomized 1:1:1"
+      },
+      {
+        "field": "primary_endpoints",
+        "page": 14,
+        "quote": "Proportion of participants who achieve Hidradenitis Suppurativa Clinical Response (HiSCR) at Week 12."
+      },
+      {
+        "field": "secondary_endpoints",
+        "page": 14,
+        "quote": "Proportion of participants who achieve Hidradenitis Suppurativa Clinical Response 75 (HiSCR75) at Week 12."
+      },
+      {
+        "field": "treatment_duration",
+        "page": 15,
+        "quote": "PC period (double-blind): 12 weeks EXT period (double-blind): 42 weeks"
+      }
+    ]
+  },
+  "eligibility": {
+    "inclusion": [
+      {
+        "number": "1",
+        "text": "Ability to comprehend and willingness to sign a written ICF for the study.",
+        "category": "consent",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "2",
+        "text": "Age \u2265 18 years at the time of signing the ICF.",
+        "category": "demographic",
+        "rule": {
+          "parameter": "age",
+          "operator": ">=",
+          "value": 18,
+          "value_max": null,
+          "unit": "years"
+        },
+        "page": 41
+      },
+      {
+        "number": "3",
+        "text": "Diagnosis of moderate to severe HS for at least 3 months prior to the screening visit.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "4",
+        "text": "Total abscess and inflammatory nodule count of at least 5 at both the screening and baseline visits (see Section 8.2.1).",
+        "category": "diagnosis",
+        "rule": {
+          "parameter": "abscess and inflammatory nodule count",
+          "operator": ">=",
+          "value": 5,
+          "value_max": null,
+          "unit": "count"
+        },
+        "page": 41
+      },
+      {
+        "number": "5",
+        "text": "HS lesions in at least 2 distinct anatomical areas (examples include but are not limited to left and right axilla or left and right inguinocrural fold), 1 of which must be at least Hurley Stage II or Hurley Stage III, at both the screening and baseline visits (see Section 8.2.2).",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "6",
+        "text": "Documented history of inadequate response to at least a 3-month course of at least 1 conventional systemic therapy (oral antibiotic or biologic drug) for HS (or demonstrated intolerance to, or have a contraindication to, a conventional systemic therapy for treatment of their HS; see Section 6.6.1.1).",
+        "category": "medication",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "9",
+        "text": "Agreement to use contraception (see Appendix A), as follows: a. Female participants of childbearing potential (WOCBP) must agree to take appropriate precautions to avoid pregnancy with a highly effective method (ie, at least 99% certainty) from screening through 90 days after the last dose of study drug. Permitted methods that are at least 99% effective in preventing pregnancy should be communicated to the participants and their understanding confirmed. Note: This criterion does not apply to women of nonchildbearing potential (WONCBP), as defined in Appendix A. b. All women must agree to not donate eggs (ova, oocytes) for the purposes of assisted reproduction during the study and for at least 90 days after receiving the last dose of study drug. c. A male participant who is sexually active with a woman of childbearing potential (WOCBP) must agree to use a highly effective barrier method of birth control (as described in Appendix A) during the study and for at least 90 days after receiving the last dose of study drug. d. All men must agree to not donate sperm during the study and for at least 90 days after receiving the last dose of study drug.",
+        "category": "reproductive",
+        "rule": null,
+        "page": 41
+      },
+      {
+        "number": "10",
+        "text": "Willing and able to comply with the study protocol and procedures.",
+        "category": "consent",
+        "rule": null,
+        "page": 41
+      }
+    ],
+    "exclusion": [
+      {
+        "number": "1",
+        "text": "Presence of > 20 draining tunnels (fistulas) at either the screening or baseline visit.",
+        "category": "diagnosis",
+        "rule": {
+          "parameter": "draining tunnels (fistulas)",
+          "operator": ">",
+          "value": 20,
+          "value_max": null,
+          "unit": "count"
+        },
+        "page": 41
+      },
+      {
+        "number": "4",
+        "text": "A screening 12-lead ECG that demonstrates clinically significant abnormalities requiring treatment (eg, acute myocardial infarction, serious tachyarrhythmias or bradyarrhythmias) or that is indicative of serious underlying heart disease (eg, cardiomyopathy, major congenital heart disease, low voltage in all leads, Wolff-Parkinson-White syndrome) or criteria associated with Q wave interval (QT)/Fridericia-corrected Q wave interval (QTcF) abnormalities.",
+        "category": "laboratory",
+        "rule": null,
+        "page": 42
+      },
+      {
+        "number": "5",
+        "text": "Have undergone significant trauma or major surgery (per investigator's assessment) within 30 days preceding the screening visit.",
+        "category": "medical history",
+        "rule": null,
+        "page": 42
+      },
+      {
+        "number": "6",
+        "text": "History of clinically significant (per investigator's judgment) drug or alcohol abuse within 6 months preceding the screening visit.",
+        "category": "medical history",
+        "rule": null,
+        "page": 42
+      },
+      {
+        "number": "9",
+        "text": "At the screening visit, any of the laboratory abnormalities defined in Table 9.",
+        "category": "laboratory",
+        "rule": null,
+        "page": 43
+      },
+      {
+        "number": "10",
+        "text": "Evidence of infection with Mycobacterium tuberculosis (ie, TB) as defined in Section 8.3.5.2.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 44
+      },
+      {
+        "number": "11",
+        "text": "Active HIV or acquired immunodeficiency syndrome. Active HIV is defined as confirmed positive anti-HIV antibody test (see Section 8.3.5.3).",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 44
+      },
+      {
+        "number": "12",
+        "text": "Evidence of HBV or HCV infection or risk of reactivation (see Section 8.3.5.4).",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 44
+      },
+      {
+        "number": "13",
+        "text": "Known hypersensitivity or severe reaction to povorcitinib or excipients of povorcitinib (refer to the IB) and/or other products in the same class.",
+        "category": "medication",
+        "rule": null,
+        "page": 44
+      },
+      {
+        "number": "14",
+        "text": "Any condition, laboratory result, or result of screening assessments that would, in the investigator's and sponsor's (or designee's) judgment, interfere with full participation in the study, including administration of study drug and attending required study visits, pose a significant risk to the participant, or interfere with interpretation of study data.",
+        "category": "other",
+        "rule": null,
+        "page": 44
+      },
+      {
+        "number": "15",
+        "text": "The following participants are excluded in France: vulnerable populations according to article L.1121-6 of the French Public Health Code and adults under legal protection or who are unable to express their consent per article L.1121-8 of the French Public Health Code.",
+        "category": "consent",
+        "rule": null,
+        "page": 44
+      }
+    ],
+    "min_age_years": 18,
+    "max_age_years": null,
+    "sex": "all"
+  },
+  "soa": {
+    "visits": [
+      {
+        "id": "SCR",
+        "label": "Screening (Days \u221228 to \u22121)",
+        "period": "Screening",
+        "day": null,
+        "week": null,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 17
+      },
+      {
+        "id": "D1",
+        "label": "Baseline (Day 1)",
+        "period": "PC",
+        "day": 1,
+        "week": null,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 17
+      },
+      {
+        "id": "W3",
+        "label": "Wk 3 (\u00b1 3 d)",
+        "period": "PC",
+        "day": null,
+        "week": 3,
+        "window_minus_days": 3,
+        "window_plus_days": 3,
+        "page": 17
+      },
+      {
+        "id": "W6",
+        "label": "Wk 6 (\u00b1 3 d)",
+        "period": "PC",
+        "day": null,
+        "week": 6,
+        "window_minus_days": 3,
+        "window_plus_days": 3,
+        "page": 17
+      },
+      {
+        "id": "W9",
+        "label": "Wk 9 (\u00b1 3 d)",
+        "period": "PC",
+        "day": null,
+        "week": 9,
+        "window_minus_days": 3,
+        "window_plus_days": 3,
+        "page": 17
+      },
+      {
+        "id": "W12",
+        "label": "Wk 12 (\u00b1 3 d) EOT1 (or ET1)",
+        "period": "PC",
+        "day": null,
+        "week": 12,
+        "window_minus_days": 3,
+        "window_plus_days": 3,
+        "page": 17
+      },
+      {
+        "id": "W15",
+        "label": "Wk 15 (\u00b1 3 d)",
+        "period": "EXT",
+        "day": null,
+        "week": 15,
+        "window_minus_days": 3,
+        "window_plus_days": 3,
+        "page": 17
+      },
+      {
+        "id": "W18",
+        "label": "Wk 18 (\u00b1 3 d)",
+        "period": "EXT",
+        "day": null,
+        "week": 18,
+        "window_minus_days": 3,
+        "window_plus_days": 3,
+        "page": 17
+      },
+      {
+        "id": "W24",
+        "label": "Wk 24 (\u00b1 5 d)",
+        "period": "EXT",
+        "day": null,
+        "week": 24,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 17
+      },
+      {
+        "id": "W30_36",
+        "label": "Wk 30, Wk 36 (\u00b1 5 d)",
+        "period": "EXT",
+        "day": null,
+        "week": null,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 17
+      },
+      {
+        "id": "W42_48",
+        "label": "Wk 42, Wk 48 (\u00b1 5 d)",
+        "period": "EXT",
+        "day": null,
+        "week": null,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 17
+      },
+      {
+        "id": "W54",
+        "label": "Wk 54 (\u00b1 5 d) EOT2 (or ET2)",
+        "period": "EXT",
+        "day": null,
+        "week": 54,
+        "window_minus_days": 5,
+        "window_plus_days": 5,
+        "page": 17
+      },
+      {
+        "id": "EOS",
+        "label": "30 d (+ 7 d) After EOT or ET (EOS)",
+        "period": "Safety Follow-Up",
+        "day": null,
+        "week": null,
+        "window_minus_days": 0,
+        "window_plus_days": 7,
+        "page": 17
+      }
+    ],
+    "procedures": [
+      {
+        "name": "Informed consent",
+        "category": "other",
+        "visit_ids": [
+          "SCR"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Inclusion/exclusion criteria",
+        "category": "eligibility",
+        "visit_ids": [
+          "SCR",
+          "D1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Demographic data, medical history, and HS medical and treatment history",
+        "category": "eligibility",
+        "visit_ids": [
+          "SCR"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Prior/concomitant medications",
+        "category": "other",
+        "visit_ids": [
+          "SCR",
+          "D1",
+          "W3",
+          "W6",
+          "W9",
+          "W12",
+          "W15",
+          "W18",
+          "W24",
+          "W30_36",
+          "W42_48",
+          "W54",
+          "EOS"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Contact IRT",
+        "category": "dosing",
+        "visit_ids": [
+          "SCR",
+          "D1",
+          "W3",
+          "W6",
+          "W9",
+          "W12",
+          "W15",
+          "W18",
+          "W24",
+          "W30_36",
+          "W42_48",
+          "W54"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Randomization",
+        "category": "dosing",
+        "visit_ids": [
+          "D1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Dispense study drug",
+        "category": "dosing",
+        "visit_ids": [
+          "D1",
+          "W3",
+          "W6",
+          "W9",
+          "W12",
+          "W15",
+          "W18",
+          "W24",
+          "W30_36",
+          "W42_48"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Distribute trial participant card",
+        "category": "other",
+        "visit_ids": [
+          "SCR"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Collect study drug and review drug compliance",
+        "category": "dosing",
+        "visit_ids": [
+          "W3",
+          "W6",
+          "W9",
+          "W12",
+          "W15",
+          "W18",
+          "W24",
+          "W30_36",
+          "W42_48",
+          "W54"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Dispense eDiary (handheld device) and instruct participant on use",
+        "category": "patient-reported",
+        "visit_ids": [
+          "SCR"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Collect eDiary (handheld device) from participant",
+        "category": "patient-reported",
+        "visit_ids": [
+          "W54"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Follow-up phone call for daily diary compliance (1 week before baseline visit and 1 week before Week 12 visit)",
+        "category": "patient-reported",
+        "visit_ids": [
+          "SCR",
+          "W12"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Study drug administration diary",
+        "category": "patient-reported",
+        "visit_ids": [],
+        "footnote": "Study drug administration diary to be completed daily by participant (baseline through Week 54)"
+      },
+      {
+        "name": "Review diary compliance",
+        "category": "patient-reported",
+        "visit_ids": [
+          "W3",
+          "W6",
+          "W9",
+          "W12",
+          "W15",
+          "W18",
+          "W24",
+          "W30_36",
+          "W42_48",
+          "W54"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "[redacted row]",
+        "category": "other",
+        "visit_ids": [
+          "W12",
+          "W54"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "[redacted row]",
+        "category": "other",
+        "visit_ids": [
+          "D1",
+          "W3",
+          "W6",
+          "W9",
+          "W12",
+          "W15",
+          "W18",
+          "W24",
+          "W30_36",
+          "W42_48",
+          "W54",
+          "EOS"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "AE assessments (If an AE is noted, relevant body systems should be physically examined)",
+        "category": "safety",
+        "visit_ids": [
+          "SCR",
+          "D1",
+          "W3",
+          "W6",
+          "W9",
+          "W12",
+          "W15",
+          "W18",
+          "W24",
+          "W30_36",
+          "W42_48",
+          "W54",
+          "EOS"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Contraception check",
+        "category": "safety",
+        "visit_ids": [
+          "SCR",
+          "D1",
+          "W3",
+          "W6",
+          "W9",
+          "W12",
+          "W15",
+          "W18",
+          "W24",
+          "W30_36",
+          "W42_48",
+          "W54",
+          "EOS"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Comprehensive physical examination",
+        "category": "safety",
+        "visit_ids": [
+          "SCR",
+          "D1",
+          "W12",
+          "W54"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Height",
+        "category": "safety",
+        "visit_ids": [
+          "SCR"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Weight",
+        "category": "safety",
+        "visit_ids": [
+          "SCR",
+          "D1",
+          "W12",
+          "W54"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Vital signs",
+        "category": "safety",
+        "visit_ids": [
+          "SCR",
+          "D1",
+          "W3",
+          "W6",
+          "W9",
+          "W12",
+          "W15",
+          "W18",
+          "W24",
+          "W30_36",
+          "W42_48",
+          "W54",
+          "EOS"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "12-lead ECG",
+        "category": "safety",
+        "visit_ids": [
+          "SCR",
+          "W12",
+          "W54"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Lesion assessment and count",
+        "category": "efficacy",
+        "visit_ids": [
+          "SCR",
+          "D1",
+          "W3",
+          "W6",
+          "W9",
+          "W12",
+          "W15",
+          "W18",
+          "W24",
+          "W30_36",
+          "W42_48",
+          "W54",
+          "EOS"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Hurley stage assessment",
+        "category": "efficacy",
+        "visit_ids": [
+          "SCR",
+          "D1",
+          "W12",
+          "W24",
+          "W54"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Photography (subset of sites/participants)",
+        "category": "efficacy",
+        "visit_ids": [
+          "D1",
+          "W12",
+          "W24"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Skin Pain NRS",
+        "category": "patient-reported",
+        "visit_ids": [],
+        "footnote": "PRO daily diary (screening through Week 54)"
+      },
+      {
+        "name": "[redacted row, PRO daily diary]",
+        "category": "patient-reported",
+        "visit_ids": [],
+        "footnote": "PRO daily diary (screening through Week 54)"
+      },
+      {
+        "name": "[redacted row, PRO daily diary]",
+        "category": "patient-reported",
+        "visit_ids": [],
+        "footnote": "PRO daily diary (screening through Week 54)"
+      },
+      {
+        "name": "[redacted row, QoL and health economics]",
+        "category": "patient-reported",
+        "visit_ids": [],
+        "footnote": null
+      },
+      {
+        "name": "DLQI",
+        "category": "patient-reported",
+        "visit_ids": [
+          "D1",
+          "W3",
+          "W6",
+          "W9",
+          "W12",
+          "W15",
+          "W18",
+          "W24",
+          "W30_36",
+          "W42_48",
+          "W54",
+          "EOS"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "FACIT-F",
+        "category": "patient-reported",
+        "visit_ids": [
+          "D1",
+          "W3",
+          "W6",
+          "W9",
+          "W12",
+          "W15",
+          "W18",
+          "W24",
+          "W30_36",
+          "W42_48",
+          "W54",
+          "EOS"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "[redacted row]",
+        "category": "other",
+        "visit_ids": [],
+        "footnote": null
+      },
+      {
+        "name": "Serum FSH (WOCBP only)",
+        "category": "laboratory",
+        "visit_ids": [
+          "SCR"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Serum pregnancy test (WOCBP only)",
+        "category": "laboratory",
+        "visit_ids": [
+          "SCR",
+          "EOS"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Urine pregnancy test (WOCBP only; conducted at study site)",
+        "category": "laboratory",
+        "visit_ids": [
+          "D1",
+          "W3",
+          "W6",
+          "W9",
+          "W12",
+          "W15",
+          "W18",
+          "W24",
+          "W30_36",
+          "W42_48",
+          "W54"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "TB assessment",
+        "category": "laboratory",
+        "visit_ids": [
+          "SCR"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "HIV testing",
+        "category": "laboratory",
+        "visit_ids": [
+          "SCR"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Hepatitis testing",
+        "category": "laboratory",
+        "visit_ids": [
+          "SCR"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "HBV DNA (for required participants)",
+        "category": "laboratory",
+        "visit_ids": [
+          "SCR",
+          "W12",
+          "W24",
+          "W30_36",
+          "W42_48",
+          "W54"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Chemistry and hematology",
+        "category": "laboratory",
+        "visit_ids": [
+          "SCR",
+          "D1",
+          "W3",
+          "W6",
+          "W9",
+          "W12",
+          "W15",
+          "W18",
+          "W24",
+          "W30_36",
+          "W42_48",
+          "W54",
+          "EOS"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Coagulation panel",
+        "category": "laboratory",
+        "visit_ids": [
+          "SCR",
+          "D1",
+          "W12",
+          "W54",
+          "EOS"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Urinalysis",
+        "category": "laboratory",
+        "visit_ids": [
+          "SCR",
+          "D1",
+          "W12",
+          "W24",
+          "W54",
+          "EOS"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Nicotine metabolite screen (urine)",
+        "category": "laboratory",
+        "visit_ids": [
+          "D1",
+          "W54"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Lipid panel (fasting required)",
+        "category": "laboratory",
+        "visit_ids": [
+          "D1",
+          "W6",
+          "W12",
+          "W18",
+          "W24",
+          "W54",
+          "EOS"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "hsCRP",
+        "category": "laboratory",
+        "visit_ids": [
+          "D1",
+          "W3",
+          "W6",
+          "W9",
+          "W12",
+          "W15",
+          "W18",
+          "W24",
+          "W30_36",
+          "W42_48",
+          "W54",
+          "EOS"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "[redacted row]",
+        "category": "other",
+        "visit_ids": [
+          "W3",
+          "W12",
+          "W15"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "[redacted row]",
+        "category": "other",
+        "visit_ids": [
+          "W3"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "[redacted row]",
+        "category": "other",
+        "visit_ids": [],
+        "footnote": null
+      },
+      {
+        "name": "[redacted row]",
+        "category": "other",
+        "visit_ids": [
+          "D1",
+          "W3",
+          "W12"
+        ],
+        "footnote": null
+      }
+    ],
+    "notes": [
+      "Page 20 (intro text) is not part of Table 3 and was not used; the three SoA pages are labelled 17, 18 and 19 here, matching the image file labels.",
+      "Several row labels are redacted (black boxes); those rows are kept as '[redacted row]' with marks read from the image, and the marks are uncertain.",
+      "Week 30/36, Week 42/48 and Week 54/EOT2 are shared columns in the header, so their week numbers are given in the label and week is null for the combined columns.",
+      "Study day numbers for weeks are not printed; day is null for all except Baseline (Day 1).",
+      "Lipid panel marks were hard to read exactly from the image; the listed visits (D1, W6, W12, W18, W24, W54, EOS) should be verified.",
+      "No footnote markers were legible in the extracted text, so footnote is null for all rows; the PRO diary and diary-administration rows carry their span text as footnote.",
+      "Several rows span multiple columns with narrow marks (e.g., HBV DNA Wk 36 and Wk 48 sub-labels) and were mapped to the combined columns W30_36 and W42_48."
+    ],
+    "pages": [
+      17,
+      18,
+      19,
+      20
+    ]
+  },
+  "issues": [
+    {
+      "level": "warning",
+      "area": "soa",
+      "message": "'Study drug administration diary' has no visits marked."
+    },
+    {
+      "level": "warning",
+      "area": "soa",
+      "message": "'Skin Pain NRS' has no visits marked."
+    },
+    {
+      "level": "warning",
+      "area": "soa",
+      "message": "'[redacted row, PRO daily diary]' has no visits marked."
+    },
+    {
+      "level": "warning",
+      "area": "soa",
+      "message": "'[redacted row, PRO daily diary]' has no visits marked."
+    },
+    {
+      "level": "warning",
+      "area": "soa",
+      "message": "'[redacted row, QoL and health economics]' has no visits marked."
+    },
+    {
+      "level": "warning",
+      "area": "soa",
+      "message": "'[redacted row]' has no visits marked."
+    },
+    {
+      "level": "warning",
+      "area": "soa",
+      "message": "'[redacted row]' has no visits marked."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Page 20 (intro text) is not part of Table 3 and was not used; the three SoA pages are labelled 17, 18 and 19 here, matching the image file labels."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Several row labels are redacted (black boxes); those rows are kept as '[redacted row]' with marks read from the image, and the marks are uncertain."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Week 30/36, Week 42/48 and Week 54/EOT2 are shared columns in the header, so their week numbers are given in the label and week is null for the combined columns."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Study day numbers for weeks are not printed; day is null for all except Baseline (Day 1)."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Lipid panel marks were hard to read exactly from the image; the listed visits (D1, W6, W12, W18, W24, W54, EOS) should be verified."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "No footnote markers were legible in the extracted text, so footnote is null for all rows; the PRO diary and diary-administration rows carry their span text as footnote."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Several rows span multiple columns with narrow marks (e.g., HBV DNA Wk 36 and Wk 48 sub-labels) and were mapped to the combined columns W30_36 and W42_48."
+    }
+  ],
+  "meta": {
+    "seconds": 34.6,
+    "cost_usd": 0.0092,
+    "model": "claude-haiku-5-5",
+    "trace_id": "6df96d152b2e41748d14a9ba9467d967"
+  },
+  "registry_url": "https://clinicaltrials.gov/study/NCT05620823"
+}

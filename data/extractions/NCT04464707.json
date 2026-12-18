@@ -1,0 +1,727 @@
+{
+  "id": "NCT04464707",
+  "file": "NCT04464707.pdf",
+  "pages": 165,
+  "overview": {
+    "title": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Study Comparing the Efficacy, Safety, and Tolerability of Subcutaneous Administration of Fremanezumab Versus Placebo for the Preventive Treatment of Chronic Migraine in Pediatric Patients 6 to 17 Years of Age",
+    "protocol_number": "TV48125-CNS-30082",
+    "sponsor": "Teva Branded Pharmaceutical Products R&D, Inc.",
+    "phase": "Phase 3",
+    "indication": "Preventive treatment of chronic migraine in pediatric patients 6 to 17 years of age",
+    "design": {
+      "randomized": true,
+      "blinding": "double-blind",
+      "control": "Placebo",
+      "summary": "Multicenter, randomized, double-blind, placebo-controlled, parallel-group 4-month trial with 1:1 randomization between weight-based doses of test IMP and placebo IMP."
+    },
+    "arms": [
+      {
+        "name": "Fremanezumab",
+        "role": "experimental",
+        "intervention": "Subcutaneous fremanezumab, dose determined by participant body weight at randomization"
+      },
+      {
+        "name": "Placebo",
+        "role": "placebo comparator",
+        "intervention": "Placebo IMP administered subcutaneously"
+      }
+    ],
+    "planned_enrollment": 278,
+    "primary_endpoints": [
+      "Mean change from baseline (28-day baseline period) in monthly average number of migraine days during the 12-week period after the first dose of IMP"
+    ],
+    "secondary_endpoints": [
+      "Mean change from baseline in monthly average number of headache days of at least moderate severity during 12-week period",
+      "Proportion of participants reaching at least 50% reduction in monthly average number of migraine days during 12-week period",
+      "Mean change from baseline in monthly average number of days of use of any acute headache medications during 12-week period",
+      "Mean change from baseline (day 1) in PedMIDAS score at 12 weeks",
+      "Mean change from baseline (day 1) in PedsQL score at 12 weeks",
+      "Proportion of participants developing ADAs throughout the trial",
+      "Safety and tolerability: occurrence of adverse events, ECG findings, vital signs, laboratory tests, physical examination findings, C-SSRS"
+    ],
+    "treatment_duration": "Approximately 4 months (Month 0 to Month 3 with EOT at Day 85)",
+    "evidence": [
+      {
+        "field": "title",
+        "page": 1,
+        "quote": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Study Comparing the Efficacy, Safety, and Tolerability of Subcutaneous Administration of Fremanezumab Versus Placebo"
+      },
+      {
+        "field": "protocol_number",
+        "page": 1,
+        "quote": "Study Number TV48125-CNS-30082"
+      },
+      {
+        "field": "sponsor",
+        "page": 2,
+        "quote": "Sponsor Teva Branded Pharmaceutical Products R&D, Inc."
+      },
+      {
+        "field": "phase",
+        "page": 2,
+        "quote": "Efficacy, Safety, and Tolerability Trial (Phase 3)"
+      },
+      {
+        "field": "indication",
+        "page": 26,
+        "quote": "Preventive Treatment of Chronic Migraine in Pediatric Patients 6 to 17 Years of Age"
+      },
+      {
+        "field": "design",
+        "page": 27,
+        "quote": "This is a 4-month, multicenter, randomized, double-blind, placebo-controlled, parallel-group trial"
+      },
+      {
+        "field": "arms",
+        "page": 26,
+        "quote": "Participants will be randomly assigned in a 1:1 ratio between test IMP and placebo IMP treatment groups."
+      },
+      {
+        "field": "planned_enrollment",
+        "page": 26,
+        "quote": "A planned total of approximately 278 CM participants will be randomized."
+      },
+      {
+        "field": "primary_endpoints",
+        "page": 26,
+        "quote": "The primary efficacy endpoint is the mean change from baseline (28-day baseline period) in the monthly average number of migraine days during the 12-week period after the first dose of IMP."
+      },
+      {
+        "field": "secondary_endpoints",
+        "page": 27,
+        "quote": "proportion of participants reaching at least 50% reduction in the monthly average number of migraine days during the 12-week period after the first dose of IMP"
+      },
+      {
+        "field": "treatment_duration",
+        "page": 27,
+        "quote": "This is a 4-month, multicenter, randomized, double-blind, placebo-controlled, parallel-group trial"
+      }
+    ]
+  },
+  "eligibility": {
+    "inclusion": [
+      {
+        "number": "a",
+        "text": "The participants is a male or female between the ages of 6 to 17 years (inclusive) on the day of randomization to test IMP/placebo IMP.",
+        "category": "demographic",
+        "rule": {
+          "parameter": "age",
+          "operator": "between",
+          "value": 6,
+          "value_max": 17,
+          "unit": "years"
+        },
+        "page": 42
+      },
+      {
+        "number": "b",
+        "text": "The participant's parent(s) or legal guardian(s) must give written informed consent, and the participant must give assent (in accordance with local regulations). Note: In some countries, participants aged 15 to 17 years (inclusive) may give written informed consent; however, the participant's parent(s) or legal guardian(s) must be informed, per local regulations.",
+        "category": "consent",
+        "rule": null,
+        "page": 42
+      },
+      {
+        "number": "c",
+        "text": "[Revision 01]The participant has a clinical history of recurrent headache consistent with the diagnosis of migraine for at least 6 months before screening, consistent with ICHD-3 criteria, (Headache Classification Committee of the IHS 2013), and a history of \u226515 headache days per month on average during the 3 months prior to screening (visit 1).",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 42
+      },
+      {
+        "number": "d",
+        "text": "The participant or parent/caregiver has maintained a prospectively collected headache diary during a 28-day baseline period in which headache days were recorded on 15 or more days, and 8 or more of these headache days had at least 1 of the following migraine characteristics: \u2212 head pain of moderate to severe intensity lasting for 2 or more hours in duration and accompanied by either throbbing quality, predominantly unilateral location, or aggravation with normal activities. \u2212 headache is accompanied by a migraine-associated symptom, such as photophobia, phonophobia, abdominal pain, nausea, or vomiting. \u2212 headache is preceded by an aura, as described by ICHD-3 criteria. \u2212 headache was treated by a nonsteroidal anti-inflammatory drug, paracetamol, triptan, or ergot preparation.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 42
+      },
+      {
+        "number": "f",
+        "text": "[Revision 01]Not using migraine preventive medications (listed in Section 13.8) or using no more than 2 migraine preventive medications (listed in Section 13.8) for migraine or other medical condition, as long as the dose and regimen have been stable for at least 2 months prior to screening (visit 1). A list of migraine preventive medications allowed for any condition for the duration of the trial for approximately 35% of participants is presented in Section 13.8. Note: A person is considered to be not using migraine preventive medications (listed in Section 13.8) when at least 5 half-lives have passed since the last use of the medication prior to screening (visit 1) or at least 4 months have passed since the last use of Onabotulinum toxin A or B prior to screening (visit 1). The use of other agents that are not included in Section 13.8 but used for migraine prevention is permitted during the trial; however, these participants will not be counted towards the approximately 35% participant limit threshold.",
+        "category": "medication",
+        "rule": null,
+        "page": 43
+      },
+      {
+        "number": "g",
+        "text": "Females who are postmenarchal or \u226512 years of age may be included only if they have a negative beta-human chorionic gonadotropin (\u03b2-HCG) test at baseline or are sterile. Definitions of females of childbearing potential and females who are not of childbearing potential are given in Section 13.1.",
+        "category": "reproductive",
+        "rule": null,
+        "page": 43
+      },
+      {
+        "number": "h",
+        "text": "Females who are postmenarchal or \u226512 years of age and sexually active must use highly effective birth control methods with their male partners for the duration of the trial (ie, starting at screening) and for 6 months after the last dose of IMP. Males who are sexually active with female partners must use a condom for the duration of the trial and for 6 months after the last administration of IMP. Further details are included in Section 13.1.",
+        "category": "reproductive",
+        "rule": null,
+        "page": 43
+      },
+      {
+        "number": "i",
+        "text": "The participant/caregiver has demonstrated compliance with the electronic headache diary during the 28-day baseline period by entry of headache data on a minimum of 21 out of 28 days (approximately 75% diary compliance).",
+        "category": "other",
+        "rule": null,
+        "page": 43
+      },
+      {
+        "number": "j",
+        "text": "The participant is in good health, as determined by a medical and psychiatric history, medical examination, 12-lead electrocardiogram (ECG), serum chemistry, hematology, coagulation, urinalysis, and serology.",
+        "category": "other",
+        "rule": null,
+        "page": 43
+      },
+      {
+        "number": "k",
+        "text": "The participant/caregiver must be willing and able to comply with trial requirements and return to the clinic as required for the duration of the trial.",
+        "category": "other",
+        "rule": null,
+        "page": 43
+      },
+      {
+        "number": "l",
+        "text": "The participant weighs at least 17.0 kg on the day of randomization to test IMP/placebo IMP.",
+        "category": "demographic",
+        "rule": {
+          "parameter": "weight",
+          "operator": ">=",
+          "value": 17.0,
+          "value_max": null,
+          "unit": "kg"
+        },
+        "page": 43
+      },
+      {
+        "number": "m",
+        "text": "The participant has a body mass index ranging from the 5th to 120% of the 95th percentile, inclusive, at screening, based on the local standard.",
+        "category": "demographic",
+        "rule": null,
+        "page": 43
+      },
+      {
+        "number": "n",
+        "text": "The participant has received all recommended age-appropriate vaccines according to local standard of care and schedule prior to screening.",
+        "category": "other",
+        "rule": null,
+        "page": 43
+      }
+    ],
+    "exclusion": [
+      {
+        "number": "a",
+        "text": "The participant is using medications containing opioids (including codeine) or barbiturates (including Fiorinal\u00ae, Fioricet\u00ae, or any other combination containing butalbital) for the treatment of migraine during the 3 months prior to the day of the screening visit.",
+        "category": "medication",
+        "rule": null,
+        "page": 44
+      },
+      {
+        "number": "b",
+        "text": "The participant has used an intervention/device (eg, scheduled nerve block or transcranial magnetic stimulation) for the treatment of migraine or in the head or neck area for any condition during the 2 months prior to the day of the screening visit.",
+        "category": "medical history",
+        "rule": null,
+        "page": 44
+      },
+      {
+        "number": "c",
+        "text": "The participant has any clinically significant cardiovascular (including congenital cardiac anomalies or thromboembolic events), endocrine, gastrointestinal, genitourinary, hematologic, hepatic, immunologic, neurologic, ophthalmic, pulmonary, renal disease, or complications of an infection, at the discretion of the Investigator.",
+        "category": "medical history",
+        "rule": null,
+        "page": 44
+      },
+      {
+        "number": "d",
+        "text": "[Revision 01] The participant has a current history of a clinically significant psychiatric condition, at the discretion of the investigator. Any prior history of a suicide attempt, or a history of suicidal ideation with a specific plan within the past 2 years must be excluded.",
+        "category": "medical history",
+        "rule": null,
+        "page": 44
+      },
+      {
+        "number": "e",
+        "text": "The participant has an ongoing infection or a known history of human immunodeficiency virus (HIV) infection, tuberculosis, Lyme disease, chronic hepatitis B or C, or a known active infection of COVID-19.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 44
+      },
+      {
+        "number": "f",
+        "text": "The participant has a past or current history of cancer.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 44
+      },
+      {
+        "number": "g",
+        "text": "The participant is pregnant or nursing.",
+        "category": "reproductive",
+        "rule": null,
+        "page": 44
+      },
+      {
+        "number": "h",
+        "text": "The participant has a history of hypersensitivity reactions to injected proteins, including mAbs, or a history of Stevens-Johnson Syndrome or toxic epidermal necrolysis syndrome, or the participant is concomitantly using lamotrigine.",
+        "category": "medical history",
+        "rule": null,
+        "page": 44
+      },
+      {
+        "number": "i",
+        "text": "The participant has participated in another trial of an IMP (or a medical device) within the 30 days (or 90 days for biologics) or 5 half-lives previous to the day of the screening visit (whichever is longer), or is currently participating in another trial of an IMP (or a medical device).",
+        "category": "other",
+        "rule": null,
+        "page": 44
+      },
+      {
+        "number": "j",
+        "text": "The participant has had exposure to a mAb targeting the CGRP pathway (erenumab, eptinezumab, galcanezumab, fremanezumab) during the 6 months previous to the day of the screening visit.",
+        "category": "medication",
+        "rule": null,
+        "page": 44
+      },
+      {
+        "number": "k",
+        "text": "Previous participation in the Phase 1 pharmacokinetics trial (Trial TV48125-CNS-10141).",
+        "category": "other",
+        "rule": null,
+        "page": 44
+      },
+      {
+        "number": "l",
+        "text": "In the judgment of the Investigator, the participant has an abnormal finding on the baseline 12-lead ECG considered clinically significant.",
+        "category": "laboratory",
+        "rule": null,
+        "page": 44
+      },
+      {
+        "number": "m",
+        "text": "In the judgment of the Investigator, the participant has a significantly abnormal finding during the 28-day baseline period, including hematology, blood chemistry, coagulation tests, or urinalysis values/findings (abnormal tests may be repeated for confirmation).",
+        "category": "laboratory",
+        "rule": null,
+        "page": 44
+      },
+      {
+        "number": "n",
+        "text": "The participant has hepatic enzymes (alanine aminotransferase [ALT], aspartate aminotransferase [AST], alkaline phosphatase [ALP]) more than 1.5\u00d7 the upper limit of normal (ULN) during the 28-day baseline period, after confirmation in a repeat test, or suspected hepatocellular damage that fulfills the criteria for Hy's law.",
+        "category": "laboratory",
+        "rule": null,
+        "page": 45
+      },
+      {
+        "number": "o",
+        "text": "The participant has serum creatinine more than 1.5\u00d7 the ULN, clinically significant proteinuria (urine dipstick +4), an estimated glomerular filtration rate (eGFR) of <75 mL/min/1.73m2, as calculated by the revised Schwartz formula (eGFR=[0.413\u00d7Ht]/serum creatinine), or evidence of renal disease during the 28-day baseline period.",
+        "category": "laboratory",
+        "rule": {
+          "parameter": "eGFR",
+          "operator": "<",
+          "value": 75,
+          "value_max": null,
+          "unit": "mL/min/1.73m2"
+        },
+        "page": 45
+      },
+      {
+        "number": "p",
+        "text": "The participant has any history of alcohol or drug abuse. The definition of alcohol or drug abuse, including marijuana, is based on the Investigator's clinical judgement.",
+        "category": "medical history",
+        "rule": null,
+        "page": 45
+      },
+      {
+        "number": "q",
+        "text": "In the judgment of the Investigator, the participant cannot fully participate in or successfully complete the trial for its full duration for any of the following reasons: \u2212 The participant is mentally or legally incapacitated, or unable to give assent/consent for any reason. \u2212 The participant is in custody due to an administrative or a legal decision or is in residential treatment. \u2212 The participant /caregiver is unable to be contacted in case of emergency. \u2212 The participant has any other condition, which, in the opinion of the Investigator, makes the patient inappropriate for inclusion in the trial. \u2212 The participant is a relative of a trial center or Sponsor employee who is directly involved in the trial.",
+        "category": "other",
+        "rule": null,
+        "page": 45
+      },
+      {
+        "number": "r",
+        "text": "Vulnerable participants (eg, people kept in detention) whose vulnerability is based on a condition other than the age required for trial eligibility.",
+        "category": "other",
+        "rule": null,
+        "page": 45
+      },
+      {
+        "number": "s",
+        "text": "The participant received a live attenuated vaccine (eg, intranasal flu vaccine, and measles, mumps, and rubella vaccine) within the 12-week period prior to screening. Note: If a medical need arises during the trial, the participant may receive a live attenuated vaccine.",
+        "category": "medication",
+        "rule": null,
+        "page": 45
+      },
+      {
+        "number": "t",
+        "text": "The participant has a known hypersensitivity to the active substance or to any of the excipients of the IMP.",
+        "category": "medical history",
+        "rule": null,
+        "page": 45
+      },
+      {
+        "number": "u",
+        "text": "The participant has a current or past medical history of hemiplegic migraine.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 45
+      }
+    ],
+    "min_age_years": 6,
+    "max_age_years": 17,
+    "sex": "all"
+  },
+  "soa": {
+    "visits": [
+      {
+        "id": "V1",
+        "label": "V1 Screening (Month \u22121)",
+        "period": "Pretreatment",
+        "day": null,
+        "week": null,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 29
+      },
+      {
+        "id": "V2",
+        "label": "V2 Randomization, Dose 1 (Month 0, Day 1)",
+        "period": "Double-blind treatment",
+        "day": 1,
+        "week": null,
+        "window_minus_days": 0,
+        "window_plus_days": 3,
+        "page": 29
+      },
+      {
+        "id": "V3",
+        "label": "V3 Dose 2 (Month 1, Day 29)",
+        "period": "Double-blind treatment",
+        "day": 29,
+        "week": null,
+        "window_minus_days": 3,
+        "window_plus_days": 3,
+        "page": 29
+      },
+      {
+        "id": "V4",
+        "label": "V4 Dose 3 (Month 2, Day 57)",
+        "period": "Double-blind treatment",
+        "day": 57,
+        "week": null,
+        "window_minus_days": 3,
+        "window_plus_days": 3,
+        "page": 29
+      },
+      {
+        "id": "V5",
+        "label": "V5 EOT or early withdrawal (Month 3, Day 85)",
+        "period": "Double-blind treatment",
+        "day": 85,
+        "week": null,
+        "window_minus_days": 3,
+        "window_plus_days": 3,
+        "page": 29
+      }
+    ],
+    "procedures": [
+      {
+        "name": "Informed consent and assent",
+        "category": "eligibility",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": "Must be performed prior to any trial procedure."
+      },
+      {
+        "name": "Inform participants of trial restrictions and compliance requirements",
+        "category": "eligibility",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": "Must be performed prior to any trial procedure (footnote f)."
+      },
+      {
+        "name": "Medical and psychiatric history",
+        "category": "eligibility",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": "Must be performed prior to any trial procedure (footnote f)."
+      },
+      {
+        "name": "Headache history",
+        "category": "eligibility",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": "Must be performed prior to any trial procedure (footnote f)."
+      },
+      {
+        "name": "Lifetime prior medication and treatment history",
+        "category": "eligibility",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": "Must be performed prior to any trial procedure (footnote f)."
+      },
+      {
+        "name": "Record demographic characteristics",
+        "category": "eligibility",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": "Must be performed prior to any trial procedure (footnote f)."
+      },
+      {
+        "name": "Inclusion and exclusion criteria",
+        "category": "eligibility",
+        "visit_ids": [
+          "V1",
+          "V2"
+        ],
+        "footnote": "V2: eligibility confirmed prior to randomization."
+      },
+      {
+        "name": "Physical examination, including weight and height",
+        "category": "safety",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V5"
+        ],
+        "footnote": "Performed at screening, randomization and EOT; BMI at screening and randomization."
+      },
+      {
+        "name": "Puberty assessment",
+        "category": "safety",
+        "visit_ids": [
+          "V2",
+          "V5"
+        ],
+        "footnote": "Tanner staging at randomization and EOT."
+      },
+      {
+        "name": "Randomization",
+        "category": "dosing",
+        "visit_ids": [
+          "V2"
+        ],
+        "footnote": "Placebo or 1 of 2 test IMP doses, based on body weight."
+      },
+      {
+        "name": "Triplicate 12-lead ECG",
+        "category": "safety",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V5"
+        ],
+        "footnote": "Performed in triplicate prior to IMP administration."
+      },
+      {
+        "name": "Vital signs measurement",
+        "category": "safety",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V5"
+        ],
+        "footnote": "Temperature method must be the same for each participant at each timepoint."
+      },
+      {
+        "name": "Adverse events",
+        "category": "safety",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V5"
+        ],
+        "footnote": "Inquiries made before and after IMP administration (footnote m)."
+      },
+      {
+        "name": "Concomitant medication inquiry",
+        "category": "safety",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V5"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Clinical laboratory tests",
+        "category": "laboratory",
+        "visit_ids": [
+          "V1",
+          "V3",
+          "V5"
+        ],
+        "footnote": "Serum chemistry, hematology, coagulation and urinalysis."
+      },
+      {
+        "name": "Pregnancy test",
+        "category": "laboratory",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V5"
+        ],
+        "footnote": "Females postmenarchal or \u226512 years only; serum \u03b2-HCG at V1 and V5, urine \u03b2-HCG at all visits."
+      },
+      {
+        "name": "Electronic headache diary device dispensation",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": "Device given and training on the day of screening."
+      },
+      {
+        "name": "Review electronic headache diary entries",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V2",
+          "V3",
+          "V4",
+          "V5"
+        ],
+        "footnote": "Daily diary entries from day -27 through EOT/early withdrawal."
+      },
+      {
+        "name": "Electronic headache diary device return",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V5"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Blood samples for plasma drug concentration",
+        "category": "pharmacokinetics",
+        "visit_ids": [
+          "V2",
+          "V3",
+          "V5"
+        ],
+        "footnote": "Collected before IMP administration."
+      },
+      {
+        "name": "Blood samples for serum ADA assessment",
+        "category": "laboratory",
+        "visit_ids": [
+          "V2",
+          "V3",
+          "V5"
+        ],
+        "footnote": "Collected before IMP administration."
+      },
+      {
+        "name": "C-SSRS",
+        "category": "safety",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V5"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "PedMIDAS",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V2",
+          "V5"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "PedsQL",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V2",
+          "V3",
+          "V4",
+          "V5"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Administration of IMP",
+        "category": "dosing",
+        "visit_ids": [
+          "V2",
+          "V3",
+          "V4"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Injection site assessment",
+        "category": "safety",
+        "visit_ids": [
+          "V2",
+          "V3",
+          "V4"
+        ],
+        "footnote": "Performed after each IMP dose, before the participant leaves the site."
+      }
+    ],
+    "notes": [
+      "Screening visit V1 is given as Days -28 to -1 with no single study day; day is left null.",
+      "V2 is labeled Day 1 with a window printed as (+3 days); the minus window is not stated and is entered as 0.",
+      "Week numbers are not printed in the table; week is left null for all visits.",
+      "One row in the table (between PedsQL and Administration of IMP, footnote f, marked at V5) has its label redacted and is unreadable; it is omitted from procedures.",
+      "Footnote f is redacted in the image, so its text is unavailable; footnote q (C-SSRS) and footnote r (IMP administration) text is not shown on the pages.",
+      "Footnote text for c, m, o, p is paraphrased in short form from the extracted text."
+    ],
+    "pages": [
+      29,
+      30,
+      31
+    ]
+  },
+  "issues": [
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Screening visit V1 is given as Days -28 to -1 with no single study day; day is left null."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "V2 is labeled Day 1 with a window printed as (+3 days); the minus window is not stated and is entered as 0."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Week numbers are not printed in the table; week is left null for all visits."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "One row in the table (between PedsQL and Administration of IMP, footnote f, marked at V5) has its label redacted and is unreadable; it is omitted from procedures."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Footnote f is redacted in the image, so its text is unavailable; footnote q (C-SSRS) and footnote r (IMP administration) text is not shown on the pages."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Footnote text for c, m, o, p is paraphrased in short form from the extracted text."
+    }
+  ],
+  "meta": {
+    "seconds": 13.5,
+    "cost_usd": 0.0069,
+    "model": "claude-haiku-5-5",
+    "trace_id": "361a4019b1db4544a2527818cbab8650"
+  },
+  "registry_url": "https://clinicaltrials.gov/study/NCT04464707"
+}

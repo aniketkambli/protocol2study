@@ -1,0 +1,1346 @@
+{
+  "id": "NCT05767034",
+  "file": "NCT05767034.pdf",
+  "pages": 145,
+  "overview": {
+    "title": "A randomized, parallel-group, double-blind, placebo-controlled, multicenter Phase III trial to evaluate efficacy and safety of secukinumab administered subcutaneously versus placebo, in combination with a glucocorticoid taper regimen, in patients with polymyalgia rheumatica (PMR)",
+    "protocol_number": "CAIN457C22301",
+    "sponsor": "Novartis Pharma AG or its affiliates outside of the EEA (where applicable)",
+    "phase": "Phase 3",
+    "indication": "Polymyalgia rheumatica (PMR)",
+    "design": {
+      "randomized": true,
+      "blinding": "double-blind",
+      "control": "Placebo s.c. + prednisone 24-week taper regimen",
+      "summary": "Randomized, parallel-group, double-blind, placebo-controlled, multicenter 52-week study followed by a 24-week treatment-free follow-up, with 1:1:1 randomization to secukinumab 300 mg, secukinumab 150 mg, or placebo."
+    },
+    "arms": [
+      {
+        "name": "Secukinumab 300 mg s.c.",
+        "role": "experimental",
+        "intervention": "Secukinumab 300 mg s.c. (2 x 1 mL prefilled syringe secukinumab) + 24-week prednisone taper regimen"
+      },
+      {
+        "name": "Secukinumab 150 mg s.c.",
+        "role": "experimental",
+        "intervention": "Secukinumab 150 mg s.c. (1 x 1 mL prefilled syringe secukinumab and 1 x 1 mL prefilled syringe placebo to secukinumab) + 24-week prednisone taper regimen"
+      },
+      {
+        "name": "Placebo",
+        "role": "placebo comparator",
+        "intervention": "Placebo s.c. (2 x 1 mL prefilled syringe placebo to secukinumab) + 24-week prednisone taper regimen"
+      }
+    ],
+    "planned_enrollment": 360,
+    "primary_endpoints": [
+      "Proportion of participants achieving sustained remission at Week 52"
+    ],
+    "secondary_endpoints": [
+      "Proportion of participants achieving complete sustained remission at Week 52",
+      "Adjusted annual cumulative GC dose through Week 52 adjusted by duration of study follow-up",
+      "Time to first use of escape treatment or rescue treatment as measured in days through Week 52",
+      "Change from BSL FACIT-Fatigue score at Week 52",
+      "Change from BSL HAQ-DI score at Week 52",
+      "Safety and tolerability (AEs, SAEs, clinically significant laboratory and vital sign changes)",
+      "AEs that are related to GC use by investigator judgement"
+    ],
+    "treatment_duration": "The treatment duration will be up to 52 weeks with last treatment administration at Week 48.",
+    "evidence": [
+      {
+        "field": "title",
+        "page": 1,
+        "quote": "A randomized, parallel-group, double-blind, placebo- controlled, multicenter Phase III trial to evaluate efficacy and safety of secukinumab administered subcutaneously versus placebo"
+      },
+      {
+        "field": "protocol_number",
+        "page": 1,
+        "quote": "Clinical Trial Protocol Number: CAIN457C22301"
+      },
+      {
+        "field": "sponsor",
+        "page": 1,
+        "quote": "Sponsor Name: Novartis Pharma AG or its affiliates outside of the EEA (where applicable)"
+      },
+      {
+        "field": "phase",
+        "page": 1,
+        "quote": "Study Phase: III"
+      },
+      {
+        "field": "indication",
+        "page": 16,
+        "quote": "Study Indication/Medical Condition: Polymyalgia Rheumatica"
+      },
+      {
+        "field": "design",
+        "page": 18,
+        "quote": "This 52-week phase III, parallel-group, multicenter study uses a double-blind, placebo-controlled, randomized design followed by a 24-week treatment-free follow up period."
+      },
+      {
+        "field": "arms",
+        "page": 19,
+        "quote": "Secukinumab 300 mg s.c. (2 x 1 mL prefilled syringe secukinumab) + 24-week prednisone taper regimen"
+      },
+      {
+        "field": "planned_enrollment",
+        "page": 19,
+        "quote": "Approximately 360 male and female participants at least 50 years of age with a recent PMR relapse (within 12 weeks from BSL) will be randomized."
+      },
+      {
+        "field": "primary_endpoints",
+        "page": 16,
+        "quote": "Proportion of participants achieving sustained remission at Week 52"
+      },
+      {
+        "field": "secondary_endpoints",
+        "page": 17,
+        "quote": "Proportion of participants achieving complete sustained remission at Week 52"
+      },
+      {
+        "field": "treatment_duration",
+        "page": 19,
+        "quote": "The treatment duration will be up to 52 weeks with last treatment administration at Week 48."
+      }
+    ]
+  },
+  "eligibility": {
+    "inclusion": [
+      {
+        "number": "1",
+        "text": "Signed informed consent must be obtained prior to participation in the study.",
+        "category": "consent",
+        "rule": null,
+        "page": 55
+      },
+      {
+        "number": "2",
+        "text": "Participant must be able to understand and communicate with the investigator and comply with the requirements of the study.",
+        "category": "other",
+        "rule": null,
+        "page": 55
+      },
+      {
+        "number": "3",
+        "text": "Male or non-pregnant, non-lactating female participants at least 50 years of age.",
+        "category": "demographic",
+        "rule": {
+          "parameter": "age",
+          "operator": ">=",
+          "value": 50,
+          "value_max": null,
+          "unit": "years"
+        },
+        "page": 55
+      },
+      {
+        "number": "4",
+        "text": "Diagnosis of PMR according to the provisional ACR/EULAR classification criteria: Participants \u2265 50 years of age with a history of bilateral shoulder pain accompanied by elevated CRP concentration (\u2265 10 mg/L) and/or elevated ESR (\u2265 30 mm/hr) who scored at least 4 points from the following optional classification criteria: \u2022 Morning stiffness >45 min (2 points) \u2022 Hip pain or restricted range of motion (1 point) \u2022 Absence of rheumatoid factor and/or anti-citrullinated protein antibodies (2 points) * \u2022 Absence of other joint involvement (1 point) * These tests can be performed locally at screening if not performed at time of PMR diagnosis and can be kept at source",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 55
+      },
+      {
+        "number": "5",
+        "text": "Participant must have a history of being treated for at least 8 consecutive weeks with prednisone \u2265 10 mg/day, or equivalent dose of another GC at any time prior to screening.",
+        "category": "medication",
+        "rule": null,
+        "page": 56
+      },
+      {
+        "number": "6",
+        "text": "Participant must have had at least one episode of PMR relapse while attempting to taper prednisone at a dose that is \u2265 5 mg/day (or equivalent dose of another GC) within the past 12 weeks prior to BSL. Diagnosis of a PMR relapse is defined as participant meeting both of the following: \u2022 Recurrence of bilateral shoulder girdle and/or bilateral hip girdle pain associated with inflammatory stiffness with or without additional symptoms indicative of a PMR relapse (such as constitutional symptoms) within 12 weeks prior to BSL that are in the opinion of the Investigator not due to other diseases that may mimic PMR such as osteoarthritis in shoulders or hips, polyarticular calcium pyrophosphate deposition disease, rotator cuff disease, adhesive capsulitis (frozen shoulder) or fibromyalgia. \u2022 Elevated ESR (\u2265 30 mm/hr) and/or elevated CRP (> upper limit of normal (ULN)) attributable to PMR at the time of relapse and/or at screening.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 56
+      },
+      {
+        "number": "7",
+        "text": "Participants must have been treated as per local treatment recommendations following the latest PMR relapse and must be on prednisone of at least 7.5 mg/day (or equivalent) and not exceeding 25 mg/day at screening and during the screening period.",
+        "category": "medication",
+        "rule": null,
+        "page": 56
+      },
+      {
+        "number": "8",
+        "text": "A prednisone dose of 15 mg/day or 10 mg/day at BSL is medically appropriate as per Investigator judgment.",
+        "category": "medication",
+        "rule": null,
+        "page": 56
+      }
+    ],
+    "exclusion": [
+      {
+        "number": "1",
+        "text": "Pregnant or nursing (lactating) women where pregnancy is defined as the state of a female after conception and until the termination of gestation, confirmed by a positive human chorionic gonadotropin (hCG) laboratory test.",
+        "category": "reproductive",
+        "rule": null,
+        "page": 56
+      },
+      {
+        "number": "2",
+        "text": "Women of child-bearing potential, defined as all women physiologically capable of becoming pregnant, unless they are using effective methods of contraception during study treatment or longer if required by locally approved prescribing information (e.g., in EU 20 weeks after treatment discontinuation). Also, contraception should be used in accordance with locally approved prescribing information of concomitant medications administered (e.g., rescue treatment). Contraception methods include: \u2022 Total abstinence (when this is in line with the preferred and usual lifestyle of the subject). Periodic abstinence (e.g., calendar, ovulation, symptothermal, post-ovulation methods) and withdrawal are not acceptable methods of contraception \u2022 Female sterilization (have had surgical bilateral oophorectomy with or without hysterectomy), total hysterectomy or tubal ligation at least six weeks before taking investigational drug. In case of oophorectomy alone, only when the reproductive status of the woman has been confirmed by follow-up hormone level assessment \u2022 Male sterilization (vasectomy) at least 6 months prior to screening of male partner(s) of female participants \u2022 Barrier methods of contraception: Condom or Occlusive cap (diaphragm or cervical/vault caps). For United Kingdom (UK): with spermicidal foam/gel/film/cream/ vaginal suppository \u2022 Use of oral, (estrogen and progesterone), injected or implanted hormonal methods of contraception or other forms of hormonal contraception that have comparable efficacy (failure rate <1%), for example hormone vaginal ring or transdermal hormone contraception or placement of an intrauterine device (IUD) or intrauterine system (IUS) In case of use of oral contraception women should have been stable on the same pill for a minimum of 3 months before taking investigational drug. Women are considered post-menopausal and not of childbearing potential if they have had 12 months of natural (spontaneous) amenorrhea with an appropriate clinical profile (e.g., age appropriate, history of vasomotor symptoms) or have had surgical bilateral oophorectomy (with or without hysterectomy), total hysterectomy or bilateral tubal ligation at least six weeks prior to enrollment in the study. In the case of oophorectomy alone, only when the reproductive status of the woman has been confirmed by follow-up hormone level assessment is she considered not of child-bearing potential. If local regulations are more stringent than the contraception methods listed above to prevent pregnancy, local regulations apply and will be described in the Informed Consent Form (ICF).",
+        "category": "reproductive",
+        "rule": null,
+        "page": 56
+      },
+      {
+        "number": "3",
+        "text": "Evidence/history of GCA as indicated by typical (cranial) symptoms (e.g., persistent or recurrent localized headache, temporal artery or scalp tenderness, jaw claudication, blurry or loss of vision, symptoms of stroke), extremity claudication, imaging and/or temporal artery biopsy result. Note: Imaging and/or temporal artery biopsy are not standard of care for PMR management and diagnosis and are therefore not mandated as part of the screening",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 57
+      },
+      {
+        "number": "4",
+        "text": "Concurrent rheumatoid arthritis or other inflammatory arthritis or other connective tissue diseases, such as but not limited to systemic lupus erythematosus, systemic sclerosis, vasculitis, myositis, mixed connective tissue disease, and ankylosing spondylitis.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 57
+      },
+      {
+        "number": "5",
+        "text": "Concurrent diagnosis or history of neuropathic muscular diseases or fibromyalgia.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 57
+      },
+      {
+        "number": "6",
+        "text": "Inadequately treated hypothyroidism (e.g., persistence of symptoms, lack of normalization of serum TSH despite regular hormonal replacement treatment).",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 57
+      },
+      {
+        "number": "7",
+        "text": "Previous exposure to secukinumab or other biologic drug directly targeting IL-17 or IL-17 receptor.",
+        "category": "medication",
+        "rule": null,
+        "page": 57
+      },
+      {
+        "number": "8",
+        "text": "Participants treated with tocilizumab or other IL-6/IL6-receptor inhibitors within 12 weeks or within 5 half-lives (whichever is longer) prior to BSL; participant who did not respond to or experienced a relapse during treatment are excluded from enrollment into the study.",
+        "category": "medication",
+        "rule": null,
+        "page": 57
+      },
+      {
+        "number": "9",
+        "text": "Participants treated with other prohibited medication as listed in Table 6-4.",
+        "category": "medication",
+        "rule": null,
+        "page": 57
+      },
+      {
+        "number": "10",
+        "text": "Participants who have started treatment with methotrexate (MTX) within 2 months prior to BSL. Participants who have been on MTX (\u2264 15 mg/week) for at least 2 months and who are on a stable dose for at least 4 weeks prior to BSL can enroll into the study if MTX treatment is intended to be continued at the same dose throughout the study.",
+        "category": "medication",
+        "rule": null,
+        "page": 57
+      },
+      {
+        "number": "11",
+        "text": "Active ongoing inflammatory diseases other than PMR that required systemic chronic glucocorticoid therapy within 8 weeks prior to BSL and/or are likely to require glucocorticoid therapy during the duration of the trial.",
+        "category": "medical history",
+        "rule": null,
+        "page": 58
+      },
+      {
+        "number": "12",
+        "text": "Active inflammatory bowel disease.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 58
+      },
+      {
+        "number": "13",
+        "text": "History of hypersensitivity or contraindication to any of the study treatments or its excipients or to drugs of similar chemical classes.",
+        "category": "medical history",
+        "rule": null,
+        "page": 58
+      },
+      {
+        "number": "14",
+        "text": "Major ischemic event (e.g., myocardial infarction, stroke, etc.) or transient ischemic attack (TIA) within 12 weeks of screening.",
+        "category": "medical history",
+        "rule": null,
+        "page": 58
+      },
+      {
+        "number": "15",
+        "text": "Active ongoing diseases which in the opinion of the investigator immuno-compromises the participant and/or places the participant at unacceptable risk for treatment with immunomodulatory therapy, including uveitis.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 58
+      },
+      {
+        "number": "16",
+        "text": "Significant medical problems or diseases, including but not limited to the following: uncontrolled hypertension, congestive heart failure (New York Heart Association (NYHA) status of class III or IV) and uncontrolled diabetes mellitus.",
+        "category": "medical history",
+        "rule": null,
+        "page": 58
+      },
+      {
+        "number": "17",
+        "text": "History of clinically significant liver disease or liver injury as indicated by clinically significantly abnormal liver function tests (LFTs), such as Aspartate aminotransferase (AST), Alanine transaminase (ALT), Alkaline phosphatase (ALP) and serum bilirubin. The investigator should be guided by the following criteria: \u2022 Serum glutamic oxaloacetic transaminase (SGOT) (AST) and Serum glutamic pyruvic transaminase (SGPT) (ALT) may not exceed 3 \u00d7 the upper limit of normal (ULN). A single parameter elevated up to and including 3 \u00d7 ULN should be re-checked once more as soon as possible, and in all cases, at least prior to BSL, to rule-out laboratory error. \u2022 If the total bilirubin concentration is increased above 2 x ULN, total bilirubin should be differentiated into the direct and indirect reacting bilirubin.",
+        "category": "laboratory",
+        "rule": null,
+        "page": 58
+      },
+      {
+        "number": "18",
+        "text": "Screening total white blood cell (WBC) count < 3,000/\u03bcL, or platelets < 100,000/\u03bcL or neutrophils < 1,500/\u03bcL or hemoglobin (Hgb) < 8.3 g/dL (83 g/L).",
+        "category": "laboratory",
+        "rule": null,
+        "page": 58
+      },
+      {
+        "number": "19",
+        "text": "Active infections during the last 2 weeks prior to BSL.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 58
+      },
+      {
+        "number": "20",
+        "text": "History of ongoing, chronic or recurrent infectious disease or evidence of tuberculosis infection as defined by a positive QuantiFERON TB-Gold Plus test. Participants with a positive test may participate in the study if further work up (according to local practice/guidelines) establishes conclusively that the participant has no evidence of active tuberculosis. If the test result is indeterminate, the Investigator may repeat the test once through the central lab or may proceed directly to perform the work-up for TB as per local procedures. If presence of latent TB is established then treatment according to local country guidelines must be initiated prior to BSL.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 58
+      },
+      {
+        "number": "21",
+        "text": "Known infection with human immunodeficiency virus (HIV), hepatitis B or hepatitis C at screening or BSL, except for hepatitis C successfully treated and cured.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 58
+      },
+      {
+        "number": "22",
+        "text": "History of lymphoproliferative disease or any known malignancy or history of malignancy of any organ system within the past 5 years (except for basal cell carcinoma or actinic keratosis that have been treated with no evidence of recurrence in the past 3 months, carcinoma in situ of the cervix or non-invasive malignant colon polyps that have been removed).",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 58
+      },
+      {
+        "number": "23",
+        "text": "Live vaccinations (e.g., monkey pox vaccine, oral polio vaccine, varicella/zoster vaccines) within 6 weeks prior to BSL or planned or anticipated potential need of live vaccination during study participation until 12 weeks after last study treatment administration.",
+        "category": "medication",
+        "rule": null,
+        "page": 59
+      },
+      {
+        "number": "24",
+        "text": "Current severe progressive or uncontrolled disease, which in the judgment of the clinical investigator renders the participant unsuitable for the trial.",
+        "category": "other",
+        "rule": null,
+        "page": 59
+      },
+      {
+        "number": "25",
+        "text": "Any medical or psychiatric condition, which, in the investigator's opinion, would preclude the participant from adhering to the protocol or completing the study per protocol.",
+        "category": "other",
+        "rule": null,
+        "page": 59
+      },
+      {
+        "number": "26",
+        "text": "Donation or loss of > 400 mL of blood within 8 weeks before BSL.",
+        "category": "other",
+        "rule": {
+          "parameter": "blood donation or loss",
+          "operator": ">",
+          "value": 400,
+          "value_max": null,
+          "unit": "mL"
+        },
+        "page": 59
+      },
+      {
+        "number": "27",
+        "text": "History or evidence of ongoing alcohol or drug abuse, within the last 6 months before BSL.",
+        "category": "medical history",
+        "rule": null,
+        "page": 59
+      }
+    ],
+    "min_age_years": 50,
+    "max_age_years": null,
+    "sex": "all"
+  },
+  "soa": {
+    "visits": [
+      {
+        "id": "S1",
+        "label": "Screening 1",
+        "period": "Screening",
+        "day": null,
+        "week": null,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 25
+      },
+      {
+        "id": "S2",
+        "label": "Screening 2",
+        "period": "Screening",
+        "day": null,
+        "week": null,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 25
+      },
+      {
+        "id": "V101",
+        "label": "Baseline",
+        "period": "Treatment",
+        "day": 1,
+        "week": null,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 25
+      },
+      {
+        "id": "V102",
+        "label": "Week 1",
+        "period": "Treatment",
+        "day": 8,
+        "week": 1,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 25
+      },
+      {
+        "id": "V103",
+        "label": "Week 2",
+        "period": "Treatment",
+        "day": 15,
+        "week": 2,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 25
+      },
+      {
+        "id": "V104",
+        "label": "Week 3",
+        "period": "Treatment",
+        "day": 22,
+        "week": 3,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 25
+      },
+      {
+        "id": "V105",
+        "label": "Week 4",
+        "period": "Treatment",
+        "day": 29,
+        "week": 4,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 25
+      },
+      {
+        "id": "V106",
+        "label": "Week 8",
+        "period": "Treatment",
+        "day": 57,
+        "week": 8,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 25
+      },
+      {
+        "id": "V107",
+        "label": "Week 12",
+        "period": "Treatment",
+        "day": 85,
+        "week": 12,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 25
+      },
+      {
+        "id": "V108",
+        "label": "Week 16",
+        "period": "Treatment",
+        "day": 113,
+        "week": 16,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 25
+      },
+      {
+        "id": "V109",
+        "label": "Week 20",
+        "period": "Treatment",
+        "day": 141,
+        "week": 20,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 25
+      },
+      {
+        "id": "V110",
+        "label": "Week 24",
+        "period": "Treatment",
+        "day": 169,
+        "week": 24,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 25
+      },
+      {
+        "id": "V111",
+        "label": "Week 25",
+        "period": "Treatment",
+        "day": 176,
+        "week": 25,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 25
+      },
+      {
+        "id": "V112",
+        "label": "Week 26",
+        "period": "Treatment",
+        "day": 183,
+        "week": 26,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 25
+      },
+      {
+        "id": "V113",
+        "label": "Week 27",
+        "period": "Treatment",
+        "day": 190,
+        "week": 27,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 25
+      },
+      {
+        "id": "V114",
+        "label": "Week 28",
+        "period": "Treatment",
+        "day": 197,
+        "week": 28,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 25
+      },
+      {
+        "id": "V115",
+        "label": "Week 32",
+        "period": "Treatment",
+        "day": 225,
+        "week": 32,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 25
+      },
+      {
+        "id": "V116",
+        "label": "Week 36",
+        "period": "Treatment",
+        "day": 253,
+        "week": 36,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 25
+      },
+      {
+        "id": "V117",
+        "label": "Week 40",
+        "period": "Treatment",
+        "day": 281,
+        "week": 40,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 25
+      },
+      {
+        "id": "V118",
+        "label": "Week 44",
+        "period": "Treatment",
+        "day": 309,
+        "week": 44,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 25
+      },
+      {
+        "id": "V119",
+        "label": "Week 48",
+        "period": "Treatment",
+        "day": 337,
+        "week": 48,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 29
+      },
+      {
+        "id": "V199",
+        "label": "Week 52 (EoT)",
+        "period": "Treatment",
+        "day": 365,
+        "week": 52,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 29
+      },
+      {
+        "id": "UPV",
+        "label": "Unscheduled",
+        "period": "Treatment",
+        "day": null,
+        "week": null,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 29
+      },
+      {
+        "id": "V201",
+        "label": "Week 56/F4",
+        "period": "Follow-up",
+        "day": 393,
+        "week": 56,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 29
+      },
+      {
+        "id": "V202",
+        "label": "Week 60/F8",
+        "period": "Follow-up",
+        "day": 421,
+        "week": 60,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 29
+      },
+      {
+        "id": "V203",
+        "label": "Week 64/F12",
+        "period": "Follow-up",
+        "day": 449,
+        "week": 64,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 29
+      },
+      {
+        "id": "V204",
+        "label": "Week 68/F16",
+        "period": "Follow-up",
+        "day": 477,
+        "week": 68,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 29
+      },
+      {
+        "id": "V205",
+        "label": "Week 72/F20",
+        "period": "Follow-up",
+        "day": 505,
+        "week": 72,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 29
+      },
+      {
+        "id": "V299",
+        "label": "Week 76/F24 (EoS)",
+        "period": "Follow-up",
+        "day": 533,
+        "week": 76,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 29
+      }
+    ],
+    "procedures": [
+      {
+        "name": "Informed consent",
+        "category": "eligibility",
+        "visit_ids": [
+          "S1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Genetic Consent (Optional)",
+        "category": "eligibility",
+        "visit_ids": [
+          "S1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Additional Research Informed Consent (Optional)",
+        "category": "eligibility",
+        "visit_ids": [
+          "S1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Inclusion / Exclusion criteria",
+        "category": "eligibility",
+        "visit_ids": [
+          "S1",
+          "S2",
+          "V101"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Demography",
+        "category": "eligibility",
+        "visit_ids": [
+          "S1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Washout Evaluation / Instruction",
+        "category": "eligibility",
+        "visit_ids": [
+          "S1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Physical Examination",
+        "category": "safety",
+        "visit_ids": [
+          "S1",
+          "S2",
+          "V101",
+          "V102",
+          "V103",
+          "V104",
+          "V105",
+          "V106",
+          "V107",
+          "V108",
+          "V109",
+          "V110",
+          "V114",
+          "V115",
+          "V116",
+          "V117",
+          "V118"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Vital Signs",
+        "category": "safety",
+        "visit_ids": [
+          "S1",
+          "S2",
+          "V101",
+          "V102",
+          "V103",
+          "V104",
+          "V105",
+          "V106",
+          "V107",
+          "V108",
+          "V109",
+          "V110",
+          "V111",
+          "V112",
+          "V113",
+          "V114",
+          "V115",
+          "V116",
+          "V117",
+          "V118"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Medical history/current medical conditions",
+        "category": "eligibility",
+        "visit_ids": [
+          "S1",
+          "S2",
+          "V101"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "PMR medical history and previous therapies",
+        "category": "eligibility",
+        "visit_ids": [
+          "S1",
+          "S2",
+          "V101"
+        ],
+        "footnote": "Footnote 21 referenced at Screening 2; text not shown"
+      },
+      {
+        "name": "Rheumatoid Factor and/or anti-citrullinated protein antibodies tests",
+        "category": "laboratory",
+        "visit_ids": [
+          "S1"
+        ],
+        "footnote": "Footnote 20; text not shown"
+      },
+      {
+        "name": "Body Height",
+        "category": "safety",
+        "visit_ids": [
+          "S1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Body Weight",
+        "category": "safety",
+        "visit_ids": [
+          "S1",
+          "S2",
+          "V101",
+          "V102",
+          "V103",
+          "V104",
+          "V105",
+          "V106",
+          "V107",
+          "V108",
+          "V109",
+          "V110",
+          "V114",
+          "V117"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Smoking history",
+        "category": "eligibility",
+        "visit_ids": [
+          "S1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "QuantiFERON TB-Gold Plus test",
+        "category": "laboratory",
+        "visit_ids": [
+          "S2"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Chest X-ray",
+        "category": "safety",
+        "visit_ids": [
+          "S2"
+        ],
+        "footnote": "Footnote 4; text not shown"
+      },
+      {
+        "name": "Pregnancy Test (serum)",
+        "category": "laboratory",
+        "visit_ids": [
+          "S2"
+        ],
+        "footnote": "Footnote 5; text not shown"
+      },
+      {
+        "name": "Urine pregnancy test",
+        "category": "laboratory",
+        "visit_ids": [
+          "V101",
+          "V105",
+          "V108",
+          "V114",
+          "V117"
+        ],
+        "footnote": "Footnote 6; text not shown"
+      },
+      {
+        "name": "Prior/concomitant medications/non-drug therapy",
+        "category": "other",
+        "visit_ids": [
+          "S1",
+          "S2",
+          "V101",
+          "V102",
+          "V103",
+          "V104",
+          "V105",
+          "V106",
+          "V107",
+          "V108",
+          "V109",
+          "V110",
+          "V111",
+          "V112",
+          "V113",
+          "V114",
+          "V115",
+          "V116",
+          "V117",
+          "V118"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "AEs/SAEs (including injection site reactions)",
+        "category": "safety",
+        "visit_ids": [
+          "S1",
+          "S2",
+          "V101",
+          "V102",
+          "V103",
+          "V104",
+          "V105",
+          "V106",
+          "V107",
+          "V108",
+          "V109",
+          "V110",
+          "V111",
+          "V112",
+          "V113",
+          "V114",
+          "V115",
+          "V116",
+          "V117",
+          "V118"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Administration of s.c. study treatment",
+        "category": "dosing",
+        "visit_ids": [
+          "V101",
+          "V102",
+          "V103",
+          "V104",
+          "V105",
+          "V106",
+          "V107",
+          "V108",
+          "V109",
+          "V110",
+          "V114",
+          "V115",
+          "V116",
+          "V117",
+          "V118"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Prednisone taper dispensation",
+        "category": "dosing",
+        "visit_ids": [
+          "V101",
+          "V103",
+          "V105",
+          "V106",
+          "V107",
+          "V108",
+          "V109",
+          "V110"
+        ],
+        "footnote": "Footnote 7; text not shown"
+      },
+      {
+        "name": "Escape treatment dispensation",
+        "category": "dosing",
+        "visit_ids": [
+          "V102",
+          "V103",
+          "V104",
+          "V105",
+          "V106",
+          "V107",
+          "V108",
+          "V109",
+          "V110",
+          "V114",
+          "V115",
+          "V116",
+          "V117",
+          "V118"
+        ],
+        "footnote": "Footnote 8; text not shown"
+      },
+      {
+        "name": "PMR assessment (signs and symptoms)",
+        "category": "efficacy",
+        "visit_ids": [
+          "S1",
+          "S2",
+          "V101",
+          "V102",
+          "V103",
+          "V104",
+          "V105",
+          "V106",
+          "V107",
+          "V108",
+          "V109",
+          "V110",
+          "V114",
+          "V115",
+          "V116",
+          "V117",
+          "V118"
+        ],
+        "footnote": "Footnote 21 at Screening 2; text not shown"
+      },
+      {
+        "name": "GCA assessment (signs and symptoms)",
+        "category": "efficacy",
+        "visit_ids": [
+          "S1",
+          "S2",
+          "V101",
+          "V102",
+          "V103",
+          "V104",
+          "V105",
+          "V106",
+          "V107",
+          "V108",
+          "V109",
+          "V110",
+          "V114",
+          "V115",
+          "V116",
+          "V117",
+          "V118"
+        ],
+        "footnote": "Footnote 21 at Screening 2; text not shown"
+      },
+      {
+        "name": "Glucocorticoid Toxicity Index (GTI)",
+        "category": "efficacy",
+        "visit_ids": [
+          "V101",
+          "V114"
+        ],
+        "footnote": "Footnote 9; text not shown"
+      },
+      {
+        "name": "Bone Mineral Density (BMD)",
+        "category": "safety",
+        "visit_ids": [
+          "V101",
+          "V114"
+        ],
+        "footnote": "Footnote 10; text not shown"
+      },
+      {
+        "name": "Physician's global",
+        "category": "efficacy",
+        "visit_ids": [
+          "V101",
+          "V107",
+          "V110",
+          "V116"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "FACIT-Fatigue",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V101",
+          "V107",
+          "V110",
+          "V116"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "HAQ-DI",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V101",
+          "V107",
+          "V110",
+          "V116"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "EQ-5D",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V101",
+          "V107",
+          "V110",
+          "V116"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "PGI severity",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V101",
+          "V103",
+          "V105",
+          "V106",
+          "V107",
+          "V110",
+          "V116"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "PGI Change",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V110",
+          "V116"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Pain Numeric Rating Scale (NRS)",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V101",
+          "V103",
+          "V105",
+          "V106",
+          "V107",
+          "V110",
+          "V116"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Morning stiffness",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V101",
+          "V103",
+          "V105",
+          "V106",
+          "V107",
+          "V110",
+          "V116"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "ESR",
+        "category": "laboratory",
+        "visit_ids": [
+          "S2",
+          "V101",
+          "V103",
+          "V105",
+          "V106",
+          "V107",
+          "V108",
+          "V109",
+          "V110",
+          "V114",
+          "V115",
+          "V116",
+          "V117",
+          "V118"
+        ],
+        "footnote": "Footnote 11; text not shown"
+      },
+      {
+        "name": "High sensitivity C-reactive protein",
+        "category": "laboratory",
+        "visit_ids": [
+          "S2",
+          "V101",
+          "V102",
+          "V103",
+          "V104",
+          "V105",
+          "V106",
+          "V107",
+          "V108",
+          "V109",
+          "V110",
+          "V114",
+          "V115",
+          "V116",
+          "V117",
+          "V118"
+        ],
+        "footnote": "Footnote 12; text not shown"
+      },
+      {
+        "name": "PK blood collection",
+        "category": "pharmacokinetics",
+        "visit_ids": [
+          "V102",
+          "V103",
+          "V105",
+          "V107",
+          "V110",
+          "V111",
+          "V112",
+          "V113",
+          "V114",
+          "V117"
+        ],
+        "footnote": "Footnote 13 and 22; text not shown"
+      },
+      {
+        "name": "Anti-secukinumab antibodies",
+        "category": "pharmacokinetics",
+        "visit_ids": [
+          "V102",
+          "V107",
+          "V114"
+        ],
+        "footnote": "Footnote 22; text not shown"
+      },
+      {
+        "name": "Hematology, blood chemistry, urinalysis",
+        "category": "laboratory",
+        "visit_ids": [
+          "S2",
+          "V101",
+          "V102",
+          "V105",
+          "V107",
+          "V114",
+          "V116",
+          "V118"
+        ],
+        "footnote": "Footnote 14; text not shown"
+      },
+      {
+        "name": "Fasting lipid panel",
+        "category": "laboratory",
+        "visit_ids": [
+          "V101",
+          "V114"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Fasting glucose",
+        "category": "laboratory",
+        "visit_ids": [
+          "V101",
+          "V114"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Coagulation Panel",
+        "category": "laboratory",
+        "visit_ids": [],
+        "footnote": null
+      },
+      {
+        "name": "DNA Assessment (Optional)",
+        "category": "laboratory",
+        "visit_ids": [
+          "V101"
+        ],
+        "footnote": "Footnote 15; text not shown"
+      },
+      {
+        "name": "Transcriptomic Assessment (Whole Blood)",
+        "category": "laboratory",
+        "visit_ids": [
+          "V101",
+          "V107",
+          "V114"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Biomarker Serum",
+        "category": "laboratory",
+        "visit_ids": [
+          "V101",
+          "V107",
+          "V114"
+        ],
+        "footnote": null
+      }
+    ],
+    "notes": [
+      "Screening 1 and Screening 2 days are given as ranges (-42 to 0 and -28 to 0); day set to null and no window values were given in the table.",
+      "No visit windows (\u00b1days) are printed in the schedule, so all window fields are null.",
+      "Footnote texts (2, 4 to 22) are not shown on these pages, so footnote fields are null or reference only the footnote number.",
+      "Mark positions for ESR, hs-CRP, PK blood collection, hematology/chemistry/urinalysis and PGI/NRS/morning stiffness were read from low-resolution images and the extracted text, and should be verified against the source.",
+      "Page 25 Week 25 to 27 columns are included; the Physical Examination row is blank in those columns.",
+      "The Unscheduled column (UPV) has no day and no week and is recorded with id UPV.",
+      "Week 48 and later columns appear only on page 29 and have no marks in the Table 1-2 rows shown there beyond the blank headings."
+    ],
+    "pages": [
+      25,
+      26,
+      27,
+      28,
+      29
+    ]
+  },
+  "issues": [
+    {
+      "level": "warning",
+      "area": "soa",
+      "message": "'Coagulation Panel' has no visits marked."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Screening 1 and Screening 2 days are given as ranges (-42 to 0 and -28 to 0); day set to null and no window values were given in the table."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "No visit windows (\u00b1days) are printed in the schedule, so all window fields are null."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Footnote texts (2, 4 to 22) are not shown on these pages, so footnote fields are null or reference only the footnote number."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Mark positions for ESR, hs-CRP, PK blood collection, hematology/chemistry/urinalysis and PGI/NRS/morning stiffness were read from low-resolution images and the extracted text, and should be verified against the source."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Page 25 Week 25 to 27 columns are included; the Physical Examination row is blank in those columns."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "The Unscheduled column (UPV) has no day and no week and is recorded with id UPV."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Week 48 and later columns appear only on page 29 and have no marks in the Table 1-2 rows shown there beyond the blank headings."
+    }
+  ],
+  "meta": {
+    "seconds": 44.1,
+    "cost_usd": 0.0124,
+    "model": "claude-haiku-5-5",
+    "trace_id": "0d678ae2286443dd823772bea3c46b08"
+  },
+  "registry_url": "https://clinicaltrials.gov/study/NCT05767034"
+}

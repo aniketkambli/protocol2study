@@ -37,6 +37,28 @@ Six public protocols posted on ClinicalTrials.gov, from phase 2 to phase 3, acro
 dermatology, COPD, ophthalmology and paediatric migraine (`data/samples.csv`). `./fetch_data.sh`
 downloads the PDFs and the registry records.
 
+## Accuracy
+
+Measured on the six sample protocols with Claude Haiku 5.5 at low effort (`P2S_MODEL=claude-haiku-5-5`,
+`P2S_EFFORT=low`), about $0.01 and 31 seconds per protocol:
+
+| Field | Match with the registry |
+|---|---|
+| Phase | 100% |
+| Number of arms | 67% |
+| Minimum age | 83% |
+| Maximum age | 100% |
+| Sex | 100% |
+| Primary endpoint | 67% |
+| Inclusion criteria found | 65% |
+| Exclusion criteria found | 81% |
+
+Some misses come from the reference: one sample is an extension study whose protocol states no
+age limit and whose registry criteria are reworded (0 on inclusion criteria and minimum age), and
+arm counts differ where the registry lists dose groups separately. Others are real extraction gaps,
+such as one protocol where only 20% of the registry's exclusion criteria were found. The per-study
+table is on the site's Accuracy page. A larger model is a one-line setting.
+
 ## Run it
 
 Needs [uv](https://docs.astral.sh/uv/), Node 20+ and Claude API access

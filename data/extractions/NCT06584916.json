@@ -1,0 +1,1385 @@
+{
+  "id": "NCT06584916",
+  "file": "NCT06584916.pdf",
+  "pages": 142,
+  "overview": {
+    "title": "A Phase 3b, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Orforglipron Once Daily Versus Placebo for Maintenance of Body Weight Reduction in Participants Who Have Obesity or Overweight with Weight-Related Comorbidities (ATTAIN-MAINTAIN)",
+    "protocol_number": "J2A-MC-GZPN",
+    "sponsor": "Eli Lilly and Company",
+    "phase": "Phase 3",
+    "indication": "Obesity or overweight with weight-related comorbidities (without T2D), maintenance of body weight reduction",
+    "design": {
+      "randomized": true,
+      "blinding": "double-blind",
+      "control": "Placebo",
+      "summary": "Randomized, double-blind, placebo-controlled Phase 3b study comparing once-daily oral orforglipron 36 mg or maximum tolerated dose (24 mg or 36 mg) with placebo for maintenance of body weight reduction after switching from injectable tirzepatide or semaglutide."
+    },
+    "arms": [
+      {
+        "name": "Orforglipron",
+        "role": "experimental",
+        "intervention": "Orforglipron 36 mg or maximum tolerated dose (24 mg or 36 mg) once daily orally"
+      },
+      {
+        "name": "Placebo",
+        "role": "placebo comparator",
+        "intervention": "Placebo once daily orally"
+      }
+    ],
+    "planned_enrollment": null,
+    "primary_endpoints": [
+      "Percent maintenance of body weight reduction (modified treatment-regimen estimand, primary) in participants who have reached a body weight plateau"
+    ],
+    "secondary_endpoints": [
+      "Mean percent maintenance of body weight reduction achieved with 72 weeks of tirzepatide or semaglutide treatment at Week 52 (key secondary)",
+      "Assessment (yes/no) of maintaining \u226580% of the body weight reduction achieved during 72 weeks of tirzepatide or semaglutide treatment at Week 52 (key secondary)"
+    ],
+    "treatment_duration": "Not stated",
+    "evidence": [
+      {
+        "field": "title",
+        "page": 1,
+        "quote": "A Phase 3b, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Orforglipron Once Daily Versus Placebo"
+      },
+      {
+        "field": "protocol_number",
+        "page": 2,
+        "quote": "Protocol Number: J2A-MC-GZPN"
+      },
+      {
+        "field": "sponsor",
+        "page": 2,
+        "quote": "Sponsor Name: Eli Lilly and Company"
+      },
+      {
+        "field": "phase",
+        "page": 2,
+        "quote": "Study Phase: 3b"
+      },
+      {
+        "field": "indication",
+        "page": 12,
+        "quote": "in participants with obesity or overweight with comorbidities (without T2D)"
+      },
+      {
+        "field": "design",
+        "page": 1,
+        "quote": "A Phase 3b, Randomized, Double-Blind, Placebo-Controlled Study"
+      },
+      {
+        "field": "arms",
+        "page": 12,
+        "quote": "switching from once-weekly injectable tirzepatide or semaglutide (maximum tolerated dose) to daily oral orforglipron 36 mg or maximum tolerated dose (24 mg or 36 mg)"
+      },
+      {
+        "field": "primary_endpoints",
+        "page": 5,
+        "quote": "The null hypothesis corresponding to the primary objective has been revised to specify  participants who have reached a BW plateau"
+      },
+      {
+        "field": "secondary_endpoints",
+        "page": 5,
+        "quote": "to demonstrate that orforglipron 36 mg or MTD (24 mg or 36 mg) is superior to placebo at Week 52 for the mean percent maintenance of BW reduction achieved with 72 weeks of treatment"
+      },
+      {
+        "field": "evidence_design_control",
+        "page": 12,
+        "quote": "compared to switching to placebo"
+      }
+    ]
+  },
+  "eligibility": {
+    "inclusion": [
+      {
+        "number": "1",
+        "text": "Completed SURMOUNT-5 study on study treatment, and completed Visits 2, 17, and 20 (Weeks 0, 60, and 72 respectively) of SURMOUNT-5 study.",
+        "category": "other",
+        "rule": null,
+        "page": 48
+      },
+      {
+        "number": "2",
+        "text": "Have lost \u22655% of BW during 72-week treatment with tirzepatide or semaglutide in SURMOUNT 5 study.",
+        "category": "other",
+        "rule": null,
+        "page": 48
+      },
+      {
+        "number": "3",
+        "text": "Assigned male at birth/assigned female at birth. Contraceptive use by participants should be consistent with local regulations regarding the methods of contraception for those participating in clinical studies. For the contraception requirements of this protocol, refer Section 10.4.",
+        "category": "reproductive",
+        "rule": null,
+        "page": 48
+      },
+      {
+        "number": "4",
+        "text": "Are reliable and willing to make themselves available for the duration of the study and are willing and able to follow study procedures for the duration of the study.",
+        "category": "other",
+        "rule": null,
+        "page": 48
+      },
+      {
+        "number": "5",
+        "text": "Are capable of giving signed informed consent as described in Section 10.1, which includes compliance with the requirements and restrictions listed in the ICF and in this protocol.",
+        "category": "consent",
+        "rule": null,
+        "page": 48
+      }
+    ],
+    "exclusion": [
+      {
+        "number": "6",
+        "text": "Have T1D, T2D, or any other types of diabetes, history of ketoacidosis, or hyperosmolar state/coma. Note: Participants with a history of gestational diabetes are eligible to participate in this trial.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 48
+      },
+      {
+        "number": "7",
+        "text": "Have at least 1 laboratory value suggestive of diabetes during screening. HbA1c \u22656.5% (\u226548 mmol/mol), or FSG \u2265126 mg/dL (\u22657.0 mmol/L) (refer Section 10.8).",
+        "category": "laboratory",
+        "rule": null,
+        "page": 48
+      },
+      {
+        "number": "8",
+        "text": "Have a BMI of 22 kg/m2 or lower.",
+        "category": "demographic",
+        "rule": {
+          "parameter": "BMI",
+          "operator": "<=",
+          "value": 22,
+          "value_max": null,
+          "unit": "kg/m2"
+        },
+        "page": 49
+      },
+      {
+        "number": "9",
+        "text": "Prior or planned surgical treatment for obesity. Note: The following are allowed if performed >1 year before Visit 1: Liposuction; Abdominoplasty, or Cryolipolysis.",
+        "category": "medical history",
+        "rule": null,
+        "page": 49
+      },
+      {
+        "number": "10",
+        "text": "Have a prior or planned endoscopic (for example, mucosal ablation or gastric artery embolization) and/or device-based (for example, intragastric balloon, or duodenal-jejunal endoluminal liner) therapy for obesity. Note: Prior device-based therapy is acceptable if device removal was more than 180 days prior to Visit 1.",
+        "category": "medical history",
+        "rule": null,
+        "page": 49
+      },
+      {
+        "number": "11",
+        "text": "Have obesity induced by other endocrinologic disorders, for example Cushing syndrome or diagnosed monogenetic or syndromic forms of obesity, such as melanocortin 4 receptor deficiency or Prader-Willi syndrome.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 49
+      },
+      {
+        "number": "12",
+        "text": "Have an eGFR <15 mL/min/1.73 m2, calculated by Chronic Kidney Disease-Epidemiology cystatin C equation, as determined by central laboratory at Visit 1.",
+        "category": "laboratory",
+        "rule": {
+          "parameter": "eGFR",
+          "operator": "<",
+          "value": 15,
+          "value_max": null,
+          "unit": "mL/min/1.73 m2"
+        },
+        "page": 49
+      },
+      {
+        "number": "13",
+        "text": "Have evidence of significant, active autoimmune abnormality, for example, lupus, rheumatoid arthritis, that, in the opinion of the investigator, is likely to require concurrent treatment with systemic glucocorticoids during the course of the study.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 49
+      },
+      {
+        "number": "14",
+        "text": "Have had any of the following CV conditions anytime between SURMOUNT-5 study participation and this screening visit: acute myocardial infarction; cerebrovascular accident (stroke); coronary artery revascularization; unstable angina, or hospitalization due to congestive heart failure.",
+        "category": "medical history",
+        "rule": null,
+        "page": 49
+      },
+      {
+        "number": "15",
+        "text": "Have New York Heart Association Functional Classification IV congestive heart failure.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 49
+      },
+      {
+        "number": "16",
+        "text": "Have acute or chronic hepatitis including a history of autoimmune hepatitis, signs and symptoms of any other liver disease other than nonalcoholic fatty liver disease, or any of the following, as determined by the central laboratory at Visit 1: ALT or AST level \u22653.0x the ULN for the reference range; ALP level \u22651.5x the ULN for the reference range; TBL level \u22651.5x the ULN for the reference range, except for cases of known Gilbert's syndrome; Hepatitis B infection, defined as positive hepatitis B core antibody (HBcAb) and positive hepatitis B virus (HBV) DNA, or positive hepatitis B surface antigen; Positive Hepatitis C antibody and positive hepatitis C virus (HCV) RNA. Note: Participants with nonalcoholic fatty liver disease (now known as metabolic associated steatotic liver disease) are eligible to participate in this study if their ALT level is <3.0x the ULN for the reference range.",
+        "category": "laboratory",
+        "rule": null,
+        "page": 50
+      },
+      {
+        "number": "17",
+        "text": "Evidence of significant uncontrolled endocrine abnormality, for example, thyrotoxicosis or adrenal crises, in the opinion of the investigator.",
+        "category": "diagnosis",
+        "rule": null,
+        "page": 50
+      },
+      {
+        "number": "18",
+        "text": "Have family (first-degree relative) or personal history of MTC or MEN2 syndrome.",
+        "category": "medical history",
+        "rule": null,
+        "page": 50
+      },
+      {
+        "number": "19",
+        "text": "Have a calcitonin level determined by the central laboratory at Visit 1 of \u226520 ng/L, if eGFR \u226560 mL/min/1.73 m2, or \u226535 ng/L, if eGFR <60 mL/min/1.73 m2.",
+        "category": "laboratory",
+        "rule": null,
+        "page": 50
+      },
+      {
+        "number": "20",
+        "text": "History of an active or untreated malignancy or are in remission from a clinically significant malignancy. Exceptions: basal or squamous cell skin cancer, in situ carcinomas of the cervix or in situ or Grade 1 prostate cancer (for example, Gleason 6 or lower).",
+        "category": "medical history",
+        "rule": null,
+        "page": 50
+      },
+      {
+        "number": "21",
+        "text": "Have any hematological condition that may interfere with HbA1c measurement, for example, hemolytic anemias, sickle cell disease.",
+        "category": "laboratory",
+        "rule": null,
+        "page": 50
+      },
+      {
+        "number": "22",
+        "text": "Have a history of active or unstable major depressive disorder or other severe psychiatric disorder, such as schizophrenia, bipolar disorder, or other serious mood or anxiety disorder, within the last 2 years. or In the investigator's opinion, have any significant mental health disorder that may put the individual at higher risk of study participation. Note: In the investigator's opinion, individuals whose disease state is considered stable for the past 2 years and expected to remain stable throughout the course of the study may be considered for inclusion if they do not meet exclusion criterion #36 regarding weight gain-promoting concomitant medications.",
+        "category": "medical history",
+        "rule": null,
+        "page": 50
+      },
+      {
+        "number": "23",
+        "text": "Have a PHQ-9 score of 15 or more at Visit 1 or Visit 2.",
+        "category": "medical history",
+        "rule": null,
+        "page": 51
+      },
+      {
+        "number": "24",
+        "text": "Are, in the judgment of the investigator, actively suicidal and therefore deemed to be at significant risk for suicide.",
+        "category": "medical history",
+        "rule": null,
+        "page": 51
+      },
+      {
+        "number": "25",
+        "text": "Have answered \"yes\" to either Question 4 or Question 5 on the \"Suicidal Ideation\" portion of the C-SSRS and the ideation occurred within the past month prior to Visit 1 or Visit 2. or Have answered \"yes\" to any of the suicide-related behaviors on the \"Suicidal Behavior\" portion of the C-SSRS, and the behavior occurred within the past month prior to Visit 1 or Visit 2.",
+        "category": "medical history",
+        "rule": null,
+        "page": 51
+      },
+      {
+        "number": "26",
+        "text": "Have any condition, unwillingness, or inability, not covered by any of the other exclusion criteria, which in the investigator's opinion, might jeopardize the participant's safety (for example, hypersensitivity or contraindication) or compliance with the protocol (for example, recreational drug use or alcohol abuse).",
+        "category": "other",
+        "rule": null,
+        "page": 51
+      },
+      {
+        "number": "27",
+        "text": "At the time of screening have a planned surgery (except for minor surgical procedures) to occur during the course of the study.",
+        "category": "medical history",
+        "rule": null,
+        "page": 51
+      },
+      {
+        "number": "28",
+        "text": "Had chronic or acute pancreatitis any time prior to Visit 1.",
+        "category": "medical history",
+        "rule": null,
+        "page": 51
+      },
+      {
+        "number": "29",
+        "text": "Have had a transplanted organ or awaiting an organ transplant. Exception: corneal transplants (keratoplasty).",
+        "category": "medical history",
+        "rule": null,
+        "page": 51
+      },
+      {
+        "number": "30",
+        "text": "Have a history of use of marijuana or tetrahydrocannabinol-containing products within 3 months of enrollment or unwillingness to abstain from marijuana or tetrahydrocannabinol-containing products use during the trial. Note: If a participant has used cannabidiol oil during the past 3 months but agrees to refrain from use for the duration of the study, the participant can be enrolled.",
+        "category": "other",
+        "rule": null,
+        "page": 51
+      },
+      {
+        "number": "31",
+        "text": "Uncontrolled hypertension (systolic \u2265160 mmHg and or diastolic \u2265100 mmHg).",
+        "category": "medical history",
+        "rule": null,
+        "page": 51
+      },
+      {
+        "number": "32",
+        "text": "History of any other condition that in the opinion of the investigator may preclude the participant from following and completing the study.",
+        "category": "other",
+        "rule": null,
+        "page": 51
+      },
+      {
+        "number": "33",
+        "text": "Are receiving metformin or any other glucose-lowering medication, regardless of the indication for use, within 90 days prior to Visit 1, or between Visit 1 and Visit 2 (refer Section 10.7.1.3 for more details).",
+        "category": "medication",
+        "rule": null,
+        "page": 51
+      },
+      {
+        "number": "34",
+        "text": "Are receiving chronic (>14 days) systemic glucocorticoid therapy (excluding topical, intra-ocular, intranasal, inhaled, or intra-articular preparations) or have received such therapy within 90 days prior to Visit 1, or between Visit 1 and Visit 2.",
+        "category": "medication",
+        "rule": null,
+        "page": 51
+      },
+      {
+        "number": "35",
+        "text": "Have used any anti-obesity medication (except for use of injectable tirzepatide or semaglutide treatment provided by the SURMOUNT-5 study), anytime between SURMOUNT-5 study participation and this screening visit (refer Section 10.7.1.1 for more details).",
+        "category": "medication",
+        "rule": null,
+        "page": 51
+      },
+      {
+        "number": "36",
+        "text": "Have initiated treatment with or changed dose of medications that may cause significant weight gain, including but not limited to tricyclic antidepressants, atypical antipsychotics, and mood stabilizers (refer Section 10.7.1.2 for more details), within 12 months prior to Visit 1.",
+        "category": "medication",
+        "rule": null,
+        "page": 52
+      },
+      {
+        "number": "37",
+        "text": "Have started implantable or injectable contraceptives within 18 months prior to Visit 1. Note: Intrauterine devices are acceptable.",
+        "category": "reproductive",
+        "rule": null,
+        "page": 52
+      },
+      {
+        "number": "38",
+        "text": "Are receiving strong CYP3A inhibitors or CYP3A inducers, strong OATP inhibitors, or drugs that are sensitive P-gp/BCRP substrates with narrow therapeutic index (refer Section 10.7.1.4 for more details). Note: To be eligible for screening into this study, these drugs need to be washed out for at least 2 weeks prior to Visit 2 and the participant should be on a stable dose of alternative medications for at least 2 weeks prior to Visit 2.",
+        "category": "medication",
+        "rule": null,
+        "page": 52
+      },
+      {
+        "number": "39",
+        "text": "Have known allergies or intolerance to GLP-1 receptor agonist or GIP/GLP-1 receptor agonist.",
+        "category": "medication",
+        "rule": null,
+        "page": 52
+      },
+      {
+        "number": "40",
+        "text": "Are pregnant, intending to be pregnant, or intending to breastfeed.",
+        "category": "reproductive",
+        "rule": null,
+        "page": 52
+      },
+      {
+        "number": "41",
+        "text": "Are investigator site personnel directly affiliated with this study and/or their immediate family. Immediate family is defined as a spouse, legal partner, parent, child, or sibling, whether biological or legally adopted.",
+        "category": "other",
+        "rule": null,
+        "page": 52
+      },
+      {
+        "number": "42",
+        "text": "Are Lilly employees or are employees of any third party involved in the study who require exclusion of their employees.",
+        "category": "other",
+        "rule": null,
+        "page": 52
+      }
+    ],
+    "min_age_years": null,
+    "max_age_years": null,
+    "sex": "all"
+  },
+  "soa": {
+    "visits": [
+      {
+        "id": "V1",
+        "label": "1",
+        "period": "Screening",
+        "day": null,
+        "week": -2,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 21
+      },
+      {
+        "id": "V2",
+        "label": "2",
+        "period": "Treatment",
+        "day": null,
+        "week": 0,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 21
+      },
+      {
+        "id": "V3",
+        "label": "3",
+        "period": "Treatment",
+        "day": null,
+        "week": 4,
+        "window_minus_days": 3,
+        "window_plus_days": 3,
+        "page": 21
+      },
+      {
+        "id": "V4",
+        "label": "4",
+        "period": "Treatment",
+        "day": null,
+        "week": 8,
+        "window_minus_days": 3,
+        "window_plus_days": 3,
+        "page": 21
+      },
+      {
+        "id": "V5",
+        "label": "5",
+        "period": "Treatment",
+        "day": null,
+        "week": 12,
+        "window_minus_days": 3,
+        "window_plus_days": 3,
+        "page": 21
+      },
+      {
+        "id": "V6",
+        "label": "6",
+        "period": "Treatment",
+        "day": null,
+        "week": 16,
+        "window_minus_days": 3,
+        "window_plus_days": 3,
+        "page": 21
+      },
+      {
+        "id": "V7",
+        "label": "7",
+        "period": "Treatment",
+        "day": null,
+        "week": 20,
+        "window_minus_days": 3,
+        "window_plus_days": 3,
+        "page": 21
+      },
+      {
+        "id": "V8",
+        "label": "8",
+        "period": "Treatment",
+        "day": null,
+        "week": 24,
+        "window_minus_days": 3,
+        "window_plus_days": 3,
+        "page": 21
+      },
+      {
+        "id": "V9",
+        "label": "9",
+        "period": "Treatment",
+        "day": null,
+        "week": 28,
+        "window_minus_days": 3,
+        "window_plus_days": 3,
+        "page": 21
+      },
+      {
+        "id": "V10",
+        "label": "10",
+        "period": "Treatment",
+        "day": null,
+        "week": 32,
+        "window_minus_days": 3,
+        "window_plus_days": 3,
+        "page": 21
+      },
+      {
+        "id": "V11",
+        "label": "11",
+        "period": "Treatment",
+        "day": null,
+        "week": 36,
+        "window_minus_days": 3,
+        "window_plus_days": 3,
+        "page": 21
+      },
+      {
+        "id": "V12",
+        "label": "12",
+        "period": "Treatment",
+        "day": null,
+        "week": 40,
+        "window_minus_days": 3,
+        "window_plus_days": 3,
+        "page": 21
+      },
+      {
+        "id": "V13",
+        "label": "13",
+        "period": "Treatment",
+        "day": null,
+        "week": 44,
+        "window_minus_days": 3,
+        "window_plus_days": 3,
+        "page": 21
+      },
+      {
+        "id": "V14",
+        "label": "14",
+        "period": "Treatment",
+        "day": null,
+        "week": 48,
+        "window_minus_days": 3,
+        "window_plus_days": 3,
+        "page": 21
+      },
+      {
+        "id": "V15",
+        "label": "15",
+        "period": "Treatment",
+        "day": null,
+        "week": 52,
+        "window_minus_days": 7,
+        "window_plus_days": 7,
+        "page": 21
+      },
+      {
+        "id": "ED",
+        "label": "ED",
+        "period": "Treatment",
+        "day": null,
+        "week": null,
+        "window_minus_days": null,
+        "window_plus_days": null,
+        "page": 21
+      },
+      {
+        "id": "801",
+        "label": "801",
+        "period": "Safety Follow-up",
+        "day": null,
+        "week": null,
+        "window_minus_days": 7,
+        "window_plus_days": 7,
+        "page": 21
+      }
+    ],
+    "procedures": [
+      {
+        "name": "Fasting visit",
+        "category": "other",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V6",
+          "V8",
+          "V11",
+          "V14",
+          "V15",
+          "ED",
+          "801"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Telehealth visit",
+        "category": "other",
+        "visit_ids": [
+          "V5",
+          "V7",
+          "V9",
+          "V10",
+          "V12",
+          "V13"
+        ],
+        "footnote": "Telehealth visits may be converted to in-clinic visits if clinically indicated."
+      },
+      {
+        "name": "Informed consent",
+        "category": "eligibility",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": "Must be signed before any protocol-specific tests or procedures are performed."
+      },
+      {
+        "name": "Inclusion and exclusion criteria, review and confirm",
+        "category": "eligibility",
+        "visit_ids": [
+          "V1",
+          "V2"
+        ],
+        "footnote": "Confirm prior to randomization and administration of first dose."
+      },
+      {
+        "name": "Demographics",
+        "category": "eligibility",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Preexisting conditions and medical history, including relevant surgical history",
+        "category": "eligibility",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Prespecified medical history",
+        "category": "eligibility",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Prior treatments for indication",
+        "category": "eligibility",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Substance use (alcohol, tobacco use)",
+        "category": "safety",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Concomitant medications",
+        "category": "safety",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "ED",
+          "801"
+        ],
+        "footnote": "Medications that lower pH should be dosed 2 hours from study intervention."
+      },
+      {
+        "name": "AEs",
+        "category": "safety",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "ED",
+          "801"
+        ],
+        "footnote": "Any events after signing informed consent are AEs; hypoglycemia reported as AE."
+      },
+      {
+        "name": "Evaluation of antihypertensive or lipid-lowering treatment",
+        "category": "safety",
+        "visit_ids": [
+          "V8",
+          "V14",
+          "V15"
+        ],
+        "footnote": "For participants receiving antihypertensive or lipid-lowering treatment."
+      },
+      {
+        "name": "Height",
+        "category": "efficacy",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": "Refer to Section 10.6."
+      },
+      {
+        "name": "Weight",
+        "category": "efficacy",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V6",
+          "V8",
+          "V11",
+          "V14",
+          "V15",
+          "ED",
+          "801"
+        ],
+        "footnote": "Visit 1 weight rules apply; measured in fasting state."
+      },
+      {
+        "name": "Waist circumference",
+        "category": "efficacy",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V6",
+          "V8",
+          "V11",
+          "V14",
+          "V15",
+          "ED",
+          "801"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Hip circumference",
+        "category": "efficacy",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V6",
+          "V8",
+          "V11",
+          "V14",
+          "V15",
+          "ED",
+          "801"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Physical examination",
+        "category": "safety",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": "Excludes pelvic, rectal, and breast examinations unless clinically indicated."
+      },
+      {
+        "name": "Symptom-directed physical assessment",
+        "category": "safety",
+        "visit_ids": [
+          "V2",
+          "V3",
+          "V4",
+          "V6",
+          "V8",
+          "V11",
+          "V14",
+          "V15",
+          "ED",
+          "801"
+        ],
+        "footnote": "At discretion of PI or qualified personnel."
+      },
+      {
+        "name": "Vital signs (triplicate)",
+        "category": "safety",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V6",
+          "V8",
+          "V11",
+          "V14",
+          "V15",
+          "ED",
+          "801"
+        ],
+        "footnote": "Measure after participant sitting at least 5 minutes."
+      },
+      {
+        "name": "12-lead ECG (single, local)",
+        "category": "safety",
+        "visit_ids": [
+          "V2",
+          "V8",
+          "V14",
+          "V15",
+          "801"
+        ],
+        "footnote": "Perform prior to collection of blood samples."
+      },
+      {
+        "name": "Individual AFAB reproductive status: menopausal status",
+        "category": "eligibility",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "First day of last menstrual cycle in IOCBP with menstrual cycles",
+        "category": "other",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "ED"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "SF-36 v2, acute form",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V2",
+          "V8",
+          "V14",
+          "V15"
+        ],
+        "footnote": "Refer to Section 8.1.4.1."
+      },
+      {
+        "name": "CoEQ",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V2",
+          "V4",
+          "V8",
+          "V11",
+          "V15",
+          "ED"
+        ],
+        "footnote": "Refer to Section 8.1.4.2."
+      },
+      {
+        "name": "PGIS-Physical Function Weight",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V2",
+          "V8",
+          "V15",
+          "ED"
+        ],
+        "footnote": "Refer to Section 8.1.4.3."
+      },
+      {
+        "name": "PGIS-Food Craving",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V2",
+          "V4",
+          "V8",
+          "V11",
+          "V15",
+          "ED"
+        ],
+        "footnote": "Refer to Section 8.1.4.4."
+      },
+      {
+        "name": "PGIC-Physical Function Weight",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V8",
+          "V15",
+          "ED"
+        ],
+        "footnote": "Refer to Section 8.1.4.5."
+      },
+      {
+        "name": "PGIC-Food Craving",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V4",
+          "V8",
+          "V11",
+          "V15",
+          "ED"
+        ],
+        "footnote": "Refer to Section 8.1.4.6."
+      },
+      {
+        "name": "rPDQS",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V2",
+          "V4",
+          "V8",
+          "V11",
+          "V15",
+          "ED"
+        ],
+        "footnote": "Refer to Section 8.1.4.7."
+      },
+      {
+        "name": "PHQ-9",
+        "category": "patient-reported",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V6",
+          "V8",
+          "V11",
+          "V14",
+          "V15",
+          "ED",
+          "801"
+        ],
+        "footnote": "Refer to Section 8.2.9."
+      },
+      {
+        "name": "C-SSRS Screening/Baseline",
+        "category": "safety",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": "Refer to Section 8.2.8."
+      },
+      {
+        "name": "C-SSRS Since Last Assessed",
+        "category": "safety",
+        "visit_ids": [
+          "V2",
+          "V3",
+          "V4",
+          "V6",
+          "V8",
+          "V11",
+          "V14",
+          "V15",
+          "ED",
+          "801"
+        ],
+        "footnote": "Refer to Section 8.2.8."
+      },
+      {
+        "name": "Dispense diary",
+        "category": "other",
+        "visit_ids": [
+          "V2"
+        ],
+        "footnote": "Dosing diary dispensed at randomization."
+      },
+      {
+        "name": "Diary review (dosing)",
+        "category": "other",
+        "visit_ids": [
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V9",
+          "V10",
+          "V11",
+          "V12",
+          "V13",
+          "V14",
+          "V15",
+          "ED",
+          "801"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Diary return",
+        "category": "other",
+        "visit_ids": [
+          "ED",
+          "801"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Lifestyle (diet and exercise goals) program instruction",
+        "category": "other",
+        "visit_ids": [
+          "V2",
+          "V3",
+          "V4",
+          "V6",
+          "V8",
+          "V11",
+          "V14",
+          "V15",
+          "ED"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Review diet and exercise goals",
+        "category": "other",
+        "visit_ids": [
+          "V3",
+          "V4",
+          "V5",
+          "V6",
+          "V7",
+          "V8",
+          "V10",
+          "V11",
+          "V12",
+          "V14",
+          "V15",
+          "ED"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Review of contraceptive measures as applicable",
+        "category": "other",
+        "visit_ids": [
+          "V2",
+          "V3",
+          "V4",
+          "V6",
+          "V8",
+          "V11",
+          "V14",
+          "V15"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "HbA1c",
+        "category": "laboratory",
+        "visit_ids": [
+          "V1",
+          "V4",
+          "V8",
+          "V11",
+          "V14",
+          "V15",
+          "ED",
+          "801"
+        ],
+        "footnote": "For Visit 1, need not be recollected if collected at final SURMOUNT-5 visit."
+      },
+      {
+        "name": "Hematology",
+        "category": "laboratory",
+        "visit_ids": [
+          "V1",
+          "V4",
+          "V6",
+          "V11",
+          "V15",
+          "ED",
+          "801"
+        ],
+        "footnote": "For Visit 1, need not be recollected if collected at final SURMOUNT-5 visit."
+      },
+      {
+        "name": "Clinical chemistry",
+        "category": "laboratory",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V6",
+          "V8",
+          "V11",
+          "V14",
+          "V15",
+          "ED",
+          "801"
+        ],
+        "footnote": "At Visit 801, hepatic thresholds trigger repeat 2 weeks later."
+      },
+      {
+        "name": "HBV screening",
+        "category": "laboratory",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": "Confirmation by HBV DNA if positive for HBcAb."
+      },
+      {
+        "name": "HCV screening",
+        "category": "laboratory",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": "Confirmation by HCV RNA if positive for HCV antibody."
+      },
+      {
+        "name": "Lipid panel",
+        "category": "laboratory",
+        "visit_ids": [
+          "V2",
+          "V4",
+          "V8",
+          "V15",
+          "ED",
+          "801"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Serum pregnancy",
+        "category": "laboratory",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": "Collect for IOCBP. Refer to Section 10.4."
+      },
+      {
+        "name": "Urine pregnancy (local)",
+        "category": "laboratory",
+        "visit_ids": [
+          "V2",
+          "V4",
+          "V8",
+          "V11",
+          "V14",
+          "V15",
+          "ED"
+        ],
+        "footnote": "Result must be available before first dose for IOCBP."
+      },
+      {
+        "name": "Follicle-stimulating hormone (FSH)",
+        "category": "laboratory",
+        "visit_ids": [
+          "V1"
+        ],
+        "footnote": "Not needed if menopausal status diagnosed."
+      },
+      {
+        "name": "Insulin",
+        "category": "laboratory",
+        "visit_ids": [
+          "V2",
+          "V4",
+          "V8",
+          "V11",
+          "V14",
+          "V15",
+          "ED"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "C-peptide",
+        "category": "laboratory",
+        "visit_ids": [
+          "V2",
+          "V4",
+          "V8",
+          "V11",
+          "V14",
+          "V15",
+          "ED"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "Cystatin C",
+        "category": "laboratory",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V4",
+          "V8",
+          "V11",
+          "V14",
+          "V15",
+          "ED",
+          "801"
+        ],
+        "footnote": "For Visit 1, need not be recollected if collected at final SURMOUNT-5 visit."
+      },
+      {
+        "name": "Calcitonin",
+        "category": "laboratory",
+        "visit_ids": [
+          "V1",
+          "V8",
+          "V15",
+          "ED",
+          "801"
+        ],
+        "footnote": "For Visit 1, need not be recollected if collected at final SURMOUNT-5 visit."
+      },
+      {
+        "name": "Pancreatic amylase",
+        "category": "laboratory",
+        "visit_ids": [
+          "V1",
+          "V8",
+          "V15",
+          "ED",
+          "801"
+        ],
+        "footnote": "For Visit 1, need not be recollected if collected at final SURMOUNT-5 visit."
+      },
+      {
+        "name": "Lipase",
+        "category": "laboratory",
+        "visit_ids": [
+          "V1",
+          "V8",
+          "V15",
+          "ED",
+          "801"
+        ],
+        "footnote": "For Visit 1, need not be recollected if collected at final SURMOUNT-5 visit."
+      },
+      {
+        "name": "eGFR",
+        "category": "laboratory",
+        "visit_ids": [
+          "V1",
+          "V2",
+          "V4",
+          "V8",
+          "V11",
+          "V14",
+          "V15",
+          "ED",
+          "801"
+        ],
+        "footnote": "For Visit 1, calculated from final SURMOUNT-5 visit labs (CKD-EPI cystatin C)."
+      },
+      {
+        "name": "Urine albumin/creatinine ratio",
+        "category": "laboratory",
+        "visit_ids": [
+          "V2",
+          "V4",
+          "V8",
+          "V11",
+          "V15",
+          "ED",
+          "801"
+        ],
+        "footnote": null
+      },
+      {
+        "name": "hsCRP",
+        "category": "laboratory",
+        "visit_ids": [
+          "V2",
+          "V8",
+          "V15",
+          "ED",
+          "801"
+        ],
+        "footnote": null
+      }
+    ],
+    "notes": [
+      "Day numbering relative to first dose is not printed; day fields left null and week values used instead.",
+      "Visit 1 window is printed as -14 to -7 days relative to first dose, which is not a symmetric window; window fields left null.",
+      "Visit 2 has no printed tolerance; treated as no window.",
+      "Visit interval tolerance row: the window for week 52 (visit 15) and visit 801 is read as \u00b17; ED has no tolerance printed.",
+      "Hematology marks in the last three columns were read as visits 15, ED and 801; position is slightly unclear in the image.",
+      "Visit 801 is labelled Period III Safety Follow-up; ED period assigned as Treatment, which was not explicitly printed.",
+      "Page 22 'Telehealth visit' and fasting rows are repeated on every page and were taken from the first page; no conflicts were found."
+    ],
+    "pages": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ]
+  },
+  "issues": [
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Day numbering relative to first dose is not printed; day fields left null and week values used instead."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Visit 1 window is printed as -14 to -7 days relative to first dose, which is not a symmetric window; window fields left null."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Visit 2 has no printed tolerance; treated as no window."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Visit interval tolerance row: the window for week 52 (visit 15) and visit 801 is read as \u00b17; ED has no tolerance printed."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Hematology marks in the last three columns were read as visits 15, ED and 801; position is slightly unclear in the image."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Visit 801 is labelled Period III Safety Follow-up; ED period assigned as Treatment, which was not explicitly printed."
+    },
+    {
+      "level": "info",
+      "area": "soa",
+      "message": "Page 22 'Telehealth visit' and fasting rows are repeated on every page and were taken from the first page; no conflicts were found."
+    }
+  ],
+  "meta": {
+    "seconds": 36.6,
+    "cost_usd": 0.0118,
+    "model": "claude-haiku-5-5",
+    "trace_id": "2a42b2c533f94e42887671a423826eb3"
+  },
+  "registry_url": "https://clinicaltrials.gov/study/NCT06584916"
+}
