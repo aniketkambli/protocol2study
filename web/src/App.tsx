@@ -9,16 +9,16 @@ export default function App() {
   return (
     <div className="min-h-full">
       <header className="border-b border-grid bg-card">
-        <div className="mx-auto flex max-w-[1400px] items-center gap-6 px-5 py-3">
-          <Link to="/" className="flex items-center gap-2">
+        <div className="mx-auto flex max-w-[1400px] items-center gap-4 px-4 py-3 sm:gap-6 sm:px-5">
+          <Link to="/" className="flex shrink-0 items-center gap-2">
             <img src="/favicon.svg" alt="" className="size-7" />
             <span className="text-[17px] font-bold tracking-tight">Protocol2Study</span>
           </Link>
-          <nav className="flex gap-5">
+          <nav className="flex gap-4 sm:gap-5">
             <NavLink end to="/" className={nav}>Protocols</NavLink>
             <NavLink to="/accuracy" className={nav}>Accuracy</NavLink>
           </nav>
-          <a href="https://github.com/aniketkambli/protocol2study" className="ml-auto text-[14px] text-dim hover:text-ink">Source code</a>
+          <a href="https://github.com/aniketkambli/protocol2study" className="ml-auto hidden text-[14px] text-dim hover:text-ink sm:block">Source code</a>
         </div>
       </header>
       <Routes>

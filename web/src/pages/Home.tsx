@@ -93,6 +93,12 @@ export default function Home() {
               {!studies && !error && (
                 <tr><td colSpan={7} className="px-4 py-8 text-center text-dim">Loading…</td></tr>
               )}
+              {studies?.length === 0 && (
+                <tr><td colSpan={7} className="px-4 py-8 text-center text-dim">No sample protocols have been extracted yet. Run <code>uv run python -m p2s.cli</code> to process the PDFs in data/protocols.</td></tr>
+              )}
+              {error && (
+                <tr><td colSpan={7} className="px-4 py-8 text-center text-err">Couldn't load the sample studies: {String(error)}</td></tr>
+              )}
               {studies?.map((s) => (
                 <tr key={s.id} className="border-b border-grid/70 last:border-0 hover:bg-teal-soft/40">
                   <td className="max-w-[560px] px-4 py-3">

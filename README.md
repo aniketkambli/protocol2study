@@ -1,0 +1,78 @@
+# Protocol2Study
+
+Turns a clinical trial protocol PDF into a CTMS study setup that a person reviews before it is used:
+the visit schedule, the procedures at each visit, the eligibility criteria and the study overview, each
+item linked to the page it came from.
+
+Setting up a study in a CTMS means retyping a 100–200 page protocol by hand. The Schedule of Activities
+is the hardest part: a grid of visits and procedures that runs across several landscape pages, with
+footnotes, windows and merged cells. Protocol2Study reads that grid from the page images, not just the
+text layer, and puts everything it extracts in front of a reviewer with the evidence next to it.
+
+## What it does
+
+1. **Finds the sections.** Heuristics over the PDF text locate the synopsis, the eligibility section
+   and the Schedule of Activities pages (headings, X-mark density, the exclusion list that follows the
+   inclusion list), so only about 15 of 150 pages go to the model.
+2. **Extracts three things in parallel**, each against a strict JSON schema:
+   - the overview (title, sponsor, phase, arms, population, endpoints),
+   - eligibility criteria as numbered rules with a category,
+   - the Schedule of Activities from page images and text: visits with day and window, procedures, and
+     the visit × procedure matrix with footnotes.
+   Every item carries the page numbers and a short quote from the source.
+3. **Checks the result with rules**: visit ids that are unknown or repeated, days out of order,
+   overlapping windows, procedures with no visit, missing endpoints. Problems show up as items to check.
+4. **Review UI**: accept, edit or flag each item, see the source page with the quote highlighted,
+   save the review, export JSON or the schedule as CSV.
+5. **Accuracy check** against ClinicalTrials.gov: for the sample studies, the registry record is the
+   reference for phase, arms, age limits, sex and the eligibility lists.
+
+The model is a setting (`P2S_MODEL`, default `claude-opus-5-5`). Calls go through
+[llm-lens](https://github.com/aniketkambli/llm-lens), so each extraction is a trace with its cost
+and latency.
+
+## Sample data
+
+Six public protocols posted on ClinicalTrials.gov, from phase 2 to phase 3, across obesity,
+dermatology, COPD, ophthalmology and paediatric migraine (`data/samples.csv`). `./fetch_data.sh`
+downloads the PDFs and the registry records.
+
+## Run it
+
+Needs [uv](https://docs.astral.sh/uv/), Node 20+ and Claude API access
+(`ant auth login`, or `ANTHROPIC_API_KEY` on a server).
+
+```bash
+./fetch_data.sh                         # sample protocols + registry records
+uv sync
+cd web && npm ci && npm run build && cd ..
+uv run python -m p2s.cli                # extract every sample protocol (-f to redo one: p2s.cli NCT04464707 -f)
+uv run python -m p2s.evaluate           # score the samples against the registry
+uv run uvicorn p2s.api:app --port 8300  # open http://localhost:8300
+uv run pytest
+```
+
+Settings are environment variables with the `P2S_` prefix; see `.env.example`. Uploads on a public
+deployment are limited by size, page count, uploads per visitor per day and a daily spend cap.
+
+`docker build -f protocol2study/Dockerfile .` from the parent folder builds one image with the web app
+(the build needs the llm-lens SDK next to this repo).
+
+## Layout
+
+| Path | What it is |
+|---|---|
+| `p2s/pdf.py` | Page detection, text with page markers, page rendering with highlights |
+| `p2s/schemas.py` | JSON schemas for the three extractions |
+| `p2s/extract.py` | Claude calls (streamed, structured output, page images for the schedule) |
+| `p2s/validate.py` | Rule checks on the extraction |
+| `p2s/api.py` | FastAPI: studies, review, exports, uploads, accuracy |
+| `p2s/evaluate.py` | Registry comparison |
+| `web/` | React review UI |
+
+## Limits
+
+- Only text-based PDFs; scanned protocols would need OCR first.
+- The registry is an imperfect reference: it summarises criteria, so recall on criteria is measured by
+  word overlap and reads low when the registry paraphrases.
+- The output is a draft for a person to review, not a validated system of record.

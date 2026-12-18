@@ -233,7 +233,7 @@ function EligibilityTab(p: TabProps) {
 }
 
 function ScheduleTab(p: TabProps) {
-  const { visits, procedures, pages } = p.study.soa
+  const { visits, procedures, pages = [] } = p.study.soa
   const [hover, setHover] = useState<string | null>(null)
   if (!visits.length) return <p className="rounded-lg border border-grid bg-card p-6 text-dim">No Schedule of Activities was found in this protocol.</p>
   const periods = visits.reduce<{ name: string; span: number }[]>((acc, v) => {
