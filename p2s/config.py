@@ -12,6 +12,8 @@ class Settings(BaseSettings):
     data_dir: Path = ROOT / "data"
     web_dir: Path = ROOT / "web" / "dist"
     model: str = "claude-opus-5-5"
+    # one effort level for every call (low/medium/high); unset keeps each call's own level
+    effort: str | None = None
 
     # uploads on the public demo
     uploads_enabled: bool = True

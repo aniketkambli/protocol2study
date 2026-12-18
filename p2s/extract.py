@@ -27,6 +27,19 @@ from .validate import validate
 FALLBACK_BETA = "server-side-fallback-2026-07-01"
 
 
+# Server-side refusal fallbacks exist only for these models; Haiku and older models reject the option.
+_FALLBACK_MODELS = ("claude-fable-5-2", "claude-fable-5-1", "claude-opus-5-5", "claude-opus-5", "claude-sonnet-5-5")
+
+
+def _model_kwargs(effort: str) -> tuple[dict[str, Any], str]:
+    """Model, effort (P2S_EFFORT overrides every call when set) and fallbacks where supported."""
+    s = settings()
+    kw: dict[str, Any] = {"model": s.model}
+    if s.model in _FALLBACK_MODELS:
+        kw.update(betas=[FALLBACK_BETA], fallbacks="default")
+    return kw, (s.effort or effort)
+
+
 @lru_cache
 def client():
     s = settings()
@@ -35,11 +48,10 @@ def client():
 
 
 def _structured(system: str, content: list[dict[str, Any]], schema: dict[str, Any], effort: str, max_tokens: int = 32000) -> dict[str, Any]:
+    kw, effort = _model_kwargs(effort)
     with client().beta.messages.stream(
-        model=settings().model,
+        **kw,
         max_tokens=max_tokens,
-        betas=[FALLBACK_BETA],
-        fallbacks="default",
         system=system,
         output_config={"effort": effort, "format": {"type": "json_schema", "schema": schema}},
         messages=[{"role": "user", "content": content}],
