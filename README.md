@@ -1,5 +1,7 @@
 # Protocol2Study
 
+[![CI](https://github.com/aniketkambli/protocol2study/actions/workflows/ci.yml/badge.svg)](https://github.com/aniketkambli/protocol2study/actions/workflows/ci.yml)
+
 **Live demo:** https://protocol2study.aniketkambli.site (a read-only snapshot; run it locally for the full app)
 
 Turns a clinical trial protocol PDF into a CTMS study setup that a person reviews before it is used:
@@ -83,6 +85,18 @@ arm counts differ where the registry lists dose groups separately. Others are re
 such as one protocol where only 20% of the registry's exclusion criteria were found. The per-study
 table is on the site's Accuracy page. A larger model is a one-line setting.
 
+## Use it from Claude (MCP)
+
+`p2s/mcp_server.py` is an MCP server over the extracted studies, so Claude Desktop, Claude Code or any MCP
+client can ask about them: `list_studies`, `get_study`, `get_eligibility` (with pages and structured
+rules), `get_schedule` (visits, days, windows, procedures), `search_criteria` across all studies (for
+example "pregnant" or "hepatitis B"), `check_against_registry` and `export_usdm`. It reads the saved JSON
+only: no database, no model calls, no cost.
+
+```bash
+claude mcp add protocol2study -- uv run --directory /path/to/protocol2study python -m p2s.mcp_server
+```
+
 ## Run it
 
 Needs [uv](https://docs.astral.sh/uv/), Node 20+ and Claude API access
@@ -116,6 +130,8 @@ deployment are limited by size, page count, uploads per visitor per day and a da
 | `p2s/usdm.py` | CDISC USDM v3.0 export |
 | `p2s/api.py` | FastAPI: studies, review, exports, uploads, accuracy |
 | `p2s/evaluate.py` | Registry comparison |
+| `p2s/mcp_server.py` | MCP server: studies, criteria, schedule, registry check and USDM as tools |
+| `.github/workflows/ci.yml` | Tests (including USDM integrity on every saved extraction) and the web build |
 | `web/` | React review UI |
 
 ## Limits

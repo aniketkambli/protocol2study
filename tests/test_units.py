@@ -103,3 +103,25 @@ def test_registry_check_flags_arm_count_and_matches_criteria():
     assert status == {"phase": "match", "arms": "differs", "age": "match", "sex": "match", "planned_enrollment": "info", "primary_endpoints": "match"}
     assert c["criteria"]["inclusion.1"]["matched"]
     assert [m["text"] for m in c["missed"]] == ["Stable weight for 3 months", "Type 1 diabetes diagnosis"]
+
+
+def test_mcp_tools_read_saved_extractions():
+    import anyio
+    from mcp.client import Client
+
+    from p2s.mcp_server import server
+
+    async def go():
+        async with Client(server) as c:
+            names = {t.name for t in (await c.list_tools()).tools}
+            assert {"list_studies", "get_eligibility", "get_schedule", "search_criteria", "check_against_registry", "export_usdm"} <= names
+            studies = (await c.call_tool("list_studies", {})).structured_content["result"]
+            assert len(studies) >= 6 and all(s["id"].startswith("NCT") for s in studies)
+            el = (await c.call_tool("get_eligibility", {"study_id": "NCT04133909", "kind": "inclusion"})).structured_content
+            assert el["inclusion"] and all("page" in c_ for c_ in el["inclusion"])
+            hits = (await c.call_tool("search_criteria", {"query": "pregnant"})).structured_content["result"]
+            assert hits and all("pregnan" in h["text"].lower() for h in hits)
+            bad = await c.call_tool("get_study", {"study_id": "../secrets"})
+            assert bad.is_error
+
+    anyio.run(go)
