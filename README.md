@@ -13,9 +13,35 @@ is the hardest part: a grid of visits and procedures that runs across several la
 footnotes, windows and merged cells. Protocol2Study reads that grid from the page images, not just the
 text layer, and puts everything it extracts in front of a reviewer with the evidence next to it.
 
-![The Schedule of Activities review grid next to the source PDF](docs/schedule.jpg)
+![Tour: the schedule read from the protocol's table, criteria with their page and registry match, the visit calendar, accuracy](docs/demo.gif)
+
+**In numbers** (details under [Accuracy](#accuracy)):
+
+- 6 real Phase 3 and Phase 2/3 protocols (92 to 165 pages) from ClinicalTrials.gov, about $0.01 and 31 seconds each with Claude
+  Haiku 5.5.
+- Against the sponsor's own registry record: phase, sex and maximum age 100%, minimum age 83%,
+  exclusion criteria found 81%.
+- 273 quotes, each checked against the PDF text: 18 pointed at the wrong page and were moved; every
+  quote now highlights on its page.
+- Exports JSON, a schedule CSV, CDISC USDM v3.0 and an `.ics` visit calendar.
+
+```mermaid
+flowchart LR
+    pdf["Protocol PDF<br/>about 100-200 pages"] --> find["Find synopsis, eligibility<br/>and schedule pages"]
+    find --> text["Claude on text<br/>overview + criteria"]
+    find --> img["Claude on page images<br/>Schedule of Activities grid"]
+    text --> check["Rule checks<br/>+ quote page check"]
+    img --> check
+    check --> review["Reviewer UI<br/>value next to highlighted page"]
+    reg[("ClinicalTrials.gov<br/>record")] --> cmp["Registry comparison"]
+    check --> cmp
+    review --> out["JSON, CSV, USDM v3.0,<br/>visit calendar"]
+    text -. "every call traced" .-> lens["llm-lens"]
+```
 
 ## What it does
+
+![The Schedule of Activities review grid next to the source PDF](docs/schedule.jpg)
 
 1. **Finds the sections.** Heuristics over the PDF text locate the synopsis, the eligibility section
    and the Schedule of Activities pages (headings, X-mark density, the exclusion list that follows the
@@ -133,6 +159,16 @@ deployment are limited by size, page count, uploads per visitor per day and a da
 | `p2s/mcp_server.py` | MCP server: studies, criteria, schedule, registry check and USDM as tools |
 | `.github/workflows/ci.yml` | Tests (including USDM integrity on every saved extraction) and the web build |
 | `web/` | React review UI |
+
+## What I'd do next
+
+- **Accuracy at scale.** Run the same extraction over ~150 registry protocols (about $1.50 with Haiku)
+  so the accuracy table has real confidence intervals, and split errors by cause.
+- **Learn from reviewers.** Every accept, edit and flag in the review UI is a labelled example; saving
+  them as an eval set would measure the model against what coordinators actually fix.
+- **CDISC conformance.** Validate the USDM export against the CDISC rules and extract objective text so
+  the export is complete.
+- **Push to a CTMS.** Post the reviewed setup to a CTMS API instead of a file download.
 
 ## Limits
 

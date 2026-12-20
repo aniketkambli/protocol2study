@@ -150,7 +150,7 @@ function ReviewControls({ k, review, setItem, value }: { k: string; review: Revi
 
 function PageLink({ page, onClick }: { page: number; onClick: () => void }) {
   return (
-    <button onClick={onClick} className="tabular rounded bg-evidence/60 px-1.5 py-0.5 text-[12px] font-medium hover:bg-evidence">
+    <button onClick={onClick} className="tabular shrink-0 whitespace-nowrap rounded bg-evidence/60 px-1.5 py-0.5 text-[12px] font-medium hover:bg-evidence">
       p. {page}
     </button>
   )
