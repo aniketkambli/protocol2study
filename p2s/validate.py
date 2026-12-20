@@ -44,6 +44,14 @@ def validate(r: dict[str, Any]) -> list[dict[str, str]]:
             if rule and rule.get("operator") == "between" and rule.get("value_max") is None:
                 add("warning", "eligibility", f"Criterion {c['number']}: 'between' rule has no upper bound.")
 
+    # quotes checked against the PDF (locate.py)
+    check = r.get("meta", {}).get("page_check")
+    if check:
+        if check["moved"]:
+            add("info", "pages", f"{check['moved']} of {check['checked']} quotes were cited on a neighbouring page; moved to the page they are on.")
+        if check["not_found"]:
+            add("warning", "pages", f"{check['not_found']} of {check['checked']} quotes weren't found near their cited page; check those references.")
+
     # schedule of activities
     visits, procs = soa.get("visits", []), soa.get("procedures", [])
     if not visits:

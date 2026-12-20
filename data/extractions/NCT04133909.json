@@ -1202,7 +1202,12 @@
     "seconds": 29.0,
     "cost_usd": 0.0105,
     "model": "claude-haiku-5-5",
-    "trace_id": "1789dd385aa748e7a473ef9e768c0f40"
+    "trace_id": "1789dd385aa748e7a473ef9e768c0f40",
+    "page_check": {
+      "checked": 45,
+      "moved": 0,
+      "not_found": 0
+    }
   },
   "registry_url": "https://clinicaltrials.gov/study/NCT04133909"
 }

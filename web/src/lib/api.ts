@@ -100,8 +100,11 @@ export const api = {
     localStorage.setItem(reviewKey(id), JSON.stringify(review))
     return { saved: true }
   },
-  exportUrl: (id: string, kind: 'json' | 'csv') =>
-    STATIC ? `/data/studies/${id}/${kind === 'json' ? 'export.json' : 'soa.csv'}` : `/api/studies/${id}/${kind === 'json' ? 'export.json' : 'soa.csv'}`,  upload: (file: File) => {
+  exportUrl: (id: string, kind: 'json' | 'csv' | 'usdm') => {
+    const file = { json: 'export.json', csv: 'soa.csv', usdm: 'usdm.json' }[kind]
+    return STATIC ? `/data/studies/${id}/${file}` : `/api/studies/${id}/${file}`
+  },
+  upload: (file: File) => {
     const fd = new FormData()
     fd.append('file', file)
     return req<{ id: string }>('/upload', { method: 'POST', body: fd })

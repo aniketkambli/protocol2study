@@ -26,9 +26,24 @@ text layer, and puts everything it extracts in front of a reviewer with the evid
    Every item carries the page numbers and a short quote from the source.
 3. **Checks the result with rules**: visit ids that are unknown or repeated, days out of order,
    overlapping windows, procedures with no visit, missing endpoints. Problems show up as items to check.
-4. **Review UI**: accept, edit or flag each item, see the source page with the quote highlighted,
-   save the review, export JSON or the schedule as CSV.
-5. **Accuracy check** against ClinicalTrials.gov: for the sample studies, the registry record is the
+4. **Checks every quote against the PDF** (`p2s/locate.py`, no model calls). The model sometimes cites
+   the page before the one a quote is on, usually when a criteria list runs onto the next page. Each
+   quote is matched word by word on its cited page and the two pages either side, and moved to the page
+   holding the longest run of its words. On the 6 sample protocols, 18 of 273 quotes were on a
+   neighbouring page; all 273 now open on the right page with the passage highlighted. Amendment
+   markers such as "[Revision 01]" are ignored when matching.
+5. **Review UI**: accept, edit or flag each item, see the source page with the quote highlighted,
+   save the review, and export:
+   - **CDISC USDM JSON** (`p2s/usdm.py`): the study design in the Unified Study Definitions Model v3.0
+     structure, with arms, epochs, encounters, activities, a schedule timeline timed from Day 1 with
+     visit windows, the population, eligibility criteria, and endpoints. Coded values use CDISC
+     controlled terminology (phase, arm type, blinding, criterion category, endpoint level, timing type)
+     where the C-code was checked against the NCI EVS terminology files; elsewhere the label is kept and
+     the code left empty.
+   - the full extraction as JSON, or the schedule as CSV.
+6. **Visit calendar**: pick a participant's Day 1 and get the date of every visit, its allowed window,
+   the procedures due, a warning for visits on a weekend, and an `.ics` file for any calendar app.
+7. **Accuracy check** against ClinicalTrials.gov: for the sample studies, the registry record is the
    reference for phase, arms, age limits, sex and the eligibility lists.
 
 The model is a setting (`P2S_MODEL`, default `claude-opus-5-5`). Calls go through
@@ -92,6 +107,8 @@ deployment are limited by size, page count, uploads per visitor per day and a da
 | `p2s/schemas.py` | JSON schemas for the three extractions |
 | `p2s/extract.py` | Claude calls (streamed, structured output, page images for the schedule) |
 | `p2s/validate.py` | Rule checks on the extraction |
+| `p2s/locate.py` | Checks each quote against the PDF text and fixes its page |
+| `p2s/usdm.py` | CDISC USDM v3.0 export |
 | `p2s/api.py` | FastAPI: studies, review, exports, uploads, accuracy |
 | `p2s/evaluate.py` | Registry comparison |
 | `web/` | React review UI |
@@ -102,3 +119,5 @@ deployment are limited by size, page count, uploads per visitor per day and a da
 - The registry is an imperfect reference: it summarises criteria, so recall on criteria is measured by
   word overlap and reads low when the registry paraphrases.
 - The output is a draft for a person to review, not a validated system of record.
+- The USDM export follows the v3.0 structure but hasn't been run through the CDISC USDM conformance
+  rules, and objectives hold only their endpoints because objective wording isn't extracted.

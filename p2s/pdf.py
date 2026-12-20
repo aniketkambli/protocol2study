@@ -123,9 +123,14 @@ def render_png(path: Path, page: int, zoom: float = 1.5, quote: str | None = Non
         return p.get_pixmap(matrix=fitz.Matrix(zoom, zoom), annots=True).tobytes("png")
 
 
+# Amendment markers printed in front of changed text, e.g. "[Revision 01]" or "[Amendment 2]".
+# The extracted text keeps them, but the PDF often draws them apart from the sentence.
+MARKER = re.compile(r"\[\s*(revision|amendment|rev\.?|amd\.?)[^\]]{0,20}\]\s*", re.I)
+
+
 def _fragments(quote: str) -> list[str]:
     """Search terms for a quote: PDF line breaks rarely match, so search in overlapping pieces."""
-    words = quote.split()
+    words = MARKER.sub(" ", quote).split()
     if len(words) <= 8:
         return [quote]
     return [" ".join(words[i : i + 6]) for i in range(0, len(words) - 2, 6)]

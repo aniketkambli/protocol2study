@@ -22,6 +22,7 @@ import llmlens
 
 from . import pdf, schemas
 from .config import settings
+from .locate import fix_pages
 from .validate import validate
 
 FALLBACK_BETA = "server-side-fallback-2026-07-01"
@@ -137,6 +138,7 @@ def run(path: Path, study_id: str, progress: Callable[[str], None] = lambda s: N
             "issues": [],
             "meta": {"seconds": round(time.perf_counter() - t0, 1), "cost_usd": round(cost, 4), "model": settings().model, "trace_id": root.trace_id},
         }
+        result["meta"]["page_check"] = fix_pages(result, path)
         result["issues"] = validate(result)
         root.set_output({"issues": len(result["issues"]), "visits": len(result["soa"]["visits"]), "criteria": len(result["eligibility"]["inclusion"]) + len(result["eligibility"]["exclusion"])})
     llmlens.flush()

@@ -111,6 +111,15 @@ def export_json(study_id: str) -> Response:
     return Response(json.dumps(out, indent=2), media_type="application/json", headers={"Content-Disposition": f'attachment; filename="{study_id}-study-setup.json"'})
 
 
+@app.get("/api/studies/{study_id}/usdm.json")
+def export_usdm(study_id: str) -> Response:
+    """The study setup as CDISC USDM v3.0 JSON (see usdm.py for what is and isn't covered)."""
+    from .usdm import to_usdm
+
+    body = json.dumps(to_usdm(_load(study_id)), indent=2)
+    return Response(body, media_type="application/json", headers={"Content-Disposition": f'attachment; filename="{study_id}-usdm.json"'})
+
+
 @app.get("/api/studies/{study_id}/soa.csv")
 def export_soa(study_id: str) -> Response:
     soa = _load(study_id)["soa"]

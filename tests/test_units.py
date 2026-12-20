@@ -34,3 +34,49 @@ def test_registry_helpers():
     assert len(inc) == 2 and len(exc) == 1
     rate, missed = match_rate(inc, ["Participant must be 18 years of age or older at the time of screening"])
     assert rate == 0.5 and missed == ["BMI of 30 or more"]
+
+
+def test_find_page_moves_quote_to_following_page():
+    from p2s.locate import clean, find_page
+
+    pages = ["Inclusion criteria\n1. Adults aged 18 or older", "2. Willing and able to comply with the\nstudy protocol and procedures."]
+    assert find_page(pages, 2, "Willing and able to comply with the study protocol") == 2
+    assert find_page(pages, 1, "Willing and able to comply with the study protocol") == 2
+    assert find_page(pages, 1, "Not in this document at all") is None
+    assert clean("[Revision 01]The participant has migraine") == "The participant has migraine"
+    assert find_page(["[Revision 01]\nThe participant has a history of migraine"], 1, "[Revision 01]The participant has a history of migraine") == 1
+
+
+def test_usdm_export_links_schedule_and_criteria():
+    import json
+    from pathlib import Path
+
+    from p2s.usdm import to_usdm
+
+    for f in sorted(Path("data/extractions").glob("*.json")):
+        r = json.loads(f.read_text())
+        u = to_usdm(r)
+        v = u["study"]["versions"][0]
+        d = v["studyDesigns"][0]
+        ids = [o["id"] for o in _walk(u) if isinstance(o, dict) and "id" in o]
+        assert len(ids) == len(set(ids)), f"{f.stem}: duplicate ids"
+        known = set(ids)
+        tl = d["scheduleTimelines"][0]
+        assert len(d["encounters"]) == len(r["soa"]["visits"]) and len(d["activities"]) == len(r["soa"]["procedures"])
+        for inst in tl["instances"]:
+            assert inst["encounterId"] in known and inst["epochId"] in known and set(inst["activityIds"]) <= known
+        for t in tl["timings"]:
+            assert t["relativeFromScheduledInstanceId"] in known and t["value"].startswith("P")
+        assert len(v["eligibilityCriteria"]) == len(r["eligibility"]["inclusion"]) + len(r["eligibility"]["exclusion"])
+        assert set(d["population"]["criterionIds"]) <= known
+        json.dumps(u)
+
+
+def _walk(o):
+    yield o
+    if isinstance(o, dict):
+        for x in o.values():
+            yield from _walk(x)
+    elif isinstance(o, list):
+        for x in o:
+            yield from _walk(x)

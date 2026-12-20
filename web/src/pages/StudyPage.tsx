@@ -2,8 +2,9 @@ import { useEffect, useState, type ReactNode } from 'react'
 import { useParams } from 'react-router'
 import { api, STATIC, type Criterion, type Review, type ReviewState, type Study } from '../lib/api'
 import { useFetch } from '../lib/useFetch'
+import { VisitCalendar } from './VisitCalendar'
 
-type Tab = 'overview' | 'eligibility' | 'schedule' | 'checks'
+type Tab = 'overview' | 'eligibility' | 'schedule' | 'calendar' | 'checks'
 interface Target { page: number; quote?: string; label: string }
 
 export default function StudyPage() {
@@ -63,6 +64,7 @@ export default function StudyPage() {
           <span className="ml-auto flex gap-2">
             <a href={api.exportUrl(study.id, 'json')} className="rounded-md border border-grid bg-card px-3 py-1.5 text-[13.5px] hover:border-teal">Export JSON</a>
             <a href={api.exportUrl(study.id, 'csv')} className="rounded-md border border-grid bg-card px-3 py-1.5 text-[13.5px] hover:border-teal">Schedule CSV</a>
+            <a href={api.exportUrl(study.id, 'usdm')} download className="rounded-md border border-grid bg-card px-3 py-1.5 text-[13.5px] hover:border-teal" title="CDISC Unified Study Definitions Model (v3.0 structure)">Export USDM</a>
           </span>
         </div>
       </section>
@@ -73,6 +75,7 @@ export default function StudyPage() {
             {(
               [
                 ['schedule', `Schedule (${study.soa.visits.length} visits)`],
+                ['calendar', 'Visit calendar'],
                 ['eligibility', `Eligibility (${study.eligibility.inclusion.length + study.eligibility.exclusion.length})`],
                 ['overview', 'Overview'],
                 ['checks', `Checks (${problems})`],
@@ -86,6 +89,7 @@ export default function StudyPage() {
           {tab === 'overview' && <OverviewTab {...props} />}
           {tab === 'eligibility' && <EligibilityTab {...props} />}
           {tab === 'schedule' && <ScheduleTab {...props} />}
+          {tab === 'calendar' && <VisitCalendar study={study} />}
           {tab === 'checks' && <ChecksTab study={study} />}
         </div>
         <aside className="xl:sticky xl:top-4 xl:h-[calc(100vh-2rem)]">

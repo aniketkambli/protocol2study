@@ -72,6 +72,7 @@ def main() -> None:
         study.pop("review", None)
         write(f"studies/{sid}.json", json.dumps(study).encode())
         write(f"studies/{sid}/export.json", fetch(args.base, f"/api/studies/{sid}/export.json"))
+        write(f"studies/{sid}/usdm.json", fetch(args.base, f"/api/studies/{sid}/usdm.json"))
         write(f"studies/{sid}/soa.csv", fetch(args.base, f"/api/studies/{sid}/soa.csv"))
         path = ROOT / "data" / "protocols" / f"{sid}.pdf"
         jobs += [(path, p, None, f"pages/{sid}/{p}.jpg") for p in range(1, study["pages"] + 1)]

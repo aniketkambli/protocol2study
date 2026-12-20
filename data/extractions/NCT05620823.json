@@ -163,7 +163,8 @@
         "text": "Willing and able to comply with the study protocol and procedures.",
         "category": "consent",
         "rule": null,
-        "page": 41
+        "page": 42,
+        "page_cited": 41
       }
     ],
     "exclusion": [
@@ -178,77 +179,88 @@
           "value_max": null,
           "unit": "count"
         },
-        "page": 41
+        "page": 42,
+        "page_cited": 41
       },
       {
         "number": "4",
         "text": "A screening 12-lead ECG that demonstrates clinically significant abnormalities requiring treatment (eg, acute myocardial infarction, serious tachyarrhythmias or bradyarrhythmias) or that is indicative of serious underlying heart disease (eg, cardiomyopathy, major congenital heart disease, low voltage in all leads, Wolff-Parkinson-White syndrome) or criteria associated with Q wave interval (QT)/Fridericia-corrected Q wave interval (QTcF) abnormalities.",
         "category": "laboratory",
         "rule": null,
-        "page": 42
+        "page": 43,
+        "page_cited": 42
       },
       {
         "number": "5",
         "text": "Have undergone significant trauma or major surgery (per investigator's assessment) within 30 days preceding the screening visit.",
         "category": "medical history",
         "rule": null,
-        "page": 42
+        "page": 43,
+        "page_cited": 42
       },
       {
         "number": "6",
         "text": "History of clinically significant (per investigator's judgment) drug or alcohol abuse within 6 months preceding the screening visit.",
         "category": "medical history",
         "rule": null,
-        "page": 42
+        "page": 43,
+        "page_cited": 42
       },
       {
         "number": "9",
         "text": "At the screening visit, any of the laboratory abnormalities defined in Table 9.",
         "category": "laboratory",
         "rule": null,
-        "page": 43
+        "page": 44,
+        "page_cited": 43
       },
       {
         "number": "10",
         "text": "Evidence of infection with Mycobacterium tuberculosis (ie, TB) as defined in Section 8.3.5.2.",
         "category": "diagnosis",
         "rule": null,
-        "page": 44
+        "page": 45,
+        "page_cited": 44
       },
       {
         "number": "11",
         "text": "Active HIV or acquired immunodeficiency syndrome. Active HIV is defined as confirmed positive anti-HIV antibody test (see Section 8.3.5.3).",
         "category": "diagnosis",
         "rule": null,
-        "page": 44
+        "page": 45,
+        "page_cited": 44
       },
       {
         "number": "12",
         "text": "Evidence of HBV or HCV infection or risk of reactivation (see Section 8.3.5.4).",
         "category": "diagnosis",
         "rule": null,
-        "page": 44
+        "page": 45,
+        "page_cited": 44
       },
       {
         "number": "13",
         "text": "Known hypersensitivity or severe reaction to povorcitinib or excipients of povorcitinib (refer to the IB) and/or other products in the same class.",
         "category": "medication",
         "rule": null,
-        "page": 44
+        "page": 45,
+        "page_cited": 44
       },
       {
         "number": "14",
         "text": "Any condition, laboratory result, or result of screening assessments that would, in the investigator's and sponsor's (or designee's) judgment, interfere with full participation in the study, including administration of study drug and attending required study visits, pose a significant risk to the participant, or interfere with interpretation of study data.",
         "category": "other",
         "rule": null,
-        "page": 44
+        "page": 45,
+        "page_cited": 44
       },
       {
         "number": "15",
         "text": "The following participants are excluded in France: vulnerable populations according to article L.1121-6 of the French Public Health Code and adults under legal protection or who are unable to express their consent per article L.1121-8 of the French Public Health Code.",
         "category": "consent",
         "rule": null,
-        "page": 44
+        "page": 45,
+        "page_cited": 44
       }
     ],
     "min_age_years": 18,
@@ -1001,6 +1013,11 @@
   },
   "issues": [
     {
+      "level": "info",
+      "area": "pages",
+      "message": "12 of 30 quotes were cited on a neighbouring page; moved to the page they are on."
+    },
+    {
       "level": "warning",
       "area": "soa",
       "message": "'Study drug administration diary' has no visits marked."
@@ -1075,7 +1092,12 @@
     "seconds": 34.6,
     "cost_usd": 0.0092,
     "model": "claude-haiku-5-5",
-    "trace_id": "6df96d152b2e41748d14a9ba9467d967"
+    "trace_id": "6df96d152b2e41748d14a9ba9467d967",
+    "page_check": {
+      "checked": 30,
+      "moved": 12,
+      "not_found": 0
+    }
   },
   "registry_url": "https://clinicaltrials.gov/study/NCT05620823"
 }

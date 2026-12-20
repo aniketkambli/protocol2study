@@ -73,13 +73,15 @@
       },
       {
         "field": "arms",
-        "page": 26,
-        "quote": "Participants will be randomly assigned in a 1:1 ratio between test IMP and placebo IMP treatment groups."
+        "page": 27,
+        "quote": "Participants will be randomly assigned in a 1:1 ratio between test IMP and placebo IMP treatment groups.",
+        "page_cited": 26
       },
       {
         "field": "planned_enrollment",
-        "page": 26,
-        "quote": "A planned total of approximately 278 CM participants will be randomized."
+        "page": 27,
+        "quote": "A planned total of approximately 278 CM participants will be randomized.",
+        "page_cited": 26
       },
       {
         "field": "primary_endpoints",
@@ -688,6 +690,11 @@
   "issues": [
     {
       "level": "info",
+      "area": "pages",
+      "message": "2 of 45 quotes were cited on a neighbouring page; moved to the page they are on."
+    },
+    {
+      "level": "info",
       "area": "soa",
       "message": "Screening visit V1 is given as Days -28 to -1 with no single study day; day is left null."
     },
@@ -721,7 +728,12 @@
     "seconds": 13.5,
     "cost_usd": 0.0069,
     "model": "claude-haiku-5-5",
-    "trace_id": "361a4019b1db4544a2527818cbab8650"
+    "trace_id": "361a4019b1db4544a2527818cbab8650",
+    "page_check": {
+      "checked": 45,
+      "moved": 2,
+      "not_found": 0
+    }
   },
   "registry_url": "https://clinicaltrials.gov/study/NCT04464707"
 }
