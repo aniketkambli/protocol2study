@@ -52,6 +52,16 @@ export interface StudyRow {
   registry: string | null
 }
 
+export interface RegistryField { key: string; label: string; extracted: unknown; registry: unknown; status: 'match' | 'differs' | 'info'; note: string | null }
+export interface RegistryCheck {
+  available: boolean
+  url?: string
+  summary?: { fields_agree: number; fields_compared: number; criteria_matched: number; criteria: number; registry_bullets_missed: number }
+  fields?: RegistryField[]
+  criteria?: Record<string, { matched: boolean; registry: string | null }>
+  missed?: { kind: 'inclusion' | 'exclusion'; text: string }[]
+}
+
 export interface EvalSummary {
   available: boolean
   studies?: number
@@ -92,6 +102,7 @@ export const api = {
     const saved = STATIC ? localStorage.getItem(reviewKey(id)) : null
     return saved ? { ...study, review: JSON.parse(saved) as Review } : study
   },
+  registry: (id: string) => req<RegistryCheck>(`/studies/${id}/registry`).catch((): RegistryCheck => ({ available: false })),
   config: () => req<{ uploads_enabled: boolean; upload_max_mb: number; upload_max_pages: number }>('/config'),
   evals: () => req<EvalSummary>('/eval'),
   job: (id: string) => req<{ status: 'running' | 'done' | 'failed'; steps: string[]; error: string | null }>(`/jobs/${id}`),

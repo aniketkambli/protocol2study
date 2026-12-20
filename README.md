@@ -43,7 +43,12 @@ text layer, and puts everything it extracts in front of a reviewer with the evid
    - the full extraction as JSON, or the schedule as CSV.
 6. **Visit calendar**: pick a participant's Day 1 and get the date of every visit, its allowed window,
    the procedures due, a warning for visits on a weekend, and an `.ics` file for any calendar app.
-7. **Accuracy check** against ClinicalTrials.gov: for the sample studies, the registry record is the
+7. **Registry check on every study page**: each key field (phase, arms, age, sex, primary endpoint)
+   shows whether the ClinicalTrials.gov record agrees, a summary under the title says how many match and
+   what to check, each criterion found in the registry is marked, and registry criteria missing from
+   the extraction are listed. On the samples it catches real misses, such as two dose arms extracted as
+   one. Plain code over the saved registry records (`registry_check` in `p2s/evaluate.py`).
+8. **Accuracy check** against ClinicalTrials.gov: for the sample studies, the registry record is the
    reference for phase, arms, age limits, sex and the eligibility lists.
 
 The model is a setting (`P2S_MODEL`, default `claude-opus-5-5`). Calls go through

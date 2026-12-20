@@ -111,6 +111,18 @@ def export_json(study_id: str) -> Response:
     return Response(json.dumps(out, indent=2), media_type="application/json", headers={"Content-Disposition": f'attachment; filename="{study_id}-study-setup.json"'})
 
 
+@app.get("/api/studies/{study_id}/registry")
+def registry(study_id: str) -> dict[str, Any]:
+    """Field-by-field agreement with the ClinicalTrials.gov record, when there is one."""
+    from .evaluate import registry_check
+
+    r = _load(study_id)
+    path = settings().data_dir / "registry" / f"{study_id}.json"
+    if r.get("uploaded") or not path.is_file():
+        return {"available": False}
+    return registry_check(r, json.loads(path.read_text()))
+
+
 @app.get("/api/studies/{study_id}/usdm.json")
 def export_usdm(study_id: str) -> Response:
     """The study setup as CDISC USDM v3.0 JSON (see usdm.py for what is and isn't covered)."""

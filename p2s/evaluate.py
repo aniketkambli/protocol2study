@@ -114,6 +114,80 @@ def score_study(extraction: dict[str, Any], registry: dict[str, Any]) -> dict[st
     }
 
 
+def _best(ref: str, candidates: list[str]) -> tuple[float, int]:
+    """How much of `ref`'s wording one candidate covers (0-1), and that candidate's index."""
+    rt = tokens(ref)
+    if not rt or not candidates:
+        return 0.0, -1
+    scores = [len(rt & tokens(c)) / len(rt) for c in candidates]
+    i = max(range(len(scores)), key=scores.__getitem__)
+    return scores[i], i
+
+
+def registry_check(extraction: dict[str, Any], registry: dict[str, Any], threshold: float = 0.6) -> dict[str, Any]:
+    """Field-by-field agreement with the registry record, for the review screen.
+
+    Each field gets a status: "match", "differs" (a reviewer should look), or "info" (shown for
+    context, not compared, e.g. planned vs actual enrollment). Each extracted criterion is marked
+    with the registry bullet it matches, if any; the registry summarises criteria, so an unmatched
+    criterion is normal and only registry bullets missing from the extraction are worth a look."""
+    p = registry["protocolSection"]
+    ov, el = extraction["overview"], extraction["eligibility"]
+    em = p["eligibilityModule"]
+    reg_phase = registry_phase(p["designModule"].get("phases", []))
+    reg_arms = p.get("armsInterventionsModule", {}).get("armGroups", [])
+    reg_min, reg_max = registry_age(em.get("minimumAge")), registry_age(em.get("maximumAge"))
+    reg_sex = em.get("sex", "ALL").lower()
+    reg_primary = [o["measure"] for o in p.get("outcomesModule", {}).get("primaryOutcomes", [])]
+    enrollment = p["designModule"].get("enrollmentInfo", {})
+
+    def field(key: str, label: str, ours: Any, theirs: Any, status: str, note: str | None = None) -> dict[str, Any]:
+        return {"key": key, "label": label, "extracted": ours, "registry": theirs, "status": status, "note": note}
+
+    age = lambda lo, hi: f"{lo if lo is not None else 'no minimum'} to {hi if hi is not None else 'no maximum'}"
+    fields = [
+        field("phase", "Phase", ov.get("phase"), reg_phase, "match" if ov.get("phase") == reg_phase else "differs"),
+        field("arms", "Arms", len(ov.get("arms", [])), len(reg_arms),
+              "match" if len(ov.get("arms", [])) == len(reg_arms) else "differs",
+              "Registry arms: " + "; ".join(a.get("label", "") for a in reg_arms) if reg_arms else None),
+        field("age", "Age (years)", age(el.get("min_age_years"), el.get("max_age_years")), age(reg_min, reg_max),
+              "match" if (el.get("min_age_years"), el.get("max_age_years")) == (reg_min, reg_max) else "differs"),
+        field("sex", "Sex", el.get("sex") or "all", reg_sex, "match" if (el.get("sex") or "all") == reg_sex else "differs"),
+        field("planned_enrollment", "Enrollment", ov.get("planned_enrollment"), enrollment.get("count"), "info",
+              f"Registry figure is {enrollment.get('type', 'unspecified').lower()}; the protocol states the planned number."),
+    ]
+    if reg_primary and ov.get("primary_endpoints"):
+        best_score = max(_best(r, ov["primary_endpoints"])[0] for r in reg_primary)
+        fields.append(field("primary_endpoints", "Primary endpoint", ov["primary_endpoints"][0], reg_primary[0],
+                            "match" if best_score >= 0.5 else "differs"))
+
+    reg_inc, reg_exc = registry_criteria(em.get("eligibilityCriteria", ""))
+    criteria: dict[str, dict[str, Any]] = {}
+    missed: list[dict[str, str]] = []
+    for kind, reg in (("inclusion", reg_inc), ("exclusion", reg_exc)):
+        ours = el.get(kind, [])
+        for c in ours:
+            score, i = _best(c["text"], reg)
+            # match either way round: the registry bullet may be shorter or longer than the protocol's
+            back = _best(reg[i], [c["text"]])[0] if i >= 0 else 0.0
+            criteria[f"{kind}.{c['number']}"] = {"matched": max(score, back) >= threshold, "registry": reg[i] if max(score, back) >= threshold else None}
+        for r in reg:
+            if _best(r, [c["text"] for c in ours])[0] < threshold:
+                missed.append({"kind": kind, "text": r})
+    agree = sum(f["status"] == "match" for f in fields)
+    compared = sum(f["status"] != "info" for f in fields)
+    return {
+        "available": True,
+        "url": f"https://clinicaltrials.gov/study/{p['identificationModule']['nctId']}",
+        "summary": {"fields_agree": agree, "fields_compared": compared,
+                    "criteria_matched": sum(c["matched"] for c in criteria.values()), "criteria": len(criteria),
+                    "registry_bullets_missed": len(missed)},
+        "fields": fields,
+        "criteria": criteria,
+        "missed": missed,
+    }
+
+
 def main() -> None:
     import llmlens
 

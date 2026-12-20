@@ -1,6 +1,6 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { useParams } from 'react-router'
-import { api, STATIC, type Criterion, type Review, type ReviewState, type Study } from '../lib/api'
+import { api, STATIC, type Criterion, type RegistryCheck, type RegistryField, type Review, type ReviewState, type Study } from '../lib/api'
 import { useFetch } from '../lib/useFetch'
 import { VisitCalendar } from './VisitCalendar'
 
@@ -10,6 +10,7 @@ interface Target { page: number; quote?: string; label: string }
 export default function StudyPage() {
   const { id = '' } = useParams()
   const { data: study, error } = useFetch(() => api.study(id), [id])
+  const { data: registry } = useFetch(() => api.registry(id), [id])
   const [tab, setTab] = useState<Tab>('schedule')
   const [target, setTarget] = useState<Target | null>(null)
   const [review, setReview] = useState<Review>({ items: {} })
@@ -33,7 +34,7 @@ export default function StudyPage() {
       return { ...r, items }
     })
   }
-  const props = { study, review, setItem, open: setTarget }
+  const props = { study, review, setItem, open: setTarget, registry: registry ?? { available: false } }
   const problems = study.issues.filter((i) => i.level !== 'info').length
 
   return (
@@ -41,9 +42,10 @@ export default function StudyPage() {
       <section className="py-7">
         <div className="text-[13px] text-dim">
           {study.overview.sponsor} · {study.overview.protocol_number ?? study.id} · {study.pages} pages
-          {study.registry_url && <> · <a className="underline hover:text-ink" href={study.registry_url}>Registry record</a></>}
+          {study.registry_url && <> · <a className="underline hover:text-ink" href={study.registry_url} target="_blank" rel="noopener noreferrer">Registry record</a></>}
         </div>
         <h1 className="mt-1 max-w-[95ch] text-[24px] font-bold leading-snug">{study.overview.title}</h1>
+        {registry?.available && registry.summary && <RegistrySummary check={registry} />}
         <div className="mt-4 flex flex-wrap items-center gap-3">
           <div className="flex items-center gap-2">
             <div className="h-2 w-40 overflow-hidden rounded-full bg-grid" role="progressbar" aria-valuenow={done} aria-valuemax={keys.length} aria-label="Review progress">
@@ -110,6 +112,7 @@ function allKeys(s: Study): string[] {
 }
 
 interface TabProps {
+  registry: RegistryCheck
   study: Study
   review: Review
   setItem: (key: string, state: ReviewState | null, value?: string) => void
@@ -153,7 +156,7 @@ function PageLink({ page, onClick }: { page: number; onClick: () => void }) {
   )
 }
 
-function Row({ label, k, children, evidence, value, ...p }: TabProps & { label: string; k: string; children: ReactNode; evidence?: { page: number; quote: string }; value?: string }) {
+function Row({ label, k, children, evidence, value, check, ...p }: TabProps & { label: string; k: string; children: ReactNode; evidence?: { page: number; quote: string }; value?: string; check?: RegistryField }) {
   const item = p.review.items[k]
   return (
     <div className={`border-b border-grid/70 px-4 py-3 last:border-0 ${item?.state === 'flagged' ? 'bg-review/5' : ''}`}>
@@ -171,6 +174,7 @@ function Row({ label, k, children, evidence, value, ...p }: TabProps & { label: 
               <span className="line-clamp-1 italic">"{evidence.quote}"</span>
             </div>
           )}
+          {check && <RegistryNote check={check} />}
         </div>
         <ReviewControls k={k} review={p.review} setItem={p.setItem} value={value} />
       </div>
@@ -181,25 +185,65 @@ function Row({ label, k, children, evidence, value, ...p }: TabProps & { label: 
 function OverviewTab(p: TabProps) {
   const o = p.study.overview
   const ev = (field: string) => o.evidence.find((e) => e.field === field || e.field.startsWith(field + '.') || e.field.startsWith(field + '['))
+  const reg = (key: string) => p.registry.fields?.find((f) => f.key === key)
   const list = (xs: string[]) => (xs.length ? <ul className="list-disc space-y-0.5 pl-4">{xs.map((x) => <li key={x}>{x}</li>)}</ul> : <span className="text-dim">None found</span>)
   return (
     <div className="rounded-lg border border-grid bg-card">
       <Row {...p} label="Title" k="overview.title" evidence={ev('title')} value={o.title}>{o.title}</Row>
-      <Row {...p} label="Phase" k="overview.phase" evidence={ev('phase')} value={o.phase}>{o.phase}</Row>
+      <Row {...p} label="Phase" k="overview.phase" check={reg('phase')} evidence={ev('phase')} value={o.phase}>{o.phase}</Row>
       <Row {...p} label="Indication" k="overview.indication" evidence={ev('indication')} value={o.indication}>{o.indication}</Row>
       <Row {...p} label="Design" k="overview.design" evidence={ev('design')} value={o.design.summary}>
         {o.design.summary}
         <div className="mt-1 text-[13px] text-dim">{o.design.randomized ? 'Randomized' : o.design.randomized === false ? 'Not randomized' : 'Randomization not stated'}, {o.design.blinding}{o.design.control ? `, ${o.design.control}` : ''}</div>
       </Row>
-      <Row {...p} label="Arms" k="overview.arms" evidence={ev('arms')}>
+      <Row {...p} label="Arms" k="overview.arms" check={reg('arms')} evidence={ev('arms')}>
         <ul className="space-y-1">{o.arms.map((a) => <li key={a.name}><span className="font-medium">{a.name}</span> <span className="text-[12.5px] text-dim">({a.role})</span><div className="text-[13px] text-ink-2">{a.intervention}</div></li>)}</ul>
       </Row>
-      <Row {...p} label="Planned enrollment" k="overview.planned_enrollment" evidence={ev('planned_enrollment')} value={String(o.planned_enrollment ?? '')}>
+      <Row {...p} label="Planned enrollment" k="overview.planned_enrollment" check={reg('planned_enrollment')} evidence={ev('planned_enrollment')} value={String(o.planned_enrollment ?? '')}>
         <span className="tabular">{o.planned_enrollment ?? <span className="text-dim">Not stated</span>}</span>
       </Row>
-      <Row {...p} label="Primary endpoints" k="overview.primary_endpoints" evidence={ev('primary_endpoints')}>{list(o.primary_endpoints)}</Row>
+      <Row {...p} label="Primary endpoints" k="overview.primary_endpoints" check={reg('primary_endpoints')} evidence={ev('primary_endpoints')}>{list(o.primary_endpoints)}</Row>
       <Row {...p} label="Secondary endpoints" k="overview.secondary_endpoints" evidence={ev('secondary_endpoints')}>{list(o.secondary_endpoints)}</Row>
     </div>
+  )
+}
+
+const show = (v: unknown) => (v === null || v === undefined || v === '' ? 'not given' : String(v))
+
+/** One line under a field: does ClinicalTrials.gov agree? */
+function RegistryNote({ check }: { check: RegistryField }) {
+  if (check.status === 'match')
+    return <div className="mt-1.5 text-[12.5px] font-medium text-ok">✓ Matches ClinicalTrials.gov</div>
+  if (check.status === 'info')
+    return <div className="mt-1.5 text-[12.5px] text-dim">ClinicalTrials.gov: {show(check.registry)}{check.note ? `. ${check.note}` : ''}</div>
+  return (
+    <div className="mt-1.5 rounded bg-review/10 px-2 py-1 text-[12.5px] text-review">
+      <b>Differs from ClinicalTrials.gov:</b> registry says {show(check.registry)}, extraction says {show(check.extracted)}. Check the protocol.
+      {check.note && <div className="mt-0.5 text-ink-2">{check.note}</div>}
+    </div>
+  )
+}
+
+function RegistryMark({ check }: { check?: RegistryField }) {
+  if (!check) return null
+  return check.status === 'match' ? (
+    <span className="ml-1 text-[12.5px] font-medium text-ok" title="Matches ClinicalTrials.gov">✓ registry</span>
+  ) : (
+    <span className="ml-1 rounded bg-review/10 px-1.5 py-0.5 text-[12.5px] text-review" title="Differs from ClinicalTrials.gov">registry: {show(check.registry)}</span>
+  )
+}
+
+function RegistrySummary({ check }: { check: RegistryCheck }) {
+  const s = check.summary!
+  const differs = (check.fields ?? []).filter((f) => f.status === 'differs')
+  return (
+    <p className="mt-2 text-[13.5px]">
+      <span className={differs.length ? 'text-review' : 'text-ok'}>
+        {differs.length ? '⚠' : '✓'} {s.fields_agree} of {s.fields_compared} key fields match ClinicalTrials.gov
+      </span>
+      {differs.length > 0 && <span className="text-ink-2"> · check {differs.map((f) => f.label.toLowerCase()).join(', ')}</span>}
+      <span className="text-dim"> · an independent record filled in by the sponsor</span>
+    </p>
   )
 }
 
@@ -218,7 +262,14 @@ function EligibilityTab(p: TabProps) {
       {items.map((c) => (
         <Row key={c.number} {...p} label={`${c.number}. ${c.category}`} k={`${prefix}.${c.number}`} value={c.text} evidence={{ page: c.page, quote: c.text.split(/\s+/).slice(0, 14).join(' ') }}>
           <p className="text-[14px]">{c.text}</p>
-          {ruleText(c) && <div className="mt-1 inline-block rounded bg-teal-soft px-1.5 py-0.5 text-[12.5px] font-medium text-teal">Rule: {ruleText(c)}</div>}
+          <div className="mt-1 flex flex-wrap gap-1.5">
+            {ruleText(c) && <span className="rounded bg-teal-soft px-1.5 py-0.5 text-[12.5px] font-medium text-teal">Rule: {ruleText(c)}</span>}
+            {p.registry.criteria?.[`${prefix}.${c.number}`]?.matched && (
+              <span className="rounded bg-ok/10 px-1.5 py-0.5 text-[12.5px] font-medium text-ok" title={p.registry.criteria[`${prefix}.${c.number}`].registry ?? ''}>
+                ✓ Also in the registry
+              </span>
+            )}
+          </div>
         </Row>
       ))}
     </section>
@@ -226,12 +277,33 @@ function EligibilityTab(p: TabProps) {
   return (
     <div className="space-y-4">
       <div className="flex flex-wrap gap-4 rounded-lg border border-grid bg-card px-4 py-3 text-[14px]">
-        <span>Age <b className="tabular">{e.min_age_years ?? '–'}{e.max_age_years ? `–${e.max_age_years}` : '+'}</b> years</span>
-        <span>Sex <b>{e.sex}</b></span>
+        <span>Age <b className="tabular">{e.min_age_years == null && e.max_age_years == null ? 'not stated' : `${e.min_age_years ?? 'any'}${e.max_age_years ? `–${e.max_age_years}` : '+'} years`}</b> <RegistryMark check={p.registry.fields?.find((f) => f.key === 'age')} /></span>
+        <span>Sex <b>{e.sex}</b> <RegistryMark check={p.registry.fields?.find((f) => f.key === 'sex')} /></span>
         <span>{[...e.inclusion, ...e.exclusion].filter((c) => c.rule).length} criteria converted to checkable rules</span>
+        {p.registry.summary && (
+          <span className="text-ink-2">
+            {p.registry.summary.criteria_matched} of {p.registry.summary.criteria} criteria also appear in the registry, which lists a shortened version
+          </span>
+        )}
       </div>
       {group('Inclusion criteria', 'inclusion', e.inclusion)}
       {group('Exclusion criteria', 'exclusion', e.exclusion)}
+      {!!p.registry.missed?.length && (
+        <section className="rounded-lg border border-review/40 bg-card">
+          <h2 className="border-b border-grid px-4 py-2.5 font-semibold">
+            In the registry but not found in this extraction <span className="font-normal text-dim">({p.registry.missed.length})</span>
+          </h2>
+          <p className="px-4 pt-2.5 text-[13px] text-dim">Check whether the protocol has these criteria. The registry can also word them differently, or add ones from a later amendment.</p>
+          <ul className="space-y-2 px-4 py-3 text-[13.5px]">
+            {p.registry.missed.map((m) => (
+              <li key={m.text} className="flex gap-3">
+                <span className="w-20 shrink-0 text-[12.5px] text-dim capitalize">{m.kind}</span>
+                <span>{m.text}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </div>
   )
 }

@@ -80,3 +80,26 @@ def _walk(o):
     elif isinstance(o, list):
         for x in o:
             yield from _walk(x)
+
+
+def test_registry_check_flags_arm_count_and_matches_criteria():
+    from p2s.evaluate import registry_check
+
+    ext = {
+        "overview": {"phase": "Phase 3", "arms": [{"name": "Drug"}, {"name": "Placebo"}], "primary_endpoints": ["Change in HbA1c at week 26"], "planned_enrollment": 300},
+        "eligibility": {"min_age_years": 18, "max_age_years": None, "sex": "all",
+                        "inclusion": [{"number": "1", "text": "Body mass index of 30 kg/m2 or more at screening"}], "exclusion": []},
+    }
+    reg = {"protocolSection": {
+        "identificationModule": {"nctId": "NCT00000001"},
+        "designModule": {"phases": ["PHASE3"], "enrollmentInfo": {"count": 310, "type": "ACTUAL"}},
+        "armsInterventionsModule": {"armGroups": [{"label": "Drug low"}, {"label": "Drug high"}, {"label": "Placebo"}]},
+        "outcomesModule": {"primaryOutcomes": [{"measure": "Change from baseline in HbA1c at week 26"}]},
+        "eligibilityModule": {"minimumAge": "18 Years", "sex": "ALL",
+                              "eligibilityCriteria": "Inclusion Criteria:\n\n* Body mass index of 30 kg/m2 or more\n* Stable weight for 3 months\n\nExclusion Criteria:\n\n* Type 1 diabetes diagnosis"},
+    }}
+    c = registry_check(ext, reg)
+    status = {f["key"]: f["status"] for f in c["fields"]}
+    assert status == {"phase": "match", "arms": "differs", "age": "match", "sex": "match", "planned_enrollment": "info", "primary_endpoints": "match"}
+    assert c["criteria"]["inclusion.1"]["matched"]
+    assert [m["text"] for m in c["missed"]] == ["Stable weight for 3 months", "Type 1 diabetes diagnosis"]
